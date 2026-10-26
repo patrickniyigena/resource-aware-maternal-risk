@@ -1,0 +1,69 @@
+{
+  "version": "resources_v1",
+  "seed": 20261026,
+  "scope": "development_cv_only",
+  "rates": [
+    0.0,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "mask_seeds": [
+    11,
+    22,
+    33
+  ],
+  "modes": [
+    "validation_only",
+    "train_and_validation"
+  ],
+  "shortlist_size": 2,
+  "eligibility_margin": 0.01,
+  "latency_warmup": 5,
+  "latency_repeats": 50,
+  "mask_policy": "Bernoulli per row and measurement group; BP paired; original missingness preserved; nested rates; model-independent draws",
+  "groups": {
+    "tanzania": {
+      "age": [
+        "age"
+      ],
+      "temperature": [
+        "temperature_source"
+      ],
+      "pulse": [
+        "pulse_bpm"
+      ],
+      "blood_pressure": [
+        "systolic_mmhg",
+        "diastolic_mmhg"
+      ],
+      "glucose": [
+        "glucose_source"
+      ]
+    },
+    "bangladesh": {
+      "age": [
+        "age"
+      ],
+      "temperature": [
+        "temperature_f"
+      ],
+      "pulse": [
+        "pulse_bpm"
+      ],
+      "blood_pressure": [
+        "systolic_mmhg",
+        "diastolic_mmhg"
+      ],
+      "bmi": [
+        "bmi"
+      ],
+      "hba1c": [
+        "hba1c_source"
+      ],
+      "glucose": [
+        "glucose_source"
+      ]
+    }
+  }
+}

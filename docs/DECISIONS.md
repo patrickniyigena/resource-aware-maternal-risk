@@ -29,3 +29,14 @@ Normalize validated probability rounding drift in float64 before log loss (maxim
 ## 2026-10-26: portable provenance correction
 
 Normalize line endings only when fingerprinting Git-controlled code/configuration/aggregate JSON. Git converts text line endings, so byte-exact fingerprints of these files could reject an identical fresh checkout. Migrate the protocol configuration fingerprint only after validating all frozen cohort/split digests. Preserve byte-exact raw and prepared-data checksums. No scientific rules or partition memberships change.
+
+## Phase 4 design freeze (26 October 2026)
+
+- Keep all five Phase 3 estimators and their parameters fixed for structural tiers, leave-one-group-out ablations, laboratory additions, and the blood-pressure-rule sensitivity. No tuning or final selection occurs in this phase.
+- Select two full-feature families per dataset for the larger missingness sweep using the existing macro-F1 eligibility margin and recall-first ranking. This selects Logistic Regression/Decision Tree for Tanzania and Random Forest/XGBoost for Bangladesh.
+- Refine random cell masking to measurement-group masking so systolic and diastolic BP are unavailable together. Other individual measurements, including age, have separate draws. Masks use the prespecified rates/seeds, are label-independent, and are shared across estimators and missingness modes. The zero-rate condition is one common reference.
+- Average seed replicates within each development fold before calculating curve means and fold SD. Do not treat repeated masks as independent records or present fold SD as a confidence interval.
+- Retain the primary BP consistency rule. The sensitivity arm restores only positive finite reversed/equal source pairs for existing development IDs; it does not rewrite frozen features or folds.
+- Serialize and reload-check Phase 4 pipelines in memory for size measurement. Save local OOF evidence and aggregate metrics rather than hundreds of large fold model files. Models can be regenerated from the frozen configuration. No patient-level artifacts are added to Git.
+
+Detailed methods were written before execution in `RESOURCE_METHODS.md` with configuration `configs/resources_v1.json`. These choices affect the experiment design, not the frozen cohort, labels, or partitions.
