@@ -7,7 +7,7 @@ name = "resource-aware-maternal-risk"
 version = "0.1.0"
 description = "Reproducible maternal health measurement-availability research"
 requires-python = ">=3.11"
-dependencies = ["pandas>=2.3,<3", "requests>=2.32,<3"]
+dependencies = ["pandas>=2.3,<3", "requests>=2.32,<3", "scikit-learn==1.8.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -36,4 +36,8 @@ warn_unused_ignores = true
 
 [[tool.mypy.overrides]]
 module = ["nbformat", "nbformat.*", "nbclient", "nbclient.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["sklearn", "sklearn.*"]
 ignore_missing_imports = true

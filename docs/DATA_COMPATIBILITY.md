@@ -1,6 +1,6 @@
 # Dataset compatibility and draft feature dictionary
 
-This is a review matrix, not a validated harmonization specification. `results/audit/column_profiles.csv` inventories all 694 source columns across both files. Its automatic role screen is not an approved predictor list.
+This is the Phase 1 review matrix, not a validated harmonization specification. Phase 2 decisions and the v1 allowlist are recorded in [the experiment protocol](EXPERIMENT_PROTOCOL.md); unresolved units remain source-scale research inputs. `results/audit/column_profiles.csv` inventories all 694 source columns across both files. Its automatic role screen is not an approved predictor list.
 
 | Concept | Tanzania source | Bangladesh source | Interpretation and decision |
 | --- | --- | --- | --- |

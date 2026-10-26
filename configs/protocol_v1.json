@@ -1,0 +1,100 @@
+{
+  "protocol_version": "1.0",
+  "seed": 20261026,
+  "outer_folds": 5,
+  "test_fold": 0,
+  "development_folds": 5,
+  "datasets": {
+    "tanzania": {
+      "id_column": "SN",
+      "labels": {
+        "low": 0,
+        "high": 1
+      },
+      "numeric_columns": {
+        "age": "age",
+        "temperature_source": "body_temperature_v1",
+        "pulse_bpm": "pulse_rate_v1",
+        "glucose_source": "blood_sugar_result_v1"
+      },
+      "tiers": {
+        "T0": [
+          "age"
+        ],
+        "T1": [
+          "age",
+          "temperature_source",
+          "pulse_bpm"
+        ],
+        "T2": [
+          "age",
+          "temperature_source",
+          "pulse_bpm",
+          "systolic_mmhg",
+          "diastolic_mmhg"
+        ],
+        "T3": [
+          "age",
+          "temperature_source",
+          "pulse_bpm",
+          "systolic_mmhg",
+          "diastolic_mmhg",
+          "glucose_source"
+        ]
+      }
+    },
+    "bangladesh": {
+      "id_column": "Patient ID",
+      "labels": {
+        "low risk": 0,
+        "mid risk": 1,
+        "high risk": 2
+      },
+      "numeric_columns": {
+        "age": "Age",
+        "temperature_f": "Body Temperature(F) ",
+        "pulse_bpm": "Heart rate(bpm)",
+        "systolic_mmhg": "Systolic Blood Pressure(mm Hg)",
+        "diastolic_mmhg": "Diastolic Blood Pressure(mm Hg)",
+        "bmi": "BMI(kg/m 2)",
+        "hba1c_source": "Blood Glucose(HbA1c)",
+        "glucose_source": "Blood Glucose(Fasting hour-mg/dl)"
+      },
+      "tiers": {
+        "T0": [
+          "age"
+        ],
+        "T1": [
+          "age",
+          "temperature_f",
+          "pulse_bpm"
+        ],
+        "T2": [
+          "age",
+          "temperature_f",
+          "pulse_bpm",
+          "systolic_mmhg",
+          "diastolic_mmhg"
+        ],
+        "T3": [
+          "age",
+          "temperature_f",
+          "pulse_bpm",
+          "systolic_mmhg",
+          "diastolic_mmhg",
+          "bmi"
+        ],
+        "T4": [
+          "age",
+          "temperature_f",
+          "pulse_bpm",
+          "systolic_mmhg",
+          "diastolic_mmhg",
+          "bmi",
+          "hba1c_source",
+          "glucose_source"
+        ]
+      }
+    }
+  }
+}

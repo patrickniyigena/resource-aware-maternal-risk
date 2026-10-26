@@ -27,3 +27,7 @@ Label all development-stage evidence PRELIMINARY. In Week 14, supply a frozen ev
 - Slide author(s): unassigned.
 - Course deadline and format: not yet provided.
 - Frozen results revision: not yet available.
+
+## Phase 2 evidence
+
+Use `EXPERIMENT_PROTOCOL.md`, `configs/protocol_v1.json`, `results/protocol/v1_summary.json`, and notebook 02 for Methods. Tanzania: 7,053 development / 1,764 test records. Bangladesh: 4,846 / 1,212. Five development folds are frozen per dataset. These are cohort and design results, not prediction performance. Preserve the distinction between raw completeness and missing values introduced by parsing/consistency rules.

@@ -1,4 +1,4 @@
--r requirements-eda.txt
+-r requirements-modeling.txt
 ruff==0.17.2
 mypy==1.19.1
 pandas-stubs==2.3.3.260113

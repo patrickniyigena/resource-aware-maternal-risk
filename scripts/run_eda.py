@@ -1,5 +1,6 @@
 """Execute the EDA notebook with the active Python interpreter."""
 
+import argparse
 import json
 import sys
 import tempfile
@@ -15,7 +16,14 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main() -> None:
     """Execute the EDA notebook and save it only after all cells pass."""
-    path = ROOT / "notebooks/01_data_audit_eda.ipynb"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--notebook",
+        type=Path,
+        default=Path("notebooks/01_data_audit_eda.ipynb"),
+        help="Repository-relative notebook to execute.",
+    )
+    path = ROOT / parser.parse_args().notebook
     notebook = nbformat.read(path, as_version=4)
     with tempfile.TemporaryDirectory(prefix="maternal-kernel-") as folder:
         kernel = Path(folder) / "maternal-eda"

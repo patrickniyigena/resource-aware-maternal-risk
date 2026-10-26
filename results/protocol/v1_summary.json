@@ -1,0 +1,269 @@
+{
+  "protocol_version": "1.0",
+  "config_sha256": "98281b17cd2d7fa71bfd8877fd25c961984ca6e245dbdc2f9621a2f090974698",
+  "sklearn_version": "1.8.0",
+  "source_sha256": {
+    "data/raw/tanzania_v1/metadata.pdf": "1f405a92984ffb10b3974d807b1ffdddd523e091ef4c08893b265068e56542b9",
+    "data/raw/tanzania_v1/maternal_dataset_csv.csv": "ab95366ef22dde5d13df93f10723942f5faffda8fbf0007e8efe85e4f25c1126",
+    "data/raw/bangladesh_v1/Mathernal_Risk.csv": "2d5b35af3c401329ce3dfd8ef0fb48057f66570e7bae24f6f40c970cb012ae0b"
+  },
+  "datasets": {
+    "tanzania": {
+      "raw_rows": 8817,
+      "eligible_rows": 8817,
+      "excluded_rows": 0,
+      "features": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "feature_missing": {
+        "age": 1,
+        "temperature_source": 2643,
+        "pulse_bpm": 1148,
+        "glucose_source": 8324,
+        "systolic_mmhg": 168,
+        "diastolic_mmhg": 168
+      },
+      "newly_invalidated_numeric": {
+        "age": 1,
+        "temperature_source": 0,
+        "pulse_bpm": 0,
+        "glucose_source": 0,
+        "systolic_mmhg": 8,
+        "diastolic_mmhg": 8
+      },
+      "partition_class_counts": [
+        {
+          "partition": "development",
+          "target": 0,
+          "records": 2645
+        },
+        {
+          "partition": "development",
+          "target": 1,
+          "records": 4408
+        },
+        {
+          "partition": "test",
+          "target": 0,
+          "records": 662
+        },
+        {
+          "partition": "test",
+          "target": 1,
+          "records": 1102
+        }
+      ],
+      "development_fold_class_counts": [
+        {
+          "cv_fold": 0,
+          "target": 0,
+          "records": 529
+        },
+        {
+          "cv_fold": 0,
+          "target": 1,
+          "records": 882
+        },
+        {
+          "cv_fold": 1,
+          "target": 0,
+          "records": 529
+        },
+        {
+          "cv_fold": 1,
+          "target": 1,
+          "records": 882
+        },
+        {
+          "cv_fold": 2,
+          "target": 0,
+          "records": 529
+        },
+        {
+          "cv_fold": 2,
+          "target": 1,
+          "records": 881
+        },
+        {
+          "cv_fold": 3,
+          "target": 0,
+          "records": 529
+        },
+        {
+          "cv_fold": 3,
+          "target": 1,
+          "records": 882
+        },
+        {
+          "cv_fold": 4,
+          "target": 0,
+          "records": 529
+        },
+        {
+          "cv_fold": 4,
+          "target": 1,
+          "records": 881
+        }
+      ],
+      "artifact_sha256": {
+        "data/processed/v1/tanzania_features.csv": "ed5129c5c7fecc4dc5d7aa5c487004d9fbfe75dc671d21e60537c908972a6f12",
+        "data/processed/v1/tanzania_exclusions.csv": "5c1c8e9092f72c8dd2741f89251a52f0e5f4b39cf02fe505fa3725178a7ca96c",
+        "data/splits/v1/tanzania.csv": "7cfd218ceb9dc4f33dca85de29427f0350dd584fad7e55ed58612240ddafb9de"
+      }
+    },
+    "bangladesh": {
+      "raw_rows": 6103,
+      "eligible_rows": 6058,
+      "excluded_rows": 45,
+      "features": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "feature_missing": {
+        "age": 0,
+        "temperature_f": 0,
+        "pulse_bpm": 0,
+        "systolic_mmhg": 19,
+        "diastolic_mmhg": 19,
+        "bmi": 0,
+        "hba1c_source": 0,
+        "glucose_source": 0
+      },
+      "newly_invalidated_numeric": {
+        "age": 0,
+        "temperature_f": 0,
+        "pulse_bpm": 0,
+        "systolic_mmhg": 19,
+        "diastolic_mmhg": 19,
+        "bmi": 0,
+        "hba1c_source": 0,
+        "glucose_source": 0
+      },
+      "partition_class_counts": [
+        {
+          "partition": "development",
+          "target": 0,
+          "records": 1600
+        },
+        {
+          "partition": "development",
+          "target": 1,
+          "records": 1634
+        },
+        {
+          "partition": "development",
+          "target": 2,
+          "records": 1612
+        },
+        {
+          "partition": "test",
+          "target": 0,
+          "records": 399
+        },
+        {
+          "partition": "test",
+          "target": 1,
+          "records": 409
+        },
+        {
+          "partition": "test",
+          "target": 2,
+          "records": 404
+        }
+      ],
+      "development_fold_class_counts": [
+        {
+          "cv_fold": 0,
+          "target": 0,
+          "records": 320
+        },
+        {
+          "cv_fold": 0,
+          "target": 1,
+          "records": 327
+        },
+        {
+          "cv_fold": 0,
+          "target": 2,
+          "records": 323
+        },
+        {
+          "cv_fold": 1,
+          "target": 0,
+          "records": 320
+        },
+        {
+          "cv_fold": 1,
+          "target": 1,
+          "records": 327
+        },
+        {
+          "cv_fold": 1,
+          "target": 2,
+          "records": 322
+        },
+        {
+          "cv_fold": 2,
+          "target": 0,
+          "records": 320
+        },
+        {
+          "cv_fold": 2,
+          "target": 1,
+          "records": 327
+        },
+        {
+          "cv_fold": 2,
+          "target": 2,
+          "records": 322
+        },
+        {
+          "cv_fold": 3,
+          "target": 0,
+          "records": 320
+        },
+        {
+          "cv_fold": 3,
+          "target": 1,
+          "records": 326
+        },
+        {
+          "cv_fold": 3,
+          "target": 2,
+          "records": 323
+        },
+        {
+          "cv_fold": 4,
+          "target": 0,
+          "records": 320
+        },
+        {
+          "cv_fold": 4,
+          "target": 1,
+          "records": 327
+        },
+        {
+          "cv_fold": 4,
+          "target": 2,
+          "records": 322
+        }
+      ],
+      "artifact_sha256": {
+        "data/processed/v1/bangladesh_features.csv": "d2c33f0a44368dbf81bf37b5652041a2546c9863e4d474bf4ec309f7e2a2eea0",
+        "data/processed/v1/bangladesh_exclusions.csv": "4bc62ca617754b743651b362f276f3dbcc2b37f69d7f59d6c01d5c6075bfeea1",
+        "data/splits/v1/bangladesh.csv": "8a3d394ca1cba5173b7ff0cb8f43c49283574268db100d52aa519da481eeff97"
+      }
+    }
+  }
+}

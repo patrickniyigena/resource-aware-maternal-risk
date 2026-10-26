@@ -18,10 +18,12 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 - [x] Raw record counts, identifiers, schema, and missingness audited.
 - [ ] Participant independence and unresolved measurement units established.
 - [ ] Label construction and prediction-time feature availability documented.
-- [ ] Duplicates and repeated visits handled without split leakage.
+- [x] Exact raw-feature duplicate groups isolated across test and CV folds.
+- [ ] Confirmed participant linkage established, if available; otherwise report its absence.
 - [x] Initial compatibility assessment documented; unsupported label mappings avoided.
-- [ ] Tier definitions and intermittent-missingness assumptions recorded.
-- [ ] Test partition frozen; training-only preprocessing and tuning verified.
+- [x] Tier definitions and planned intermittent-missingness assumptions recorded.
+- [x] Test partition and five development folds frozen.
+- [ ] Fold-fitted preprocessing and tuning verified during Phase 3.
 
 ## Experiments and interpretation
 
