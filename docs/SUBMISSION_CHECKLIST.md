@@ -1,0 +1,63 @@
+# Final submission checklist
+
+Use this throughout the project. Suggested files are listed in [the roadmap](PROJECT_PLAN.md); the course rubric governs the actual submission.
+
+## Course requirements
+
+- [ ] Submission deadline and time zone recorded.
+- [ ] Report template, page limit, citation style, and required source format confirmed.
+- [ ] Presentation duration and required slide format confirmed.
+- [ ] Code, data, model, demo, and archive requirements confirmed.
+- [ ] Contribution and AI-use disclosure requirements confirmed.
+- [x] Single technical owner agreed: project owner.
+- [ ] Report/slide authors, review arrangements, and milestone dates recorded.
+
+## Data and study design
+
+- [ ] Exact dataset versions, URLs, checksums, licenses, and citations recorded.
+- [ ] Actual record counts, participants, schema, units, and missingness checked.
+- [ ] Label construction and prediction-time feature availability documented.
+- [ ] Duplicates and repeated visits handled without split leakage.
+- [ ] Dataset compatibility decision documented; unsupported mappings avoided.
+- [ ] Tier definitions and intermittent-missingness assumptions recorded.
+- [ ] Test partition frozen; training-only preprocessing and tuning verified.
+
+## Experiments and interpretation
+
+- [ ] Four proposed models and a simple reference baseline evaluated.
+- [ ] Full-feature, reduced-tier, and measurement-ablation experiments complete.
+- [ ] Missingness simulations repeatable with recorded masks/seeds.
+- [ ] Macro-F1, high-risk recall, severe under-triage, and confusion matrices reported.
+- [ ] Denominators, sample sizes, class support, and uncertainty provided.
+- [ ] Calibration and robustness analyses complete.
+- [ ] Model size and inference latency measured under documented conditions.
+- [ ] SHAP/importance analysis and representative error cases reviewed.
+- [ ] Final selection used development results; final test evaluation remained separate.
+- [ ] Findings distinguish label prediction from demonstrated clinical safety.
+- [ ] Cross-dataset claims match the compatibility and evaluation evidence.
+
+## Prototype and reproducibility
+
+- [ ] Saved model includes required preprocessing and label/input schema.
+- [ ] Supported measurement scenarios route to the correct pipelines.
+- [ ] Valid, invalid, missing, and unsupported inputs checked.
+- [ ] Demo predictions agree with the saved pipeline.
+- [ ] Synthetic examples and research-only context included.
+- [ ] Environment versions and exact verified commands documented.
+- [ ] A teammate reproduced a representative result in a clean environment.
+- [ ] Full reproduction steps, expected outputs, runtime, and data-access limits documented.
+
+## Final documents and package
+
+- [ ] Final report PDF and editable source agree.
+- [ ] Slides and report use the same frozen numbers and figures.
+- [ ] All claims, references, captions, units, and limitations reviewed.
+- [ ] Final report and slides visually inspected after export.
+- [ ] Speaking roles assigned and presentation rehearsed.
+- [ ] Model card, data provenance, contributions, and required disclosures complete.
+- [ ] No credentials or unauthorized patient-level data included.
+- [ ] Data/model redistribution terms respected; download instructions provided where needed.
+- [ ] Required deliverables listed in a manifest with final revision and checksums.
+- [ ] Archive extracts successfully and all final files open.
+- [ ] Final filenames and file sizes satisfy submission rules.
+- [ ] Submission uploaded through the course channel and receipt retained.
