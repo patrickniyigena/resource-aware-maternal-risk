@@ -62,3 +62,7 @@ verify hashes; no automatic overwrite or repeated test optimization is allowed.
 The immutable Phase 5 plan records pre-test status, while completion is recorded
 in results/final/metadata.json. See FINAL_FINDINGS.md for outcomes and the
 zero-event bootstrap limitation. Prototype work uses these saved artifacts.
+
+Final aggregate files retain byte-exact line endings via `.gitattributes`,
+matching the frozen evaluator output checksums across Git checkouts. This
+packaging correction changes no evaluation code, predictions, or statistics.

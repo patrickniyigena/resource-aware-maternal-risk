@@ -11,3 +11,7 @@
 *.png binary
 *.jpg binary
 *.zip binary
+
+# Final evaluation output hashes are byte-exact; preserve original newlines.
+/results/final/*.csv -text
+/results/final/*.json -text
