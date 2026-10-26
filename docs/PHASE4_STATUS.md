@@ -10,7 +10,7 @@ Saved at the project owner's request to wrap up on 26 October 2026.
 - Both datasets' full-tier OOF files were checked against Phase 3 and matched.
 - Tanzania completed all 465 fold fits. Bangladesh was completing the final missingness conditions when this checkpoint was written (194 of 206 total comparisons finished).
 
-The existing local experiment process is allowed to finish. Progress is in `tmp/phase4_run.log`. Successful completion writes `results/resources/run_metadata.json` last, with hashes of all aggregate outputs. The expected total is 1,030 fold fits. A partial `fold_metrics.csv` alone does not establish completion.
+Update before closing: the experiment process finished successfully with all 206 comparisons and 1,030 fold fits. Aggregate outputs and final metadata are saved locally under `results/resources/`; verification is still pending. The completed log is `tmp/phase4_run.log`. Successful completion writes `results/resources/run_metadata.json` last, with hashes of all aggregate outputs. The expected total is 1,030 fold fits. A partial `fold_metrics.csv` alone does not establish completion.
 
 ## Next session
 
