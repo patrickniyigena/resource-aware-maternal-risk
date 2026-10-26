@@ -1,6 +1,6 @@
 {
   "protocol_version": "1.0",
-  "config_sha256": "98281b17cd2d7fa71bfd8877fd25c961984ca6e245dbdc2f9621a2f090974698",
+  "config_sha256": "0e18c2366ad41135cab67989307d4f0feee19eb6d5646c114f17a3aabff06a30",
   "sklearn_version": "1.8.0",
   "source_sha256": {
     "data/raw/tanzania_v1/metadata.pdf": "1f405a92984ffb10b3974d807b1ffdddd523e091ef4c08893b265068e56542b9",

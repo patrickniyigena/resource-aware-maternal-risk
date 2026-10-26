@@ -10,6 +10,7 @@ import sklearn
 from maternal_risk.acquisition import verify_file
 from maternal_risk.data import ROOT, load_dataset
 from maternal_risk.preparation import prepare_data
+from maternal_risk.provenance import text_sha256
 from maternal_risk.splitting import make_splits
 
 
@@ -53,7 +54,7 @@ def prepare_protocol(root: Path = ROOT) -> dict[str, Any]:
         verify_file(root / entry["path"], entry)
     report: dict[str, Any] = {
         "protocol_version": config["protocol_version"],
-        "config_sha256": hashlib.sha256(config_bytes).hexdigest(),
+        "config_sha256": text_sha256(root / "configs/protocol_v1.json"),
         "sklearn_version": sklearn.__version__,
         "source_sha256": {e["path"]: e["sha256"] for e in source["files"]},
         "datasets": {},

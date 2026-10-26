@@ -1,5 +1,6 @@
 {
   "scope": "full_feature_development_cv_only",
+  "text_hash_policy": "SHA-256 after CRLF-to-LF normalization",
   "test_predictions_generated": false,
   "config": {
     "version": "baseline_v1",
@@ -37,12 +38,13 @@
     "latency_repeats": 50
   },
   "input_and_code_sha256": {
-    "configs\\baselines_v1.json": "61565b8e7e49ce3703136412bccc5454d4a37d250447944d5eedb874c2a55dcc",
-    "configs\\protocol_v1.json": "98281b17cd2d7fa71bfd8877fd25c961984ca6e245dbdc2f9621a2f090974698",
-    "results\\protocol\\v1_summary.json": "726e7ef2ace754dc9404975615bea1d85cab486ae1251f4b23b663c4202cea4b",
-    "src\\maternal_risk\\modeling.py": "12f18354e8434fc39b8df3c4d3a0bb7d33f35f8bedac9a63508ba9630abeffbc",
-    "src\\maternal_risk\\evaluation.py": "5bf90240d8a5c6561849b0c81d60f39a375e2769003e213d9aaf4c812736f97a",
-    "src\\maternal_risk\\training.py": "862a7c05631a5b51ce77912672b875e47e444885bb0cb9a8137dd81eb418754b"
+    "configs/baselines_v1.json": "9de86d2fc190f0f6ebb172fc42ed3c3cea5294685ec19c73659bf483e637319f",
+    "configs/protocol_v1.json": "0e18c2366ad41135cab67989307d4f0feee19eb6d5646c114f17a3aabff06a30",
+    "results/protocol/v1_summary.json": "c362e4ee216930424b741e089b9aec8479b16b72ea7a5bdb030e1e3fe1ea9271",
+    "src/maternal_risk/modeling.py": "4339526ce821339b05a93e98a620482f96df90a376b7fc87fe19542cf0ac4fb5",
+    "src/maternal_risk/evaluation.py": "5f8ea6a8409791bb4474218e29322046a97d4ebc78c8bc88fac6495899b4aec0",
+    "src/maternal_risk/training.py": "3cfd08b75c153ee9fb6340e955e8739d03c541c0937aa942f2411d70c0cced74",
+    "src/maternal_risk/provenance.py": "4975a3d9c454eeb8fa8fb56178df5f4f277ea31cbbf53f8b1335e14bf18ae3a3"
   },
   "versions": {
     "numpy": "2.4.3",

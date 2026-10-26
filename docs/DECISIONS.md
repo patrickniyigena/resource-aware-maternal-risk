@@ -25,3 +25,7 @@ The pressure-order check changes the paper-only Bangladesh preparation: 19 recor
 Fix five model configurations in `configs/baselines_v1.json` before training. Fit preprocessing independently inside each of the frozen development folds, using explicit feature selectors. Reject source/config checksum drift, probability-class mismatches, and invalid validation coverage. Keep test records out of the training runner. Save only aggregate metrics to Git; local fold pipelines and out-of-fold records remain ignored.
 
 Normalize validated probability rounding drift in float64 before log loss (maximum sum tolerance 1e-6); reject larger errors. This corrects numerical representation, not calibration. Full-feature comparisons are preliminary and do not finalize the safety-prioritized model selection.
+
+## 2026-10-26: portable provenance correction
+
+Normalize line endings only when fingerprinting Git-controlled code/configuration/aggregate JSON. Git converts text line endings, so byte-exact fingerprints of these files could reject an identical fresh checkout. Migrate the protocol configuration fingerprint only after validating all frozen cohort/split digests. Preserve byte-exact raw and prepared-data checksums. No scientific rules or partition memberships change.

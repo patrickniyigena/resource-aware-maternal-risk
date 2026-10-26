@@ -14,7 +14,7 @@ Sources: [SimpleImputer](https://scikit-learn.org/stable/modules/generated/sklea
 
 The loader verifies the protocol configuration hash and all prepared artifact hashes before selecting development records. It returns no held-out records to the training runner. Each model uses the same five development folds; runtime checks enforce group isolation, class/probability alignment, and exactly one out-of-fold prediction per development record. Predictions from each saved and reloaded pipeline are checked against its in-memory output.
 
-The run metadata records settings, versions, OS/CPU, and hashes of the protocol, frozen summary, modeling configuration, and executed implementation. Source/config paths may use the original host's separator; notebook verification handles either separator.
+The run metadata records settings, versions, OS/CPU, and hashes of the protocol, frozen summary, modeling configuration, and executed implementation. Code/configuration/aggregate-JSON fingerprints normalize CRLF to LF so identical Git checkouts verify on Windows and Linux. Source-data and prepared-artifact checksums remain byte-exact. Provenance paths use portable forward slashes.
 
 ## Metrics
 

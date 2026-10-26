@@ -12,6 +12,7 @@ import pandas as pd
 
 from maternal_risk.evaluation import classification_metrics
 from maternal_risk.modeling import build_pipeline, load_development
+from maternal_risk.provenance import text_sha256
 
 
 class ModelingTests(unittest.TestCase):
@@ -102,6 +103,15 @@ class ModelingTests(unittest.TestCase):
         self.assertIsNone(result["high_risk_recall"])
         self.assertIsNone(result["severe_under_triage"])
         self.assertIsNone(result["high_to_mid"])
+
+    def test_text_hashes_are_portable_across_line_endings(self) -> None:
+        """Git text normalization must not invalidate source provenance."""
+        with tempfile.TemporaryDirectory() as folder:
+            unix = Path(folder) / "unix.py"
+            windows = Path(folder) / "windows.py"
+            unix.write_bytes(b"a\nb\n")
+            windows.write_bytes(b"a\r\nb\r\n")
+            self.assertEqual(text_sha256(unix), text_sha256(windows))
 
     def test_invalid_probabilities_fail(self) -> None:
         """Reject probabilities with a mismatched class dimension."""

@@ -108,3 +108,7 @@ Use the project virtual environment. Raw records stay unchanged. Prepared featur
 ## 10. Remaining limits
 
 Units and label provenance are constrained and documented, not independently resolved. No clinical deployment claim is supported. Site/time/patient linkage validation is unavailable. Scope and thresholds may require instructor review, but no external approval is presumed. Phase 3 development baseline models are complete. Calibration, explanations, resource experiments, and final test predictions remain future work.
+
+### Portable text provenance
+
+Configuration SHA-256 normalizes CRLF to LF. Raw files and prepared CSV artifacts retain byte-exact checksums. The configuration fingerprint was migrated to this policy after checking every frozen artifact; cohort rows, labels, folds, and their checksums are unchanged.

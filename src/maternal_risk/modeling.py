@@ -18,6 +18,7 @@ from sklearn.tree import DecisionTreeClassifier
 from xgboost import XGBClassifier
 
 from maternal_risk.data import ROOT
+from maternal_risk.provenance import text_sha256
 
 
 @dataclass
@@ -48,7 +49,10 @@ def load_development(dataset: str, root: Path = ROOT) -> DevelopmentData:
     report = json.loads(
         (root / "results/protocol/v1_summary.json").read_text()
     )
-    if hashlib.sha256(config_bytes).hexdigest() != report["config_sha256"]:
+    if (
+        text_sha256(root / "configs/protocol_v1.json")
+        != report["config_sha256"]
+    ):
         raise ValueError("Protocol configuration changed after freezing")
     for relative, expected in report["datasets"][dataset][
         "artifact_sha256"

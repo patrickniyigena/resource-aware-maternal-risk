@@ -1,6 +1,5 @@
 """Run prespecified full-feature baselines on development folds only."""
 
-import hashlib
 import importlib.metadata
 import json
 import logging
@@ -18,6 +17,7 @@ from sklearn.exceptions import ConvergenceWarning
 from maternal_risk.data import ROOT
 from maternal_risk.evaluation import classification_metrics
 from maternal_risk.modeling import build_pipeline, load_development
+from maternal_risk.provenance import text_sha256
 
 LOGGER = logging.getLogger(__name__)
 SCALARS = ["macro_f1", "high_risk_recall", "severe_under_triage", "log_loss"]
@@ -154,17 +154,21 @@ def run_baselines(root: Path = ROOT) -> pd.DataFrame:
         root / "results/protocol/v1_summary.json",
         *[
             Path(__file__).with_name(name)
-            for name in ["modeling.py", "evaluation.py", "training.py"]
+            for name in [
+                "modeling.py",
+                "evaluation.py",
+                "training.py",
+                "provenance.py",
+            ]
         ],
     ]
     provenance = {
         "scope": config["scope"],
+        "text_hash_policy": "SHA-256 after CRLF-to-LF normalization",
         "test_predictions_generated": False,
         "config": config,
         "input_and_code_sha256": {
-            str(path.relative_to(root)): hashlib.sha256(
-                path.read_bytes()
-            ).hexdigest()
+            path.relative_to(root).as_posix(): text_sha256(path)
             for path in sources
         },
         "versions": {
