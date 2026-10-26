@@ -1,12 +1,12 @@
-# Technical handoff to report and slide authors
+# Shared evidence index for the report and slides
 
 ## Ownership
 
-The project owner handles all technical work. Report and slide authors are responsible for drafting and presentation design. Their names and course deadlines are still to be confirmed.
+Updated 27 October 2026: the project owner and coding assistant handle the technical work, dashboard, report writing, and slide design together. This file remains the evidence index for drafting; there is no pending external author assignment. Course deadlines and format requirements remain to be confirmed.
 
 ## Current evidence status
 
-Phase 1 acquisition and initial EDA are complete. Use `DATA_AUDIT.md`, `DATA_COMPATIBILITY.md`, the executed EDA notebook, and `results/audit/` for verified dataset facts. Development model results are available in the Phase 3 and Phase 4 evidence sections below; held-out test results are not yet available. Tanzania is binary; Bangladesh has 6,103 raw rows and 6,058 after reproducing paper filters. Do not present anticipated model performance as a finding.
+Phase 1 acquisition and initial EDA are complete. Use `DATA_AUDIT.md`, `DATA_COMPATIBILITY.md`, the executed EDA notebook, and `results/audit/` for verified dataset facts. Development results and final Phase 6 held-out results are available in the evidence sections below. Tanzania is binary; Bangladesh has 6,103 raw rows and 6,058 after reproducing paper filters. Do not present anticipated model performance as a finding.
 
 ## Handoff package for each milestone
 
@@ -23,8 +23,8 @@ Label all development-stage evidence PRELIMINARY. In Week 14, supply a frozen ev
 
 ## Pending
 
-- Report author(s): unassigned.
-- Slide author(s): unassigned.
+- Report drafting: project owner with coding-assistant support (Phase 8).
+- Slide drafting/design: same working pair (Phase 9).
 - Course deadline and format: not yet provided.
 - Frozen evaluation methods revision: `a440723`; final evidence: `results/final/metadata.json` and the Phase 6 artifacts below.
 

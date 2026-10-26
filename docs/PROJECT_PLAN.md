@@ -21,7 +21,7 @@ The objective is to quantify the trade-off between available clinical measuremen
 - Compare Logistic Regression, Decision Tree, Random Forest, and XGBoost.
 - Evaluate macro-F1, high-risk recall, confusion matrices, severe under-triage, model size, and inference time.
 - Include calibration, SHAP, robustness, error analysis, a lightweight prototype, a final report, and a presentation.
-- Work through course Weeks 10Ã¢â‚¬â€œ15.
+- Work through course Weeks 10ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“15.
 
 ### Planning recommendations
 
@@ -42,15 +42,21 @@ Keep cross-dataset transfer, extensive hyperparameter searches, and deployment b
 
 ## 3. Ownership and single-developer workflow
 
-Per the project owner's instruction on 26 October 2026, **you own all technical work**. Report and slide authoring belong to other group members; their individual assignments remain to be confirmed. The group membership stays unchanged.
+Updated 27 October 2026: **you and the coding assistant handle the complete
+project**, including implementation, dashboard, report, slides, and submission
+preparation. The earlier exclusion of report/slide authoring is superseded.
+Group membership and any required contribution disclosures remain unchanged;
+record actual contributions accurately.
 
-| Owner | Responsibilities | Handoff |
+| Owner | Responsibilities | Outputs |
 | --- | --- | --- |
-| You: technical owner | Data acquisition and audit, technical literature review, protocol, preprocessing, models, experiments, evaluation, SHAP, prototype, tests, reproducibility, Git, and code release | Verified methods notes, aggregate results, figures, citations, limitations, and demo instructions |
-| Report author(s): to be assigned | Report drafting, narrative literature synthesis, bibliography formatting, report layout and final PDF | Draft for your technical accuracy review |
-| Slide author(s): to be assigned | Slide design, presentation narrative, speaker coordination, and final deck | Draft for your technical accuracy review |
+| Project owner, assisted by the coding assistant | Research implementation, evaluation, dashboard, testing, reproducibility, Git | Verified code, models, aggregate evidence, and runnable dashboard |
+| Same working pair | Literature synthesis, report writing, citations, layout, review | Editable report, bibliography, and final PDF |
+| Same working pair | Slide narrative/design, speaker notes, demo preparation | Editable deck, PDF export, and rehearsal/demo script |
+| Project owner | Course requirements, final review, presentation, submission confirmation | Approved deliverables and submission receipt |
 
-You provide evidence and review numerical/technical claims; you are not responsible for writing the report or designing slides. Keep `docs/TECHNICAL_HANDOFF.md` current so the authors can work without reverse-engineering notebooks.
+Keep `docs/TECHNICAL_HANDOFF.md` as the shared evidence index for writing and
+presentation preparation; no external author assignment is required to proceed.
 
 Run technical work sequentially: data audit -> frozen protocol -> one end-to-end baseline -> all full-feature baselines -> resource tiers -> missingness experiments -> evaluation and explanations -> prototype -> reproduction and release. Finish each milestone before expanding experiment scope. Cross-dataset transfer and larger searches remain optional.
 
@@ -69,9 +75,9 @@ Use a weekly milestone review and a midweek blocker check. Record decisions in `
 
 ### Step 1: confirm the course requirements
 
-Record the submission date/time/time zone, grading criteria, report template and page limit, presentation duration, required source files, collaboration rules, and any AI-use disclosure. Convert course Weeks 10Ã¢â‚¬â€œ15 into calendar dates only after checking the course schedule.
+Record the submission date/time/time zone, grading criteria, report template and page limit, presentation duration, required source files, collaboration rules, and any AI-use disclosure. Convert course Weeks 10ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“15 into calendar dates only after checking the course schedule.
 
-Create a requirement-to-deliverable checklist. Confirm report/slide authors and what is mandatory versus optional; all technical work has one owner.
+Create a requirement-to-deliverable checklist. Confirm what is mandatory versus optional; report and slide authoring are included in our work.
 
 ### Step 2: establish the reproducible workspace
 
@@ -202,9 +208,9 @@ Refit selected pipelines on development data and evaluate the prespecified final
 
 Compare datasets only at the level justified by the compatibility audit. Separate side-by-side findings from true external validation. Cross-dataset transfer requires aligned predictors, units, target semantics, and a source-trained preprocessing pipeline, without target-test tuning. Omit it if these conditions cannot be met.
 
-### Step 16: build a lightweight local prototype
+### Step 16: build the local inference and research dashboard
 
-Implement a small local interface after the model input schema is frozen. A notebook or simple Python web interface is sufficient; choose the interface based on course expectations and available time.
+Build a local dashboard using the frozen pipelines and reusable Python modules. A dashboard is now a required project deliverable, with inference, aggregate visualizations, and usage guidance. See `DASHBOARD_PLAN.md` for scope and acceptance criteria. Keep notebooks as reproducible analysis artifacts; the dashboard provides the interactive demonstration.
 
 The demonstration should:
 
@@ -217,9 +223,9 @@ The demonstration should:
 
 Verify normal inputs, invalid inputs, missing inputs, unsupported scenarios, and agreement between interface predictions and pipeline predictions. If no model is appropriate for a requested scenario, display that limitation clearly. Include an abstention policy only if its threshold and coverage/error trade-off were evaluated on development data.
 
-### Step 17: hand off evidence for report and presentation drafts
+### Step 17: write the report and presentation drafts
 
-Report and slide authors own this step. You supply the technical handoff and review factual accuracy. Recommended report sequence: abstract; introduction and question; related work; datasets and label provenance; methods and experimental protocol; results; explanations and error analysis; prototype; limitations and ethical considerations; conclusion; references; reproducibility appendix and contributions.
+We own this step, including drafting, design, citations, and factual review. Use the shared evidence index and frozen artifacts. Recommended report sequence: abstract; introduction and question; related work; datasets and label provenance; methods and experimental protocol; results; explanations and error analysis; prototype; limitations and ethical considerations; conclusion; references; reproducibility appendix and contributions.
 
 Prepare a concise presentation around: problem, research question, data, tier design, validation, principal results, safety/error trade-offs, explanation example, prototype, limitations, and conclusion. Set slide count to the allotted speaking time. Use the same frozen figures and values as the report.
 
@@ -298,15 +304,26 @@ Critical path: requirements -> dataset/label audit -> frozen protocol -> baselin
 
 Writing, literature review, and prototype interface sketching can progress alongside modeling. The prototype's prediction integration must wait for a stable input schema and pipeline.
 
-## 12. Immediate next actions
+## 12. Remaining phases and immediate next actions
 
-1. Obtain the course rubric, deadline, report template, and presentation duration.
-2. Confirm report and slide authors; enter actual milestone dates. You own the technical work.
-3. Initialize version control and the environment; choose and record dataset versions.
-4. Download and audit both datasets, prioritizing target definitions and prediction-time availability.
-5. Approve the data compatibility matrix and freeze the first experimental protocol.
+Phases 1–6 are complete. The sequence below governs the remaining work;
+course-week labels above retain the original proposal schedule.
 
-Phase 1 acquisition and initial EDA are complete; see `DATA_AUDIT.md` and `DATA_COMPATIBILITY.md`. The downloaded Tanzania target is binary, while Bangladesh has three classes. Phase 2 has frozen separate task definitions, feature tiers, parsing rules, and grouped partitions in `EXPERIMENT_PROTOCOL.md`. Unresolved unit and label assumptions are constrained explicitly; Phases 3 and 4 have completed development-only baselines, resource tiers, ablations, and missingness experiments. Phase 5 has completed nested calibration, grouped explanations, error analysis, and frozen research comparison recipes. Phase 6 has completed frozen held-out evaluation with paired duplicate-group intervals, final pipeline artifacts, and a model card. See FINAL_FINDINGS.md. Phase 7 prototype integration, clean reproduction, and submission artifacts remain future work.
+| Phase | Work | Completion evidence |
+| --- | --- | --- |
+| 7 — Dashboard and inference | Reusable inference/validation module; supported dataset/tier routing; synthetic examples; results explorer; usage guide; interface tests | Runnable local dashboard, launch guide, tested pipeline parity, demo screenshots |
+| 8 — Final report | Verify literature/background claims; draft all sections; integrate final results and dashboard; citations, limitations, reproducibility, and contribution disclosure | Editable report and bibliography plus visually reviewed PDF |
+| 9 — Slides and demonstration | Build narrative and editable slides from the report; speaker notes; timed demo and rehearsal questions | Editable deck, reviewed PDF, and synthetic demo script |
+| 10 — Reproduction and submission | Clean-environment run; reconcile all numbers; inspect final exports; confirm rubric; create archive, manifest, and checksums | Verified reproduction guide, submission-ready package, and receipt after submission |
+
+Next: implement Phase 7 according to `DASHBOARD_PLAN.md`. Report drafting can
+start alongside dashboard work using the frozen evidence; final screenshots and
+demo instructions follow dashboard validation. Confirm rubric, deadline, report
+length/template, and presentation duration before final layout and packaging.
+These missing course details do not block dashboard implementation or drafting.
+No new model selection or test-set tuning is part of these phases.
+
+Phase 1 acquisition and initial EDA are complete; see `DATA_AUDIT.md` and `DATA_COMPATIBILITY.md`. The downloaded Tanzania target is binary, while Bangladesh has three classes. Phase 2 has frozen separate task definitions, feature tiers, parsing rules, and grouped partitions in `EXPERIMENT_PROTOCOL.md`. Unresolved unit and label assumptions are constrained explicitly; Phases 3 and 4 have completed development-only baselines, resource tiers, ablations, and missingness experiments. Phase 5 has completed nested calibration, grouped explanations, error analysis, and frozen research comparison recipes. Phase 6 has completed frozen held-out evaluation with paired duplicate-group intervals, final pipeline artifacts, and a model card. See FINAL_FINDINGS.md. Phases 7–10 cover the dashboard, our report and slides, clean reproduction, and submission artifacts.
 
 ### Phase 5 scope decision
 

@@ -10,7 +10,8 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 - [ ] Code, data, model, demo, and archive requirements confirmed.
 - [ ] Contribution and AI-use disclosure requirements confirmed.
 - [x] Single technical owner agreed: project owner.
-- [ ] Report/slide authors, review arrangements, and milestone dates recorded.
+- [x] Report and slide drafting assigned to the project owner with coding-assistant support.
+- [ ] Course milestone dates and final review schedule recorded.
 
 ## Data and study design
 
@@ -42,10 +43,14 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 - [x] Findings distinguish label prediction from demonstrated clinical safety.
 - [x] Cross-dataset claims match the compatibility and evaluation evidence.
 
-## Prototype and reproducibility
+## Dashboard and reproducibility
 
 - [x] Saved model includes required preprocessing and label/input schema.
 - [ ] Supported measurement scenarios route to the correct pipelines.
+- [ ] Dashboard supports inference, aggregate result exploration, and usage guidance.
+- [ ] Development and held-out results are clearly distinguished in visualizations.
+- [ ] Missing models, unresolved source units, and unsupported inputs have clear behavior.
+- [ ] Dashboard opens locally from documented commands without storing patient inputs.
 - [ ] Valid, invalid, missing, and unsupported inputs checked.
 - [ ] Demo predictions agree with the saved pipeline.
 - [ ] Synthetic examples and research-only context included.

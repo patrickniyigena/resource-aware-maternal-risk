@@ -26,7 +26,7 @@ Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 
 - [Full project roadmap](docs/PROJECT_PLAN.md)
 - [Final submission checklist](docs/SUBMISSION_CHECKLIST.md)
 
-The roadmap follows the proposal's course Weeks 10ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“15. Calendar dates and final submission requirements must be filled in from the course rubric.
+The roadmap follows the proposal's course Weeks 10ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ15. Calendar dates and final submission requirements must be filled in from the course rubric.
 
 ## Intended outputs
 
@@ -53,9 +53,9 @@ Open `notebooks/01_data_audit_eda.ipynb` in VS Code for interactive EDA. The not
 
 ## Ownership and next milestone
 
-You own all technical implementation, experiments, evaluation, the prototype, reproducibility, and Git. Other group members own report and slide authoring; you provide evidence and review technical accuracy.
+We will handle the complete project together: implementation, experiments, evaluation, dashboard, reproducibility, Git, report writing, and slide preparation. This supersedes the earlier plan to delegate report and slides to other members.
 
-The next milestone is Phase 7: prototype integration and synthetic-input validation using the frozen pipelines. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
+Next is **Phase 7: the local dashboard**, covering inference, results visualization, and usage guidance with synthetic examples. Then Phase 8 completes the report, Phase 9 the slides and demo, and Phase 10 reproduction and submission packaging. See the [dashboard plan](docs/DASHBOARD_PLAN.md), [remaining phases](docs/PROJECT_PLAN.md#12-remaining-phases-and-immediate-next-actions), and [shared evidence index](docs/TECHNICAL_HANDOFF.md).
 
 ## Code quality
 
@@ -139,7 +139,7 @@ python scripts/summarize_final.py
 python scripts/run_eda.py --notebook notebooks/06_final_evaluation.ipynb
 ```
 
-Run after reproducing Phases 1–5. The evaluator refits four frozen recipes on
+Run after reproducing Phases 1â€“5. The evaluator refits four frozen recipes on
 development data, then evaluates the fixed test partitions. Completed reruns
 verify saved artifacts; an interrupted run requires inspection before recovery.
 Aggregate evidence and figures are tracked; models and individual predictions

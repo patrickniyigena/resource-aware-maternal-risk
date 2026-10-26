@@ -66,3 +66,17 @@ zero-event bootstrap limitation. Prototype work uses these saved artifacts.
 Final aggregate files retain byte-exact line endings via `.gitattributes`,
 matching the frozen evaluator output checksums across Git checkouts. This
 packaging correction changes no evaluation code, predictions, or statistics.
+
+
+## 27 October 2026: dashboard and complete authorship scope
+
+The project owner explicitly approved pushing the three Phase 6 commits,
+including aggregate evaluation results, to the configured private repository.
+Individual records and model binaries remain excluded.
+
+The user requested a dashboard for inference, visualization, and explaining how
+the tool can be used. Phase 7 now requires this dashboard; see DASHBOARD_PLAN.md.
+The earlier report/slide delegation decision is superseded: the project owner
+and coding assistant will also draft the report and slides. Remaining phases
+are 7 dashboard, 8 report, 9 slides/demo, and 10 reproduction/submission.
+This change does not reopen model selection or held-out evaluation.
