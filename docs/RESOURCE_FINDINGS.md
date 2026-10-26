@@ -12,6 +12,14 @@ For Bangladesh, Random Forest's non-laboratory T3 tier has mean macro-F1 0.8737 
 
 The Random Forest examples connect to the strongest full-feature macro-F1 model in Phase 3; they are not the final recall-prioritized selection. Notebook 04 and the aggregate CSVs retain every model, including the majority baseline. Tanzania and Bangladesh have different class definitions and source fields, so a score difference across datasets is not a comparison of clinical quality.
 
+## Intermittent missingness
+
+At 75% additional group masking in validation only, Bangladesh Random Forest's mean high-risk recall falls from 0.9845 to 0.3339, and high-to-low errors rise from 0.0025 to 0.4047 of true-high records. Training with the same masking scheme improves these values to 0.5966 recall and 0.1960 high-to-low error, but macro-F1 remains 0.5941 versus the original 0.9905. Matching the simulated training missingness helps under this simulation; it does not recover full-information performance or validate real access conditions.
+
+Tanzania demonstrates a different trade-off. With 75% validation-only masking, Logistic Regression's recall drops from 0.8947 to 0.2415. When both training and validation are masked, recall rises to 0.9834 while macro-F1 falls to 0.4021, close to the majority reference of 0.3846. Decision Tree shows the same pattern: recall 0.9672 with macro-F1 0.4153 under training-plus-validation masking. The combination is consistent with a strong tendency toward the majority high-risk label, not broadly improved class discrimination. These comparisons show why recall must be read together with class balance and confusion matrices.
+
+The means at nonzero rates average seeds within each fold first. The plotted standard deviations are fold variability, not confidence intervals. Missingness effects differ by model and masking mode; no one simulation establishes a clinically safe missing-data policy.
+
 ## Cleaning sensitivity
 
 The paired sensitivity table reports what happens when positive finite reversed/equal source BP pairs are retained. The primary rule still sets those pairs to missing. No cohort membership or frozen split changes, and the sensitivity results do not select a different preparation rule.

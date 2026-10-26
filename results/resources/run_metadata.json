@@ -1,0 +1,1045 @@
+{
+  "scope": "development_cv_only",
+  "test_predictions_generated": false,
+  "config": {
+    "version": "resources_v1",
+    "seed": 20261026,
+    "scope": "development_cv_only",
+    "rates": [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "mask_seeds": [
+      11,
+      22,
+      33
+    ],
+    "modes": [
+      "validation_only",
+      "train_and_validation"
+    ],
+    "shortlist_size": 2,
+    "eligibility_margin": 0.01,
+    "latency_warmup": 5,
+    "latency_repeats": 50,
+    "mask_policy": "Bernoulli per row and measurement group; BP paired; original missingness preserved; nested rates; model-independent draws",
+    "groups": {
+      "tanzania": {
+        "age": [
+          "age"
+        ],
+        "temperature": [
+          "temperature_source"
+        ],
+        "pulse": [
+          "pulse_bpm"
+        ],
+        "blood_pressure": [
+          "systolic_mmhg",
+          "diastolic_mmhg"
+        ],
+        "glucose": [
+          "glucose_source"
+        ]
+      },
+      "bangladesh": {
+        "age": [
+          "age"
+        ],
+        "temperature": [
+          "temperature_f"
+        ],
+        "pulse": [
+          "pulse_bpm"
+        ],
+        "blood_pressure": [
+          "systolic_mmhg",
+          "diastolic_mmhg"
+        ],
+        "bmi": [
+          "bmi"
+        ],
+        "hba1c": [
+          "hba1c_source"
+        ],
+        "glucose": [
+          "glucose_source"
+        ]
+      }
+    }
+  },
+  "shortlists": {
+    "tanzania": [
+      "logistic_regression",
+      "decision_tree"
+    ],
+    "bangladesh": [
+      "random_forest",
+      "xgboost"
+    ]
+  },
+  "scenarios": {
+    "tanzania/T0": {
+      "family": "tier",
+      "columns": [
+        "age"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/T1": {
+      "family": "tier",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/T2": {
+      "family": "tier",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/T3": {
+      "family": "tier",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/without_age": {
+      "family": "ablation",
+      "columns": [
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/without_temperature": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/without_pulse": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "temperature_source",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/without_blood_pressure": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/without_glucose": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/add_glucose": {
+      "family": "laboratory",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/retain_source_bp": {
+      "family": "sensitivity",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/missing_reference": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "tanzania/missing_validation_only_25_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.25,
+      "mask_seed": 11
+    },
+    "tanzania/missing_validation_only_25_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.25,
+      "mask_seed": 22
+    },
+    "tanzania/missing_validation_only_25_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.25,
+      "mask_seed": 33
+    },
+    "tanzania/missing_validation_only_50_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.5,
+      "mask_seed": 11
+    },
+    "tanzania/missing_validation_only_50_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.5,
+      "mask_seed": 22
+    },
+    "tanzania/missing_validation_only_50_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.5,
+      "mask_seed": 33
+    },
+    "tanzania/missing_validation_only_75_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.75,
+      "mask_seed": 11
+    },
+    "tanzania/missing_validation_only_75_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.75,
+      "mask_seed": 22
+    },
+    "tanzania/missing_validation_only_75_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.75,
+      "mask_seed": 33
+    },
+    "tanzania/missing_train_and_validation_25_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.25,
+      "mask_seed": 11
+    },
+    "tanzania/missing_train_and_validation_25_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.25,
+      "mask_seed": 22
+    },
+    "tanzania/missing_train_and_validation_25_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.25,
+      "mask_seed": 33
+    },
+    "tanzania/missing_train_and_validation_50_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.5,
+      "mask_seed": 11
+    },
+    "tanzania/missing_train_and_validation_50_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.5,
+      "mask_seed": 22
+    },
+    "tanzania/missing_train_and_validation_50_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.5,
+      "mask_seed": 33
+    },
+    "tanzania/missing_train_and_validation_75_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.75,
+      "mask_seed": 11
+    },
+    "tanzania/missing_train_and_validation_75_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.75,
+      "mask_seed": 22
+    },
+    "tanzania/missing_train_and_validation_75_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.75,
+      "mask_seed": 33
+    },
+    "bangladesh/T0": {
+      "family": "tier",
+      "columns": [
+        "age"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/T1": {
+      "family": "tier",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/T2": {
+      "family": "tier",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/T3": {
+      "family": "tier",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/T4": {
+      "family": "tier",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/without_age": {
+      "family": "ablation",
+      "columns": [
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/without_temperature": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/without_pulse": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "temperature_f",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/without_blood_pressure": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/without_bmi": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/without_hba1c": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/without_glucose": {
+      "family": "ablation",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/add_hba1c": {
+      "family": "laboratory",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/add_glucose": {
+      "family": "laboratory",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/retain_source_bp": {
+      "family": "sensitivity",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/missing_reference": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "none",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    "bangladesh/missing_validation_only_25_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.25,
+      "mask_seed": 11
+    },
+    "bangladesh/missing_validation_only_25_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.25,
+      "mask_seed": 22
+    },
+    "bangladesh/missing_validation_only_25_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.25,
+      "mask_seed": 33
+    },
+    "bangladesh/missing_validation_only_50_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.5,
+      "mask_seed": 11
+    },
+    "bangladesh/missing_validation_only_50_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.5,
+      "mask_seed": 22
+    },
+    "bangladesh/missing_validation_only_50_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.5,
+      "mask_seed": 33
+    },
+    "bangladesh/missing_validation_only_75_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.75,
+      "mask_seed": 11
+    },
+    "bangladesh/missing_validation_only_75_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.75,
+      "mask_seed": 22
+    },
+    "bangladesh/missing_validation_only_75_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "validation_only",
+      "rate": 0.75,
+      "mask_seed": 33
+    },
+    "bangladesh/missing_train_and_validation_25_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.25,
+      "mask_seed": 11
+    },
+    "bangladesh/missing_train_and_validation_25_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.25,
+      "mask_seed": 22
+    },
+    "bangladesh/missing_train_and_validation_25_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.25,
+      "mask_seed": 33
+    },
+    "bangladesh/missing_train_and_validation_50_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.5,
+      "mask_seed": 11
+    },
+    "bangladesh/missing_train_and_validation_50_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.5,
+      "mask_seed": 22
+    },
+    "bangladesh/missing_train_and_validation_50_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.5,
+      "mask_seed": 33
+    },
+    "bangladesh/missing_train_and_validation_75_seed11": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.75,
+      "mask_seed": 11
+    },
+    "bangladesh/missing_train_and_validation_75_seed22": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.75,
+      "mask_seed": 22
+    },
+    "bangladesh/missing_train_and_validation_75_seed33": {
+      "family": "missingness",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "mode": "train_and_validation",
+      "rate": 0.75,
+      "mask_seed": 33
+    }
+  },
+  "fold_fits": 1030,
+  "text_hash_policy": "SHA-256 after CRLF-to-LF normalization",
+  "input_and_code_sha256": {
+    "configs/resources_v1.json": "17a9957e6b4082b60c3133102007fad6ca0ac62fe07f057a346188c79ca67fe5",
+    "docs/RESOURCE_METHODS.md": "4688ca704f9c003859bb842ad60f4db8eee3e593d279e23f854b5c7e22c8bfee",
+    "configs/baselines_v1.json": "9de86d2fc190f0f6ebb172fc42ed3c3cea5294685ec19c73659bf483e637319f",
+    "configs/protocol_v1.json": "0e18c2366ad41135cab67989307d4f0feee19eb6d5646c114f17a3aabff06a30",
+    "results/protocol/v1_summary.json": "c362e4ee216930424b741e089b9aec8479b16b72ea7a5bdb030e1e3fe1ea9271",
+    "results/baselines/summary.csv": "5d3f8e269a7b09ccf707007e33a17c713d2f3f13611dc67139caa515847da660",
+    "results/baselines/run_metadata.json": "db9832ff95679babb2bbbaa34cde0f9b42b0f8be789dbd2691e6470063d5a530",
+    "src/maternal_risk/resources.py": "a918e4b33f1fd32a853c8dde287be2fd7eb98121eb288d4d15df97f99b05c4ee",
+    "src/maternal_risk/resource_training.py": "5db279c0244d1f9a655a6188803d8c4bb8e41f1c64dcd828a6f5e6c54019cb2f",
+    "src/maternal_risk/modeling.py": "4339526ce821339b05a93e98a620482f96df90a376b7fc87fe19542cf0ac4fb5",
+    "src/maternal_risk/evaluation.py": "5f8ea6a8409791bb4474218e29322046a97d4ebc78c8bc88fac6495899b4aec0",
+    "src/maternal_risk/provenance.py": "4975a3d9c454eeb8fa8fb56178df5f4f277ea31cbbf53f8b1335e14bf18ae3a3",
+    "src/maternal_risk/training.py": "3cfd08b75c153ee9fb6340e955e8739d03c541c0937aa942f2411d70c0cced74",
+    "src/maternal_risk/data.py": "faff298aef4aa5f028e33da89317297fe43c79919fe2bb59098442c93098c179"
+  },
+  "output_sha256": {
+    "fold_metrics.csv": "baa33fd0ebf6d0811cb434b9405c5eb81742a15bfa9a4e53f3b877adcaa0de80",
+    "metrics.json": "9b7db2d32c51b557fd543223170c96a4e030dec1a3cff18f76264c7805ceccf2",
+    "missingness_summary.csv": "64a589899ff8f800948eb10d349b36ec16438b6a4b35923cec211aacb90f24a5",
+    "paired_deltas.csv": "04e7ee9e81ebd69a051fb0df80fda2c253e1315eee391e293de5c3e42c79da73",
+    "summary.csv": "44f7ed7b65549e00dd20d5a07eee99d4b9b7bd8f06e08fb5af918083bf6d2431"
+  },
+  "versions": {
+    "numpy": "2.4.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.5.3"
+  },
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "latency_method": "Single-row pipeline.predict_proba including preprocessing; laptop wall-clock; not deployment timing",
+  "uncertainty": "Sample fold SD, not CI; missingness seeds averaged within fold before SD",
+  "model_artifacts": "Pipelines serialized in memory and reload-checked; regenerate from configuration; OOF predictions local only"
+}

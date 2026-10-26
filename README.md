@@ -15,14 +15,14 @@ The intended prototype is an educational demonstration of the research, not a cl
 
 ## Project status
 
-Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Phase 2 now defines separate tasks, explicit feature tiers, fixed parsing rules, and frozen grouped splits. Unit and label-provenance limits remain explicit; Phase 3 full-feature development baselines are now complete; the test set remains reserved.
+Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Phase 2 now defines separate tasks, explicit feature tiers, fixed parsing rules, and frozen grouped splits. Unit and label-provenance limits remain explicit; Phases 3 and 4 are complete: full-feature baselines, resource tiers, measurement ablations, and missingness experiments have been verified on development folds. The test set remains reserved.
 
 - [Executed EDA notebook](notebooks/01_data_audit_eda.ipynb)
 - [Audit findings](docs/DATA_AUDIT.md)
 - [Compatibility and feature definitions](docs/DATA_COMPATIBILITY.md)
 - [Data provenance and reproduction commands](data/README.md)
 
-- [Original proposal](<AI4E_Proposal_group3 (1).pdf>)
+- [Original proposal](<AI4E_Proposal_group3 .pdf>)
 - [Full project roadmap](docs/PROJECT_PLAN.md)
 - [Final submission checklist](docs/SUBMISSION_CHECKLIST.md)
 
@@ -55,7 +55,7 @@ Open `notebooks/01_data_audit_eda.ipynb` in VS Code for interactive EDA. The not
 
 You own all technical implementation, experiments, evaluation, the prototype, reproducibility, and Git. Other group members own report and slide authoring; you provide evidence and review technical accuracy.
 
-The next milestone is Phase 4: reduced measurement tiers and missingness experiments. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
+The next milestone is Phase 5: development calibration, explanations, error analysis, and model-selection preparation. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
 
 ## Code quality
 
@@ -91,3 +91,19 @@ python scripts/run_eda.py --notebook notebooks/03_baseline_models.ipynb
 ```
 
 The comparison covers five model families on five development folds per dataset. No held-out test predictions are produced. Aggregates are tracked; fitted pipelines and record-level predictions remain local.
+
+## Phase 4: resource availability experiments
+
+- [Results and interpretation](docs/RESOURCE_FINDINGS.md)
+- [Generated evidence tables](docs/RESOURCE_RESULTS.md)
+- [Methods](docs/RESOURCE_METHODS.md)
+- [Executed resource notebook](notebooks/04_resource_experiments.ipynb)
+- [Verification status](docs/PHASE4_STATUS.md)
+
+```powershell
+python scripts/run_resource_experiments.py
+python scripts/summarize_resources.py
+python scripts/run_eda.py --notebook notebooks/04_resource_experiments.ipynb
+```
+
+The completed run contains 206 comparisons and 1,030 fold fits. Aggregate results and three figures are tracked; record-level predictions remain local. The notebook verifies provenance, development coverage, shared masks, and agreement with Phase 3 references. No final model or clinically safe tier has been selected.

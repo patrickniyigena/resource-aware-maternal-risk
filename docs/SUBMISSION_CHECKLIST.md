@@ -30,12 +30,12 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 
 - [x] Four proposed models and a simple reference baseline evaluated on development folds.
 - [ ] Frozen final configurations evaluated on the held-out test set.
-- [ ] Full-feature, reduced-tier, and measurement-ablation experiments complete.
-- [ ] Missingness simulations repeatable with recorded masks/seeds.
-- [ ] Macro-F1, high-risk recall, severe under-triage, and confusion matrices reported.
+- [x] Full-feature, reduced-tier, and measurement-ablation experiments complete on development folds.
+- [x] Missingness simulations repeatable with frozen mask rules/seeds.
+- [x] Development macro-F1, high-risk recall, severe under-triage, and confusion matrices reported.
 - [ ] Denominators, sample sizes, class support, and uncertainty provided.
 - [ ] Calibration and robustness analyses complete.
-- [ ] Model size and inference latency measured under documented conditions.
+- [x] Development model size and inference latency measured under documented conditions.
 - [ ] SHAP/importance analysis and representative error cases reviewed.
 - [ ] Final selection used development results; final test evaluation remained separate.
 - [ ] Findings distinguish label prediction from demonstrated clinical safety.

@@ -6,7 +6,7 @@ The project owner handles all technical work. Report and slide authors are respo
 
 ## Current evidence status
 
-Phase 1 acquisition and initial EDA are complete. Use `DATA_AUDIT.md`, `DATA_COMPATIBILITY.md`, the executed EDA notebook, and `results/audit/` for verified dataset facts. No model results exist yet. Tanzania is binary; Bangladesh has 6,103 raw rows and 6,058 after reproducing paper filters. Do not present anticipated model performance as a finding.
+Phase 1 acquisition and initial EDA are complete. Use `DATA_AUDIT.md`, `DATA_COMPATIBILITY.md`, the executed EDA notebook, and `results/audit/` for verified dataset facts. Development model results are available in the Phase 3 and Phase 4 evidence sections below; held-out test results are not yet available. Tanzania is binary; Bangladesh has 6,103 raw rows and 6,058 after reproducing paper filters. Do not present anticipated model performance as a finding.
 
 ## Handoff package for each milestone
 
@@ -35,3 +35,9 @@ Use `EXPERIMENT_PROTOCOL.md`, `configs/protocol_v1.json`, `results/protocol/v1_s
 ## Phase 3 evidence
 
 Use `BASELINE_METHODS.md`, `BASELINE_RESULTS.md`, notebook 03, and `results/baselines/` for development results. The experiment includes 50 fold fits and 10 model/dataset configurations. Report mean and fold standard deviation explicitly, and distinguish pooled out-of-fold confusion matrices from fold means. Do not label these as test-set or clinical-validation results. No final model has been selected.
+
+## Phase 4 evidence (development; preliminary for final submission)
+
+Use `RESOURCE_METHODS.md`, `RESOURCE_RESULTS.md`, `RESOURCE_FINDINGS.md`, notebook 04, and `results/resources/`. The 206 comparisons comprise 1,030 development fold fits. Figures are `results/figures/resource_tiers.png`, `resource_ablations.png`, and `resource_missingness.png`.
+
+Report structural removal separately from intermittent missingness, and distinguish validation-only masking from training-plus-validation masking. For missingness curves, seeds are averaged within folds before calculating fold SD; these are not confidence intervals. All 206 local prediction files passed development-coverage checks, and all 14 full-tier/zero-mask references matched Phase 3. Do not describe increased Tanzania recall under heavy training masks without also reporting the loss of macro-F1. No final model, clinically safe tier, or held-out result is available yet.
