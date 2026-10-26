@@ -26,7 +26,7 @@ Label all development-stage evidence PRELIMINARY. In Week 14, supply a frozen ev
 - Report author(s): unassigned.
 - Slide author(s): unassigned.
 - Course deadline and format: not yet provided.
-- Frozen results revision: not yet available.
+- Frozen evaluation methods revision: `a440723`; final evidence: `results/final/metadata.json` and the Phase 6 artifacts below.
 
 ## Phase 2 evidence
 
@@ -49,3 +49,20 @@ Use `REVIEW_METHODS.md`, `REVIEW_RESULTS.md`, `REVIEW_FINDINGS.md`, notebook 05,
 The review includes 40 outer candidate fits, 100 base-estimator fits, and four selected research configurations. It uses nested grouped calibration, held-out-fold permutation importance, and exact grouped Shapley attributions with training-only backgrounds. Preserve the distinction between probability calibration and the recall-first selection rule: Bangladesh full selects raw despite better calibrated log loss, while Bangladesh reduced selects sigmoid despite worse log loss.
 
 The final-evaluation recipes are frozen in `configs/final_evaluation_v1.json`; no test predictions or final all-development refits exist yet. The Bangladesh full/reduced comparison changes both model and feature set. Report class support for subgroup metrics and note the absent-class macro-F1 convention. Attributions are exploratory, with limited background/sample sizes, and do not establish clinical or causal measurement value. Individual cases and model files remain local.
+
+
+## Phase 6 evidence (final held-out evaluation)
+
+Use FINAL_METHODS.md, FINAL_RESULTS.md, FINAL_FINDINGS.md, MODEL_CARD.md,
+notebook 06, and results/final/. Figures are final_metrics.png,
+final_paired_differences.png, and final_confusions.png under results/figures/.
+Earlier phase statements about unavailable test results describe their historical
+status; this section supersedes them. Development results remain labeled as such.
+
+Report paired differences as reduced minus full, with 95% duplicate-group
+bootstrap intervals. Bangladesh reduced loses recall; Tanzania reduced gains
+high-risk recall while misclassifying more low-risk records. Bangladesh full's
+zero observed high-to-low errors and [0, 0] bootstrap interval do not establish
+zero population risk. Neither dataset establishes clinical safety. Preserve
+class denominators, unresolved units, participant-independence limitations,
+and the fact that Bangladesh full/reduced also changes the model family.

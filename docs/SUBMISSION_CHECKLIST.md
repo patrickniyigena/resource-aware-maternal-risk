@@ -29,22 +29,22 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 ## Experiments and interpretation
 
 - [x] Four proposed models and a simple reference baseline evaluated on development folds.
-- [ ] Frozen final configurations evaluated on the held-out test set.
+- [x] Frozen final configurations evaluated on the held-out test set.
 - [x] Full-feature, reduced-tier, and measurement-ablation experiments complete on development folds.
 - [x] Missingness simulations repeatable with frozen mask rules/seeds.
 - [x] Development macro-F1, high-risk recall, severe under-triage, and confusion matrices reported.
-- [ ] Denominators, sample sizes, class support, and uncertainty provided.
+- [x] Denominators, sample sizes, class support, and uncertainty provided.
 - [x] Development calibration and configured robustness analyses complete.
 - [x] Development model size and inference latency measured under documented conditions.
 - [x] Development grouped SHAP/permutation and representative error cases reviewed.
 - [x] Research comparison recipes selected on development data and frozen before test evaluation.
-- [ ] Frozen recipes evaluated on the held-out test partition.
-- [ ] Findings distinguish label prediction from demonstrated clinical safety.
-- [ ] Cross-dataset claims match the compatibility and evaluation evidence.
+- [x] Frozen recipes evaluated on the held-out test partition.
+- [x] Findings distinguish label prediction from demonstrated clinical safety.
+- [x] Cross-dataset claims match the compatibility and evaluation evidence.
 
 ## Prototype and reproducibility
 
-- [ ] Saved model includes required preprocessing and label/input schema.
+- [x] Saved model includes required preprocessing and label/input schema.
 - [ ] Supported measurement scenarios route to the correct pipelines.
 - [ ] Valid, invalid, missing, and unsupported inputs checked.
 - [ ] Demo predictions agree with the saved pipeline.

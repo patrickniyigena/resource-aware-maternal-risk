@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "configs/protocol_v1.json": "0e18c2366ad41135cab67989307d4f0feee19eb6d5646c114f17a3aabff06a30",
+    "configs/baselines_v1.json": "9de86d2fc190f0f6ebb172fc42ed3c3cea5294685ec19c73659bf483e637319f",
+    "configs/review_v1.json": "ddb0f12d52f82408b24a341de8cbcca5712cde8cdb63b30d7dd6bffe5d82f28b",
+    "results/protocol/v1_summary.json": "c362e4ee216930424b741e089b9aec8479b16b72ea7a5bdb030e1e3fe1ea9271",
+    "results/review/calibration_metadata.json": "99321da3bb255d95e11984c6467385c9f20b6713bb5dc582dd202b1f2fce302f",
+    "results/review/explanation_metadata.json": "aef226979149882fd495f7e9f425212c3c5ebbef1b60e2cc550831aa72ce7646",
+    "results/review/selected_recipes.json": "e4998f1bf19aed6e06494de6e61f0959604eed20c767b2edcbf9f4f573b298b7",
+    "configs/final_evaluation_v1.json": "9e6763334633d7b0d863e8e2082e3ead67bc421fc415a943334dd2a6449837cb",
+    "docs/FINAL_METHODS.md": "f0198c925603e1729382192d3755f83bf3a594718a9f59417efae8b51e681b78",
+    "src/maternal_risk/final_evaluation.py": "3dce2584bc6b3f1409e8a8c94659aa43e6f80826b1b3af0c9bbbb9b0ef1eb379",
+    "src/maternal_risk/modeling.py": "4339526ce821339b05a93e98a620482f96df90a376b7fc87fe19542cf0ac4fb5",
+    "src/maternal_risk/calibration.py": "6f7490d8b5cba85ff0968f4ed9b606dbbd4e803d0729975eafa218ee6e8a4d80",
+    "src/maternal_risk/evaluation.py": "5f8ea6a8409791bb4474218e29322046a97d4ebc78c8bc88fac6495899b4aec0"
+  }
+}

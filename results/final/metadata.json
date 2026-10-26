@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "test_evaluated": true,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.7",
+  "packages": {
+    "numpy": "2.4.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.5.3"
+  },
+  "inputs": {
+    "configs/protocol_v1.json": "0e18c2366ad41135cab67989307d4f0feee19eb6d5646c114f17a3aabff06a30",
+    "configs/baselines_v1.json": "9de86d2fc190f0f6ebb172fc42ed3c3cea5294685ec19c73659bf483e637319f",
+    "configs/review_v1.json": "ddb0f12d52f82408b24a341de8cbcca5712cde8cdb63b30d7dd6bffe5d82f28b",
+    "results/protocol/v1_summary.json": "c362e4ee216930424b741e089b9aec8479b16b72ea7a5bdb030e1e3fe1ea9271",
+    "results/review/calibration_metadata.json": "99321da3bb255d95e11984c6467385c9f20b6713bb5dc582dd202b1f2fce302f",
+    "results/review/explanation_metadata.json": "aef226979149882fd495f7e9f425212c3c5ebbef1b60e2cc550831aa72ce7646",
+    "results/review/selected_recipes.json": "e4998f1bf19aed6e06494de6e61f0959604eed20c767b2edcbf9f4f573b298b7",
+    "configs/final_evaluation_v1.json": "9e6763334633d7b0d863e8e2082e3ead67bc421fc415a943334dd2a6449837cb",
+    "docs/FINAL_METHODS.md": "f0198c925603e1729382192d3755f83bf3a594718a9f59417efae8b51e681b78",
+    "src/maternal_risk/final_evaluation.py": "3dce2584bc6b3f1409e8a8c94659aa43e6f80826b1b3af0c9bbbb9b0ef1eb379",
+    "src/maternal_risk/modeling.py": "4339526ce821339b05a93e98a620482f96df90a376b7fc87fe19542cf0ac4fb5",
+    "src/maternal_risk/calibration.py": "6f7490d8b5cba85ff0968f4ed9b606dbbd4e803d0729975eafa218ee6e8a4d80",
+    "src/maternal_risk/evaluation.py": "5f8ea6a8409791bb4474218e29322046a97d4ebc78c8bc88fac6495899b4aec0"
+  },
+  "outputs": {
+    "results/final/started.json": "43e98a480bc71573082c85f2ba85d284b8e8e8279e5c8390aeb7aded8a392fec",
+    "models/final_v1/bangladesh_full.joblib": "fe3ec840c33fae6df6ef60cd39cac553a9e00df3d049dba37852fb35ca2f2981",
+    "models/final_v1/bangladesh_full.json": "7030ef8a21fb2324fcc4984cb088f080d300ebf8600636394d51c9054aaa07cf",
+    "models/final_v1/bangladesh_reduced.joblib": "ddcbc3fb5d0c9206a5dd95f7c80d6e883d347ade14267e1b94a63a39ac31288b",
+    "models/final_v1/bangladesh_reduced.json": "86be1e78a21057d53cff7cb0139e79b3c6783d14a3dc38d0557177210e11199e",
+    "models/final_v1/tanzania_full.joblib": "2b2f8b1b8ae64c424e9cfa49c687d41924e184f01c9744b1fb0a9e1f1293df1c",
+    "models/final_v1/tanzania_full.json": "e6c621a3d3fe0596734030cfc349289860bc018551860c5b1eae07472381818f",
+    "models/final_v1/tanzania_reduced.joblib": "7e5f6802a37d3cc3bdc78aa09d581e87c6385fb398c7c98bbb071fb8204e9da0",
+    "models/final_v1/tanzania_reduced.json": "6a0b7d0ee7e40e4017ccc5adf5e849dd7a876cdf79ce9d66950749848e95e3a9",
+    "results/predictions/final_v1/bangladesh_full.csv": "17711f5376b896a8998f07d8b78d6bf82b6714ac7ba5c1b7c203e5f008ee713a",
+    "results/predictions/final_v1/bangladesh_reduced.csv": "cdbbd57b84ebcf97e1feb19bfefca3cb32500ea9b6b301e2fd03b916cbcb7e4e",
+    "results/final/bangladesh_bootstrap.csv": "de765df0f1dc07fd550f70d3c74b5c575dbad634418f7ec4775423e37e649cb7",
+    "results/predictions/final_v1/tanzania_full.csv": "e12b635ad2cd3c141cfdc09a6611a93c3e208d48739081b5ea8bc8a45055ae32",
+    "results/predictions/final_v1/tanzania_reduced.csv": "cea4c4cf522c4f3ec9574cebc35e6341b98cae59cab716632e8969754cb09fbb",
+    "results/final/tanzania_bootstrap.csv": "47a972a3a300e258f26b84f162121340cab452ae57141cfb1cba015e94ddd2f4",
+    "results/final/metrics.json": "4b7391be400b78dbf2f95699ff4edeb40ad32a645fbea1816d7340e1b8630d0f",
+    "results/final/intervals.csv": "be18ccd3729088b72750e01590f3d7fb1599c53ce0b1c9d242e8fe735ee8436e",
+    "results/final/reliability.csv": "fe7fb53ba0fcbc80475d15898f300375a593eb7911d8e3bde2729cc10319c93e",
+    "results/final/resources.csv": "a15fc22558ff5b8358a2624dd0cccc71c62be0b00178fc578159709bab2debf0"
+  }
+}

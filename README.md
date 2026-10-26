@@ -15,7 +15,7 @@ The intended prototype is an educational demonstration of the research, not a cl
 
 ## Project status
 
-Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Phase 2 now defines separate tasks, explicit feature tiers, fixed parsing rules, and frozen grouped splits. Unit and label-provenance limits remain explicit; Phases 3 and 4 are complete: full-feature baselines, resource tiers, measurement ablations, and missingness experiments have been verified on development folds. Phase 5 nested calibration, grouped explanations, error analysis, and research selection are also complete. The test set remains reserved.
+Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Phase 2 now defines separate tasks, explicit feature tiers, fixed parsing rules, and frozen grouped splits. Unit and label-provenance limits remain explicit; Phases 3 and 4 are complete: full-feature baselines, resource tiers, measurement ablations, and missingness experiments have been verified on development folds. Phase 5 nested calibration, grouped explanations, error analysis, and research selection are also complete. Phase 6 held-out evaluation is complete with paired duplicate-group uncertainty; see the final findings below.
 
 - [Executed EDA notebook](notebooks/01_data_audit_eda.ipynb)
 - [Audit findings](docs/DATA_AUDIT.md)
@@ -26,7 +26,7 @@ Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 
 - [Full project roadmap](docs/PROJECT_PLAN.md)
 - [Final submission checklist](docs/SUBMISSION_CHECKLIST.md)
 
-The roadmap follows the proposal's course Weeks 10Ã¢â‚¬â€œ15. Calendar dates and final submission requirements must be filled in from the course rubric.
+The roadmap follows the proposal's course Weeks 10ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“15. Calendar dates and final submission requirements must be filled in from the course rubric.
 
 ## Intended outputs
 
@@ -55,7 +55,7 @@ Open `notebooks/01_data_audit_eda.ipynb` in VS Code for interactive EDA. The not
 
 You own all technical implementation, experiments, evaluation, the prototype, reproducibility, and Git. Other group members own report and slide authoring; you provide evidence and review technical accuracy.
 
-The next milestone is Phase 6: frozen held-out evaluation with paired duplicate-group uncertainty, followed by prototype integration. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
+The next milestone is Phase 7: prototype integration and synthetic-input validation using the frozen pipelines. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
 
 ## Code quality
 
@@ -123,3 +123,25 @@ python scripts/run_eda.py --notebook notebooks/05_calibration_explanations.ipynb
 ```
 
 The review compares raw and nested sigmoid versions of four development-selected candidates, with 40 outer candidate fits and 100 base-estimator fits. It verifies inner group isolation, training-only explanation backgrounds, and local attribution additivity. Four figures and aggregate diagnostics are tracked. Models and individual records remain local. The final-plan writer rejects changes to an existing frozen plan; repeated experiments that change provenance require an explicit version decision.
+
+
+## Phase 6: final held-out evaluation
+
+- [Findings and limitations](docs/FINAL_FINDINGS.md)
+- [Generated results and paired intervals](docs/FINAL_RESULTS.md)
+- [Frozen methods](docs/FINAL_METHODS.md)
+- [Executed final notebook](notebooks/06_final_evaluation.ipynb)
+- [Model card](docs/MODEL_CARD.md)
+
+```powershell
+python scripts/evaluate_final.py
+python scripts/summarize_final.py
+python scripts/run_eda.py --notebook notebooks/06_final_evaluation.ipynb
+```
+
+Run after reproducing Phases 1–5. The evaluator refits four frozen recipes on
+development data, then evaluates the fixed test partitions. Completed reruns
+verify saved artifacts; an interrupted run requires inspection before recovery.
+Aggregate evidence and figures are tracked; models and individual predictions
+remain local. The notebook verifies local artifacts before reading aggregates.
+No model is claimed clinically safe. Prototype and final packaging remain next.

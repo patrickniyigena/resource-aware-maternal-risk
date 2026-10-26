@@ -21,7 +21,7 @@ The objective is to quantify the trade-off between available clinical measuremen
 - Compare Logistic Regression, Decision Tree, Random Forest, and XGBoost.
 - Evaluate macro-F1, high-risk recall, confusion matrices, severe under-triage, model size, and inference time.
 - Include calibration, SHAP, robustness, error analysis, a lightweight prototype, a final report, and a presentation.
-- Work through course Weeks 10â€“15.
+- Work through course Weeks 10Ã¢â‚¬â€œ15.
 
 ### Planning recommendations
 
@@ -69,7 +69,7 @@ Use a weekly milestone review and a midweek blocker check. Record decisions in `
 
 ### Step 1: confirm the course requirements
 
-Record the submission date/time/time zone, grading criteria, report template and page limit, presentation duration, required source files, collaboration rules, and any AI-use disclosure. Convert course Weeks 10â€“15 into calendar dates only after checking the course schedule.
+Record the submission date/time/time zone, grading criteria, report template and page limit, presentation duration, required source files, collaboration rules, and any AI-use disclosure. Convert course Weeks 10Ã¢â‚¬â€œ15 into calendar dates only after checking the course schedule.
 
 Create a requirement-to-deliverable checklist. Confirm report/slide authors and what is mandatory versus optional; all technical work has one owner.
 
@@ -306,7 +306,7 @@ Writing, literature review, and prototype interface sketching can progress along
 4. Download and audit both datasets, prioritizing target definitions and prediction-time availability.
 5. Approve the data compatibility matrix and freeze the first experimental protocol.
 
-Phase 1 acquisition and initial EDA are complete; see `DATA_AUDIT.md` and `DATA_COMPATIBILITY.md`. The downloaded Tanzania target is binary, while Bangladesh has three classes. Phase 2 has frozen separate task definitions, feature tiers, parsing rules, and grouped partitions in `EXPERIMENT_PROTOCOL.md`. Unresolved unit and label assumptions are constrained explicitly; Phases 3 and 4 have completed development-only baselines, resource tiers, ablations, and missingness experiments. Phase 5 has completed nested calibration, grouped explanations, error analysis, and frozen research comparison recipes. The next phase performs held-out evaluation using those recipes. Final test evaluation, prototype, and submission artifacts remain future work.
+Phase 1 acquisition and initial EDA are complete; see `DATA_AUDIT.md` and `DATA_COMPATIBILITY.md`. The downloaded Tanzania target is binary, while Bangladesh has three classes. Phase 2 has frozen separate task definitions, feature tiers, parsing rules, and grouped partitions in `EXPERIMENT_PROTOCOL.md`. Unresolved unit and label assumptions are constrained explicitly; Phases 3 and 4 have completed development-only baselines, resource tiers, ablations, and missingness experiments. Phase 5 has completed nested calibration, grouped explanations, error analysis, and frozen research comparison recipes. Phase 6 has completed frozen held-out evaluation with paired duplicate-group intervals, final pipeline artifacts, and a model card. See FINAL_FINDINGS.md. Phase 7 prototype integration, clean reproduction, and submission artifacts remain future work.
 
 ### Phase 5 scope decision
 

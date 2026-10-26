@@ -50,3 +50,15 @@ Retain the existing eligibility/recall-first selection rule even when it conflic
 Freeze these recipes in `configs/final_evaluation_v1.json` for the later test phase. Keep Phase 3 estimator parameters fixed; the optional tuning extension is deferred and not represented as completed optimization. Explain grouped high-risk probability using exact coalition enumeration implemented in the repository, with BP as one player and training-only empirical backgrounds. Individual errors and background records stay local; public results are aggregates.
 
 The final Bangladesh full/reduced comparison involves different model families and must be interpreted as a selected-configuration comparison. Phase 4 same-model tiers supply the controlled availability contrasts. No held-out test outcome has been inspected or used for these decisions.
+
+
+## Phase 6 completion
+
+Final methods and runner were committed (`a440723`) before held-out evaluation.
+The run used the existing four recipes without tuning, 1,000 paired whole-group
+bootstrap draws, and percentile intervals. All final pipelines were fitted on
+development data and reload-checked before test prediction. Completed reruns
+verify hashes; no automatic overwrite or repeated test optimization is allowed.
+The immutable Phase 5 plan records pre-test status, while completion is recorded
+in results/final/metadata.json. See FINAL_FINDINGS.md for outcomes and the
+zero-event bootstrap limitation. Prototype work uses these saved artifacts.
