@@ -39,7 +39,10 @@ The roadmap follows the proposal's course Weeks 10–15. Calendar dates and fina
 ## Reproduce the data audit
 
 ```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 python -m pip install -r requirements-eda.txt
+python -m pip install -e .
 python scripts/download_data.py
 python scripts/audit_data.py
 python -m unittest discover -s tests -v
@@ -53,3 +56,7 @@ Open `notebooks/01_data_audit_eda.ipynb` in VS Code for interactive EDA. The not
 You own all technical implementation, experiments, evaluation, the prototype, reproducibility, and Git. Other group members own report and slide authoring; you provide evidence and review technical accuracy.
 
 The next milestone is resolving the audit findings and freezing the experiment protocol, followed by one reproducible baseline. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
+
+## Code quality
+
+Follow the [coding standards](docs/CODING_STANDARDS.md). Install `requirements-dev.txt` for Ruff, mypy, and test dependencies. Checks cover Python modules, scripts, tests, and notebook formatting.

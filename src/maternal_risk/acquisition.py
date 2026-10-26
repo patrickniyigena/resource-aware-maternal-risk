@@ -1,34 +1,83 @@
-"""Checksum-verified downloads pinned by data/manifest.json."""
+"""Download pinned source files and verify their publisher checksums."""
+
 import hashlib
 import json
+import logging
 from pathlib import Path
-import requests
-from .data import ROOT
+from typing import TypedDict
 
-def verify_file(path, entry):
-    blob = Path(path).read_bytes()
+import requests
+
+from maternal_risk.data import ROOT
+
+LOGGER = logging.getLogger(__name__)
+
+
+class FileChecksum(TypedDict):
+    """Expected byte count and digests for an immutable source file."""
+
+    bytes: int
+    sha256: str
+    source_checksum: str
+
+
+def verify_file(path: Path, entry: FileChecksum) -> bool:
+    """Verify a file against both recorded and publisher checksums.
+
+    Args:
+        path: Local source file to read.
+        entry: Expected size, SHA-256, and algorithm-prefixed source digest.
+
+    Returns:
+        True when all checks match.
+
+    Raises:
+        OSError: If the file cannot be read.
+        ValueError: If a size/digest differs or a digest format is invalid.
+    """
+    blob = path.read_bytes()
     algorithm, expected = entry["source_checksum"].split(":", 1)
-    if len(blob) != entry["bytes"] or hashlib.sha256(blob).hexdigest() != entry["sha256"] or hashlib.new(algorithm, blob).hexdigest() != expected:
+    checks = (
+        len(blob) == entry["bytes"],
+        hashlib.sha256(blob).hexdigest() == entry["sha256"],
+        hashlib.new(algorithm, blob).hexdigest() == expected,
+    )
+    if not all(checks):
         raise ValueError(f"Checksum/size mismatch: {path}")
     return True
 
-def acquire(root=ROOT):
-    root = Path(root)
-    manifest = json.loads((root / "data/manifest.json").read_text(encoding="utf-8"))
+
+def acquire(root: Path = ROOT) -> None:
+    """Download or verify each file pinned in data/manifest.json.
+
+    Existing files are never overwritten. Downloads are verified before
+    being moved into place; partial files are removed after failure.
+
+    Args:
+        root: Repository root containing the trusted project manifest.
+
+    Raises:
+        OSError: If the manifest or destination cannot be read/written.
+        ValueError: If JSON or file verification fails.
+        requests.RequestException: If the remote request fails.
+    """
+    manifest = json.loads(
+        (root / "data/manifest.json").read_text(encoding="utf-8")
+    )
     for entry in manifest["files"]:
         path = root / entry["path"]
         if path.exists():
             verify_file(path, entry)
-            print(f"Verified existing {entry['path']}")
+            LOGGER.info("Verified existing %s", entry["path"])
             continue
         path.parent.mkdir(parents=True, exist_ok=True)
-        response = requests.get(entry["url"], timeout=(20, 120))
-        response.raise_for_status()
         temporary = path.with_suffix(path.suffix + ".part")
         try:
-            temporary.write_bytes(response.content)
+            with requests.get(entry["url"], timeout=(20, 120)) as response:
+                response.raise_for_status()
+                temporary.write_bytes(response.content)
             verify_file(temporary, entry)
             temporary.replace(path)
         finally:
             temporary.unlink(missing_ok=True)
-        print(f"Downloaded and verified {entry['path']}")
+        LOGGER.info("Downloaded and verified %s", entry["path"])

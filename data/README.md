@@ -15,7 +15,10 @@ Cite Tanzania as Mwifunyi et al. (2025), Dataset for Maternal Health Risks Strat
 From the repository root, in a Python environment:
 
 ```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 python -m pip install -r requirements-eda.txt
+python -m pip install -e .
 python scripts/download_data.py
 python scripts/audit_data.py
 python -m unittest discover -s tests -v

@@ -1,6 +1,15 @@
-"""Usage: python scripts/download_data.py"""
-import sys
-from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"src"))
+"""Acquire pinned data with ``python scripts/download_data.py``."""
+
+import logging
+
 from maternal_risk.acquisition import acquire
-if __name__ == "__main__": acquire()
+
+
+def main() -> None:
+    """Configure console logging and verify or download all source files."""
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    acquire()
+
+
+if __name__ == "__main__":
+    main()
