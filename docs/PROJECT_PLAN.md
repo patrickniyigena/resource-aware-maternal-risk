@@ -306,4 +306,4 @@ Writing, literature review, and prototype interface sketching can progress along
 4. Download and audit both datasets, prioritizing target definitions and prediction-time availability.
 5. Approve the data compatibility matrix and freeze the first experimental protocol.
 
-Project setup has started. The proposal review and planning documents are complete; data acquisition, experiments, and final submission artifacts remain future work.
+Phase 1 acquisition and initial EDA are complete; see `DATA_AUDIT.md` and `DATA_COMPATIBILITY.md`. The downloaded Tanzania target is binary, while Bangladesh has three classes. Phase 2 must freeze separate task definitions and resolve the recorded data-quality and unit assumptions. Experiments and final submission artifacts remain future work.

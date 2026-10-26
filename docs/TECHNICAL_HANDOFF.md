@@ -6,7 +6,7 @@ The project owner handles all technical work. Report and slide authors are respo
 
 ## Current evidence status
 
-Planning and repository setup only. No datasets have been audited and no model results exist yet. Do not present proposal dataset counts or anticipated performance as verified findings.
+Phase 1 acquisition and initial EDA are complete. Use `DATA_AUDIT.md`, `DATA_COMPATIBILITY.md`, the executed EDA notebook, and `results/audit/` for verified dataset facts. No model results exist yet. Tanzania is binary; Bangladesh has 6,103 raw rows and 6,058 after reproducing paper filters. Do not present anticipated model performance as a finding.
 
 ## Handoff package for each milestone
 

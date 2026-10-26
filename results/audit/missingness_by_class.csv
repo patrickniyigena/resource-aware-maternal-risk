@@ -1,0 +1,41 @@
+dataset,class,column,class_n,missing_raw,missing_normalized,numeric_available
+tanzania,high,age,5510,0,0,5510
+tanzania,high,height_cm,5510,0,0,5510
+tanzania,high,weight_kg,5510,0,0,5149
+tanzania,high,blood_pressure_v1,5510,9,42,0
+tanzania,high,body_temperature_v1,5510,9,1415,4095
+tanzania,high,pulse_rate_v1,5510,9,435,5070
+tanzania,high,hemoglobin_check_result_v1,5510,187,187,5323
+tanzania,high,blood_sugar_result_v1,5510,4885,4885,384
+tanzania,low,age,3307,0,0,3307
+tanzania,low,height_cm,3307,0,0,3307
+tanzania,low,weight_kg,3307,0,0,3257
+tanzania,low,blood_pressure_v1,3307,46,78,0
+tanzania,low,body_temperature_v1,3307,46,1228,2079
+tanzania,low,pulse_rate_v1,3307,46,708,2599
+tanzania,low,hemoglobin_check_result_v1,3307,505,505,2802
+tanzania,low,blood_sugar_result_v1,3307,3078,3078,109
+bangladesh,high risk,Age,2059,0,0,2059
+bangladesh,high risk,Body Temperature(F) ,2059,0,0,2059
+bangladesh,high risk,Heart rate(bpm),2059,0,0,2059
+bangladesh,high risk,Systolic Blood Pressure(mm Hg),2059,0,0,2059
+bangladesh,high risk,Diastolic Blood Pressure(mm Hg),2059,0,0,2059
+bangladesh,high risk,BMI(kg/m 2),2059,0,0,2059
+bangladesh,high risk,Blood Glucose(HbA1c),2059,0,0,2059
+bangladesh,high risk,Blood Glucose(Fasting hour-mg/dl),2059,0,0,2059
+bangladesh,low risk,Age,2001,0,0,2001
+bangladesh,low risk,Body Temperature(F) ,2001,0,0,2001
+bangladesh,low risk,Heart rate(bpm),2001,0,0,2001
+bangladesh,low risk,Systolic Blood Pressure(mm Hg),2001,0,0,2001
+bangladesh,low risk,Diastolic Blood Pressure(mm Hg),2001,0,0,2001
+bangladesh,low risk,BMI(kg/m 2),2001,0,0,2001
+bangladesh,low risk,Blood Glucose(HbA1c),2001,0,0,2001
+bangladesh,low risk,Blood Glucose(Fasting hour-mg/dl),2001,0,0,2001
+bangladesh,mid risk,Age,2043,0,0,2043
+bangladesh,mid risk,Body Temperature(F) ,2043,0,0,2043
+bangladesh,mid risk,Heart rate(bpm),2043,0,0,2043
+bangladesh,mid risk,Systolic Blood Pressure(mm Hg),2043,0,0,2043
+bangladesh,mid risk,Diastolic Blood Pressure(mm Hg),2043,0,0,2043
+bangladesh,mid risk,BMI(kg/m 2),2043,0,0,2043
+bangladesh,mid risk,Blood Glucose(HbA1c),2043,0,0,2043
+bangladesh,mid risk,Blood Glucose(Fasting hour-mg/dl),2043,0,0,2043

@@ -15,7 +15,12 @@ The intended prototype is an educational demonstration of the research, not a cl
 
 ## Project status
 
-Project setup stage. The proposal has been reviewed; data acquisition, analysis, modeling, and prototype implementation have not started. Dataset characteristics in the proposal must be checked against the downloaded files before experimentation.
+Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Modeling has not started; label provenance, units, and preprocessing decisions remain open.
+
+- [Executed EDA notebook](notebooks/01_data_audit_eda.ipynb)
+- [Audit findings](docs/DATA_AUDIT.md)
+- [Compatibility and feature definitions](docs/DATA_COMPATIBILITY.md)
+- [Data provenance and reproduction commands](data/README.md)
 
 - [Original proposal](<AI4E_Proposal_group3 (1).pdf>)
 - [Full project roadmap](docs/PROJECT_PLAN.md)
@@ -31,10 +36,20 @@ The roadmap follows the proposal's course Weeks 10–15. Calendar dates and fina
 4. A lightweight local prototype using a frozen model pipeline.
 5. A final report, presentation, and reproducibility package.
 
-See the roadmap for the proposed folder structure and implementation order. Setup and execution commands will be added once they have been implemented and verified.
+## Reproduce the data audit
+
+```powershell
+python -m pip install -r requirements-eda.txt
+python scripts/download_data.py
+python scripts/audit_data.py
+python -m unittest discover -s tests -v
+python scripts/run_eda.py
+```
+
+Open `notebooks/01_data_audit_eda.ipynb` in VS Code for interactive EDA. The notebook imports reusable functions from `src/maternal_risk/`; future dashboards can use those same functions. Raw files remain local and are ignored by Git. See `data/README.md` for environment details.
 
 ## Ownership and next milestone
 
 You own all technical implementation, experiments, evaluation, the prototype, reproducibility, and Git. Other group members own report and slide authoring; you provide evidence and review technical accuracy.
 
-The next milestone is data acquisition and audit, followed by a frozen experiment protocol and one reproducible baseline. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
+The next milestone is resolving the audit findings and freezing the experiment protocol, followed by one reproducible baseline. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.

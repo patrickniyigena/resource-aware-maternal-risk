@@ -1,0 +1,41 @@
+{
+  "selection": "Pin proposal-cited version 1 for both datasets; do not silently upgrade.",
+  "files": [
+    {
+      "dataset": "tanzania",
+      "version": "1",
+      "doi": "10.5281/zenodo.15309733",
+      "path": "data/raw/tanzania_v1/metadata.pdf",
+      "url": "https://zenodo.org/api/records/15309733/files/metadata.pdf/content",
+      "source_checksum": "md5:853526fe45528323965f4bb59479c47a",
+      "license": "CC-BY-4.0",
+      "sha256": "1f405a92984ffb10b3974d807b1ffdddd523e091ef4c08893b265068e56542b9",
+      "bytes": 113973,
+      "access_date": "2026-10-26"
+    },
+    {
+      "dataset": "tanzania",
+      "version": "1",
+      "doi": "10.5281/zenodo.15309733",
+      "path": "data/raw/tanzania_v1/maternal_dataset_csv.csv",
+      "url": "https://zenodo.org/api/records/15309733/files/maternal_dataset_csv.csv/content",
+      "source_checksum": "md5:0253d2d385dd80d6c9bb82df6b85fcc8",
+      "license": "CC-BY-4.0",
+      "sha256": "ab95366ef22dde5d13df93f10723942f5faffda8fbf0007e8efe85e4f25c1126",
+      "bytes": 15074677,
+      "access_date": "2026-10-26"
+    },
+    {
+      "dataset": "bangladesh",
+      "version": "1",
+      "doi": "10.17632/ckhgtgdg4f.1",
+      "path": "data/raw/bangladesh_v1/Mathernal_Risk.csv",
+      "url": "https://data.mendeley.com/public-files/datasets/ckhgtgdg4f/files/dcc1f876-2f65-4c52-b853-98c0de188e61/file_downloaded",
+      "source_checksum": "sha256:2d5b35af3c401329ce3dfd8ef0fb48057f66570e7bae24f6f40c970cb012ae0b",
+      "license": "CC-BY-4.0",
+      "sha256": "2d5b35af3c401329ce3dfd8ef0fb48057f66570e7bae24f6f40c970cb012ae0b",
+      "bytes": 324755,
+      "access_date": "2026-10-26"
+    }
+  ]
+}

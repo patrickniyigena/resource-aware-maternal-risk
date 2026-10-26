@@ -14,11 +14,12 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 
 ## Data and study design
 
-- [ ] Exact dataset versions, URLs, checksums, licenses, and citations recorded.
-- [ ] Actual record counts, participants, schema, units, and missingness checked.
+- [x] Exact dataset versions, URLs, checksums, licenses, and citations recorded.
+- [x] Raw record counts, identifiers, schema, and missingness audited.
+- [ ] Participant independence and unresolved measurement units established.
 - [ ] Label construction and prediction-time feature availability documented.
 - [ ] Duplicates and repeated visits handled without split leakage.
-- [ ] Dataset compatibility decision documented; unsupported mappings avoided.
+- [x] Initial compatibility assessment documented; unsupported label mappings avoided.
 - [ ] Tier definitions and intermittent-missingness assumptions recorded.
 - [ ] Test partition frozen; training-only preprocessing and tuning verified.
 

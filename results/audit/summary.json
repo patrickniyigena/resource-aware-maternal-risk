@@ -1,0 +1,68 @@
+{
+  "tanzania": {
+    "rows": 8817,
+    "columns": 683,
+    "target": "Risk",
+    "class_counts": {
+      "high": 5510,
+      "low": 3307
+    },
+    "missing_cells_raw": 3694927,
+    "all_missing_columns": [
+      "other_abdominal_palpation_v1",
+      "other_abdominal_palpation_v2",
+      "other_abdominal_palpation_v6",
+      "other_abdominal_palpation_v7",
+      "other_abdominal_palpation_v8",
+      "blood_sugar_result_v8",
+      "blood_sugar_action_v8"
+    ],
+    "identifier_unique_counts": {
+      "SN": 8817
+    },
+    "exact_duplicate_rows_excess": 0,
+    "duplicate_nonidentifier_rows_excess": 1,
+    "duplicate_feature_rows_excess": 1,
+    "conflicting_label_feature_groups": 0,
+    "first_visit_bp_pair_parseable": 8657,
+    "screening_flags_not_cleaning_rules": {
+      "age_above_60": 1,
+      "height_nonpositive": 3,
+      "weight_above_300": 5
+    }
+  },
+  "bangladesh": {
+    "rows": 6103,
+    "columns": 11,
+    "target": "Status",
+    "class_counts": {
+      "high risk": 2059,
+      "mid risk": 2043,
+      "low risk": 2001
+    },
+    "missing_cells_raw": 0,
+    "all_missing_columns": [],
+    "identifier_unique_counts": {
+      "Patient ID": 6103,
+      "Name": 5794
+    },
+    "exact_duplicate_rows_excess": 0,
+    "duplicate_nonidentifier_rows_excess": 1,
+    "duplicate_feature_rows_excess": 1,
+    "conflicting_label_feature_groups": 0,
+    "paper_filter_check": {
+      "rules": {
+        "age_above_100": 1,
+        "temperature_outside_95_105_F": 43,
+        "diastolic_below_50": 1
+      },
+      "excluded_union": 45,
+      "retained": 6058,
+      "retained_class_counts": {
+        "mid risk": 2043,
+        "high risk": 2016,
+        "low risk": 1999
+      }
+    }
+  }
+}
