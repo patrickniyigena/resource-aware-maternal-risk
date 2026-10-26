@@ -15,7 +15,7 @@ The intended prototype is an educational demonstration of the research, not a cl
 
 ## Project status
 
-Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Phase 2 now defines separate tasks, explicit feature tiers, fixed parsing rules, and frozen grouped splits. Unit and label-provenance limits remain explicit; Phases 3 and 4 are complete: full-feature baselines, resource tiers, measurement ablations, and missingness experiments have been verified on development folds. The test set remains reserved.
+Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Phase 2 now defines separate tasks, explicit feature tiers, fixed parsing rules, and frozen grouped splits. Unit and label-provenance limits remain explicit; Phases 3 and 4 are complete: full-feature baselines, resource tiers, measurement ablations, and missingness experiments have been verified on development folds. Phase 5 nested calibration, grouped explanations, error analysis, and research selection are also complete. The test set remains reserved.
 
 - [Executed EDA notebook](notebooks/01_data_audit_eda.ipynb)
 - [Audit findings](docs/DATA_AUDIT.md)
@@ -55,7 +55,7 @@ Open `notebooks/01_data_audit_eda.ipynb` in VS Code for interactive EDA. The not
 
 You own all technical implementation, experiments, evaluation, the prototype, reproducibility, and Git. Other group members own report and slide authoring; you provide evidence and review technical accuracy.
 
-The next milestone is Phase 5: development calibration, explanations, error analysis, and model-selection preparation. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
+The next milestone is Phase 6: frozen held-out evaluation with paired duplicate-group uncertainty, followed by prototype integration. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
 
 ## Code quality
 
@@ -106,4 +106,20 @@ python scripts/summarize_resources.py
 python scripts/run_eda.py --notebook notebooks/04_resource_experiments.ipynb
 ```
 
-The completed run contains 206 comparisons and 1,030 fold fits. Aggregate results and three figures are tracked; record-level predictions remain local. The notebook verifies provenance, development coverage, shared masks, and agreement with Phase 3 references. No final model or clinically safe tier has been selected.
+The completed run contains 206 comparisons and 1,030 fold fits. Aggregate results and three figures are tracked; record-level predictions remain local. The notebook verifies provenance, development coverage, shared masks, and agreement with Phase 3 references. Phase 4 made no final selection; Phase 5 now freezes research comparison recipes without claiming a clinically safe tier.
+
+## Phase 5: calibration, explanations, and selection
+
+- [Findings and selection trade-offs](docs/REVIEW_FINDINGS.md)
+- [Generated evidence tables](docs/REVIEW_RESULTS.md)
+- [Frozen methods](docs/REVIEW_METHODS.md)
+- [Executed review notebook](notebooks/05_calibration_explanations.ipynb)
+- [Recipes for later held-out evaluation](configs/final_evaluation_v1.json)
+
+```powershell
+python scripts/run_development_review.py
+python scripts/summarize_review.py
+python scripts/run_eda.py --notebook notebooks/05_calibration_explanations.ipynb
+```
+
+The review compares raw and nested sigmoid versions of four development-selected candidates, with 40 outer candidate fits and 100 base-estimator fits. It verifies inner group isolation, training-only explanation backgrounds, and local attribution additivity. Four figures and aggregate diagnostics are tracked. Models and individual records remain local. The final-plan writer rejects changes to an existing frozen plan; repeated experiments that change provenance require an explicit version decision.

@@ -34,10 +34,11 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 - [x] Missingness simulations repeatable with frozen mask rules/seeds.
 - [x] Development macro-F1, high-risk recall, severe under-triage, and confusion matrices reported.
 - [ ] Denominators, sample sizes, class support, and uncertainty provided.
-- [ ] Calibration and robustness analyses complete.
+- [x] Development calibration and configured robustness analyses complete.
 - [x] Development model size and inference latency measured under documented conditions.
-- [ ] SHAP/importance analysis and representative error cases reviewed.
-- [ ] Final selection used development results; final test evaluation remained separate.
+- [x] Development grouped SHAP/permutation and representative error cases reviewed.
+- [x] Research comparison recipes selected on development data and frozen before test evaluation.
+- [ ] Frozen recipes evaluated on the held-out test partition.
 - [ ] Findings distinguish label prediction from demonstrated clinical safety.
 - [ ] Cross-dataset claims match the compatibility and evaluation evidence.
 

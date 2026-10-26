@@ -1,6 +1,6 @@
 # Experiment protocol v1.0
 
-Status: frozen cohort, input schema, and partition design. Phases 3 and 4 development experiments are complete; see `BASELINE_METHODS.md`, `BASELINE_RESULTS.md`, `RESOURCE_METHODS.md`, and `RESOURCE_RESULTS.md`. No test evaluation has occurred. Configuration: `configs/protocol_v1.json`. Aggregate provenance and split checksums: `results/protocol/v1_summary.json`. This is an internally prespecified course-project protocol, not a clinical protocol or external preregistration.
+Status: frozen cohort, input schema, and partition design. Phases 3-5 development experiments are complete; see `BASELINE_METHODS.md`, `BASELINE_RESULTS.md`, `RESOURCE_METHODS.md`, and `RESOURCE_RESULTS.md`. No test evaluation has occurred. Configuration: `configs/protocol_v1.json`. Aggregate provenance and split checksums: `results/protocol/v1_summary.json`. This is an internally prespecified course-project protocol, not a clinical protocol or external preregistration.
 
 ## 1. Research tasks and scope amendments
 
@@ -107,7 +107,7 @@ Use the project virtual environment. Raw records stay unchanged. Prepared featur
 
 ## 10. Remaining limits
 
-Units and label provenance are constrained and documented, not independently resolved. No clinical deployment claim is supported. Site/time/patient linkage validation is unavailable. Scope and thresholds may require instructor review, but no external approval is presumed. Phase 3 baselines and Phase 4 resource experiments are complete. Calibration, explanations, final selection, and final test predictions remain future work.
+Units and label provenance are constrained and documented, not independently resolved. No clinical deployment claim is supported. Site/time/patient linkage validation is unavailable. Scope and thresholds may require instructor review, but no external approval is presumed. Phase 3 baselines and Phase 4 resource experiments are complete. Phase 5 calibration, explanations, and research recipe selection are also complete. Final test predictions remain future work.
 
 ### Portable text provenance
 
@@ -116,3 +116,7 @@ Configuration SHA-256 normalizes CRLF to LF. Raw files and prepared CSV artifact
 ### Phase 4 implementation
 
 `RESOURCE_METHODS.md` freezes the detailed group-aware masking design, shortlist rule, and BP sensitivity. Blood-pressure columns share masks; rates and seeds follow section 8. All 1,030 development fold fits and the executed analysis notebook are verified. No cohort, split, or primary cleaning rule changed. See `RESOURCE_FINDINGS.md` for interpretation.
+
+### Phase 5 completion
+
+`REVIEW_METHODS.md` freezes the nested sigmoid calibration and grouped explanation design. Raw and calibrated candidates were compared using only development folds. The selected full/reduced recipes, fixed parameters, seed policy, argmax policy, and paired-bootstrap count are recorded in `configs/final_evaluation_v1.json`. See `REVIEW_FINDINGS.md` for cases where the recall-first rule favors worse probability scores. No test evaluation has occurred. No additional hyperparameter search was run; future tuning would require explicit revision before final evaluation.

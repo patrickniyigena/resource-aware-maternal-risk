@@ -1,0 +1,47 @@
+{
+  "version": "review_v1",
+  "seed": 20261026,
+  "inner_folds": 3,
+  "methods": [
+    "raw",
+    "sigmoid"
+  ],
+  "eligibility_margin": 0.01,
+  "reliability_bins": 10,
+  "minimum_subgroup_n": 30,
+  "minimum_high_n": 10,
+  "background_size": 16,
+  "background_seeds": [
+    11,
+    22
+  ],
+  "explanation_sample_size": 12,
+  "permutation_repeats": 5,
+  "latency_warmup": 5,
+  "latency_repeats": 50,
+  "candidates": {
+    "tanzania": {
+      "full": {
+        "tier": "T3",
+        "model": "logistic_regression"
+      },
+      "reduced": {
+        "tier": "T1",
+        "model": "logistic_regression"
+      }
+    },
+    "bangladesh": {
+      "full": {
+        "tier": "T4",
+        "model": "random_forest"
+      },
+      "reduced": {
+        "tier": "T3",
+        "model": "xgboost"
+      }
+    }
+  },
+  "tuning": "No new parameter search; retain Phase 3 parameters for comparability.",
+  "selection": "Within full/reduced strata: macro-F1 eligibility, then high recall, low severe under-triage, high macro-F1, small serialized size, candidate name. Six-decimal metric ties.",
+  "abstention": "None; argmax prediction only. Uncertain cases are exploratory, not a threshold policy."
+}

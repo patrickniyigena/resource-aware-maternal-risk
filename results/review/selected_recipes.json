@@ -1,0 +1,127 @@
+{
+  "version": "review_v1",
+  "test_evaluated": false,
+  "recipes": [
+    {
+      "dataset": "bangladesh",
+      "stratum": "full",
+      "candidate": "T4_random_forest_raw",
+      "tier": "T4",
+      "model": "random_forest",
+      "method": "raw",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi",
+        "hba1c_source",
+        "glucose_source"
+      ],
+      "classes": [
+        0,
+        1,
+        2
+      ],
+      "parameters": {
+        "n_estimators": 200,
+        "min_samples_leaf": 2,
+        "n_jobs": 1
+      },
+      "refit_seed": 20261026,
+      "inner_seed": 20261126,
+      "inner_folds": 3
+    },
+    {
+      "dataset": "bangladesh",
+      "stratum": "reduced",
+      "candidate": "T3_xgboost_sigmoid",
+      "tier": "T3",
+      "model": "xgboost",
+      "method": "sigmoid",
+      "columns": [
+        "age",
+        "temperature_f",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "bmi"
+      ],
+      "classes": [
+        0,
+        1,
+        2
+      ],
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "tree_method": "hist",
+        "n_jobs": 1
+      },
+      "refit_seed": 20261026,
+      "inner_seed": 20261126,
+      "inner_folds": 3
+    },
+    {
+      "dataset": "tanzania",
+      "stratum": "full",
+      "candidate": "T3_logistic_regression_sigmoid",
+      "tier": "T3",
+      "model": "logistic_regression",
+      "method": "sigmoid",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm",
+        "systolic_mmhg",
+        "diastolic_mmhg",
+        "glucose_source"
+      ],
+      "classes": [
+        0,
+        1
+      ],
+      "parameters": {
+        "C": 1.0,
+        "max_iter": 2000,
+        "solver": "lbfgs"
+      },
+      "refit_seed": 20261026,
+      "inner_seed": 20261126,
+      "inner_folds": 3
+    },
+    {
+      "dataset": "tanzania",
+      "stratum": "reduced",
+      "candidate": "T1_logistic_regression_sigmoid",
+      "tier": "T1",
+      "model": "logistic_regression",
+      "method": "sigmoid",
+      "columns": [
+        "age",
+        "temperature_source",
+        "pulse_bpm"
+      ],
+      "classes": [
+        0,
+        1
+      ],
+      "parameters": {
+        "C": 1.0,
+        "max_iter": 2000,
+        "solver": "lbfgs"
+      },
+      "refit_seed": 20261026,
+      "inner_seed": 20261126,
+      "inner_folds": 3
+    }
+  ],
+  "prediction_policy": "argmax; no abstention",
+  "paired_bootstrap_groups": 1000,
+  "bootstrap_seed": 20261026,
+  "comparison": "selected full versus selected reduced within dataset"
+}

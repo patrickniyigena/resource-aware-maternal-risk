@@ -40,3 +40,13 @@ Normalize line endings only when fingerprinting Git-controlled code/configuratio
 - Serialize and reload-check Phase 4 pipelines in memory for size measurement. Save local OOF evidence and aggregate metrics rather than hundreds of large fold model files. Models can be regenerated from the frozen configuration. No patient-level artifacts are added to Git.
 
 Detailed methods were written before execution in `RESOURCE_METHODS.md` with configuration `configs/resources_v1.json`. These choices affect the experiment design, not the frozen cohort, labels, or partitions.
+
+## Phase 5 completion (27 October 2026)
+
+The design in `REVIEW_METHODS.md` and `configs/review_v1.json` was frozen before execution on 26 October; verification and the notebook were completed after the usage-limit interruption. All 40 outer fits and the explanation stages completed successfully before resumption. The four raw reference predictions match Phase 4.
+
+Retain the existing eligibility/recall-first selection rule even when it conflicts with probability scores. This selects raw Bangladesh full Random Forest after rounded classification-score ties and a size tie-break; it selects sigmoid for Bangladesh reduced XGBoost and both Tanzania Logistic Regression tiers. No clinical threshold is inferred.
+
+Freeze these recipes in `configs/final_evaluation_v1.json` for the later test phase. Keep Phase 3 estimator parameters fixed; the optional tuning extension is deferred and not represented as completed optimization. Explain grouped high-risk probability using exact coalition enumeration implemented in the repository, with BP as one player and training-only empirical backgrounds. Individual errors and background records stay local; public results are aggregates.
+
+The final Bangladesh full/reduced comparison involves different model families and must be interpreted as a selected-configuration comparison. Phase 4 same-model tiers supply the controlled availability contrasts. No held-out test outcome has been inspected or used for these decisions.

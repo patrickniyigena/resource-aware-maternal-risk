@@ -41,3 +41,11 @@ Use `BASELINE_METHODS.md`, `BASELINE_RESULTS.md`, notebook 03, and `results/base
 Use `RESOURCE_METHODS.md`, `RESOURCE_RESULTS.md`, `RESOURCE_FINDINGS.md`, notebook 04, and `results/resources/`. The 206 comparisons comprise 1,030 development fold fits. Figures are `results/figures/resource_tiers.png`, `resource_ablations.png`, and `resource_missingness.png`.
 
 Report structural removal separately from intermittent missingness, and distinguish validation-only masking from training-plus-validation masking. For missingness curves, seeds are averaged within folds before calculating fold SD; these are not confidence intervals. All 206 local prediction files passed development-coverage checks, and all 14 full-tier/zero-mask references matched Phase 3. Do not describe increased Tanzania recall under heavy training masks without also reporting the loss of macro-F1. No final model, clinically safe tier, or held-out result is available yet.
+
+## Phase 5 evidence (development; not final test results)
+
+Use `REVIEW_METHODS.md`, `REVIEW_RESULTS.md`, `REVIEW_FINDINGS.md`, notebook 05, and `results/review/`. The four figures are `review_reliability.png`, `review_confusions.png`, `review_shap.png`, and `review_permutation.png` under `results/figures/`.
+
+The review includes 40 outer candidate fits, 100 base-estimator fits, and four selected research configurations. It uses nested grouped calibration, held-out-fold permutation importance, and exact grouped Shapley attributions with training-only backgrounds. Preserve the distinction between probability calibration and the recall-first selection rule: Bangladesh full selects raw despite better calibrated log loss, while Bangladesh reduced selects sigmoid despite worse log loss.
+
+The final-evaluation recipes are frozen in `configs/final_evaluation_v1.json`; no test predictions or final all-development refits exist yet. The Bangladesh full/reduced comparison changes both model and feature set. Report class support for subgroup metrics and note the absent-class macro-F1 convention. Attributions are exploratory, with limited background/sample sizes, and do not establish clinical or causal measurement value. Individual cases and model files remain local.
