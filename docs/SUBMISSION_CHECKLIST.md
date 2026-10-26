@@ -23,11 +23,13 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 - [x] Initial compatibility assessment documented; unsupported label mappings avoided.
 - [x] Tier definitions and planned intermittent-missingness assumptions recorded.
 - [x] Test partition and five development folds frozen.
-- [ ] Fold-fitted preprocessing and tuning verified during Phase 3.
+- [x] Fold-fitted preprocessing verified during Phase 3.
+- [ ] Any parameter tuning restricted to development folds.
 
 ## Experiments and interpretation
 
-- [ ] Four proposed models and a simple reference baseline evaluated.
+- [x] Four proposed models and a simple reference baseline evaluated on development folds.
+- [ ] Frozen final configurations evaluated on the held-out test set.
 - [ ] Full-feature, reduced-tier, and measurement-ablation experiments complete.
 - [ ] Missingness simulations repeatable with recorded masks/seeds.
 - [ ] Macro-F1, high-risk recall, severe under-triage, and confusion matrices reported.

@@ -1,0 +1,3602 @@
+{
+  "tanzania/dummy/0": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.38464893153074575,
+    "high_risk_recall": 1.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": null,
+    "log_loss": 13.513176926182123,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        529
+      ],
+      [
+        0,
+        882
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6250885896527285,
+        "recall": 1.0,
+        "f1": 0.7692978630614915
+      }
+    ]
+  },
+  "tanzania/dummy/1": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.38464893153074575,
+    "high_risk_recall": 1.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": null,
+    "log_loss": 13.513176926182123,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        529
+      ],
+      [
+        0,
+        882
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6250885896527285,
+        "recall": 1.0,
+        "f1": 0.7692978630614915
+      }
+    ]
+  },
+  "tanzania/dummy/2": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.38454823221300743,
+    "high_risk_recall": 1.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": null,
+    "log_loss": 13.522760739604946,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        529
+      ],
+      [
+        0,
+        881
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.624822695035461,
+        "recall": 1.0,
+        "f1": 0.7690964644260149
+      }
+    ]
+  },
+  "tanzania/dummy/3": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.38464893153074575,
+    "high_risk_recall": 1.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": null,
+    "log_loss": 13.513176926182123,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        529
+      ],
+      [
+        0,
+        882
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6250885896527285,
+        "recall": 1.0,
+        "f1": 0.7692978630614915
+      }
+    ]
+  },
+  "tanzania/dummy/4": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.38454823221300743,
+    "high_risk_recall": 1.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": null,
+    "log_loss": 13.522760739604946,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        529
+      ],
+      [
+        0,
+        881
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.624822695035461,
+        "recall": 1.0,
+        "f1": 0.7690964644260149
+      }
+    ]
+  },
+  "tanzania/dummy/pooled_oof": {
+    "n": 7053,
+    "n_high": 4408,
+    "macro_f1": 0.38460867289067274,
+    "high_risk_recall": 1.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": null,
+    "log_loss": 13.517008820957729,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        2645
+      ],
+      [
+        0,
+        4408
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 2645,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 4408,
+        "precision": 0.624982277045229,
+        "recall": 1.0,
+        "f1": 0.7692173457813455
+      }
+    ]
+  },
+  "tanzania/logistic_regression/0": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.5665579055534586,
+    "high_risk_recall": 0.8968253968253969,
+    "severe_under_triage": 0.10317460317460317,
+    "high_to_mid": null,
+    "log_loss": 0.6265714063240335,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        139,
+        390
+      ],
+      [
+        91,
+        791
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.2627599243856333,
+        0.7372400756143668
+      ],
+      [
+        0.10317460317460317,
+        0.8968253968253969
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6043478260869565,
+        "recall": 0.2627599243856333,
+        "f1": 0.3662714097496706
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6697713801862828,
+        "recall": 0.8968253968253969,
+        "f1": 0.7668444013572467
+      }
+    ]
+  },
+  "tanzania/logistic_regression/1": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.5652450249846586,
+    "high_risk_recall": 0.9047619047619048,
+    "severe_under_triage": 0.09523809523809523,
+    "high_to_mid": null,
+    "log_loss": 0.6197722771855145,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        135,
+        394
+      ],
+      [
+        84,
+        798
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.2551984877126654,
+        0.7448015122873346
+      ],
+      [
+        0.09523809523809523,
+        0.9047619047619048
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6164383561643836,
+        "recall": 0.2551984877126654,
+        "f1": 0.3609625668449198
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6694630872483222,
+        "recall": 0.9047619047619048,
+        "f1": 0.7695274831243973
+      }
+    ]
+  },
+  "tanzania/logistic_regression/2": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.5463808908576351,
+    "high_risk_recall": 0.8864926220204313,
+    "severe_under_triage": 0.11350737797956867,
+    "high_to_mid": null,
+    "log_loss": 0.6301789632279542,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        127,
+        402
+      ],
+      [
+        100,
+        781
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.24007561436672967,
+        0.7599243856332704
+      ],
+      [
+        0.11350737797956867,
+        0.8864926220204313
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.5594713656387665,
+        "recall": 0.24007561436672967,
+        "f1": 0.335978835978836
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.6601859678782755,
+        "recall": 0.8864926220204313,
+        "f1": 0.7567829457364341
+      }
+    ]
+  },
+  "tanzania/logistic_regression/3": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.5726753212307154,
+    "high_risk_recall": 0.8990929705215419,
+    "severe_under_triage": 0.10090702947845805,
+    "high_to_mid": null,
+    "log_loss": 0.6217034228551558,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        143,
+        386
+      ],
+      [
+        89,
+        793
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.27032136105860116,
+        0.7296786389413988
+      ],
+      [
+        0.10090702947845805,
+        0.8990929705215419
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6163793103448276,
+        "recall": 0.27032136105860116,
+        "f1": 0.37582128777923784
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6726039016115352,
+        "recall": 0.8990929705215419,
+        "f1": 0.7695293546821931
+      }
+    ]
+  },
+  "tanzania/logistic_regression/4": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.5628444749904737,
+    "high_risk_recall": 0.8864926220204313,
+    "severe_under_triage": 0.11350737797956867,
+    "high_to_mid": null,
+    "log_loss": 0.6279306854256469,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        140,
+        389
+      ],
+      [
+        100,
+        781
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.2646502835538752,
+        0.7353497164461248
+      ],
+      [
+        0.11350737797956867,
+        0.8864926220204313
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.5833333333333334,
+        "recall": 0.2646502835538752,
+        "f1": 0.3641092327698309
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.6675213675213675,
+        "recall": 0.8864926220204313,
+        "f1": 0.7615797172111165
+      }
+    ]
+  },
+  "tanzania/logistic_regression/pooled_oof": {
+    "n": 7053,
+    "n_high": 4408,
+    "macro_f1": 0.5627621336685856,
+    "high_risk_recall": 0.8947368421052632,
+    "severe_under_triage": 0.10526315789473684,
+    "high_to_mid": null,
+    "log_loss": 0.6252302667917446,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        684,
+        1961
+      ],
+      [
+        464,
+        3944
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.25860113421550096,
+        0.7413988657844991
+      ],
+      [
+        0.10526315789473684,
+        0.8947368421052632
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 2645,
+        "precision": 0.5958188153310104,
+        "recall": 0.25860113421550096,
+        "f1": 0.36066438175586607
+      },
+      {
+        "class": 1,
+        "support": 4408,
+        "precision": 0.6679085520745132,
+        "recall": 0.8947368421052632,
+        "f1": 0.7648598855813051
+      }
+    ]
+  },
+  "tanzania/decision_tree/0": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.5827781918321234,
+    "high_risk_recall": 0.9070294784580499,
+    "severe_under_triage": 0.09297052154195011,
+    "high_to_mid": null,
+    "log_loss": 0.6815332719322384,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        148,
+        381
+      ],
+      [
+        82,
+        800
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.27977315689981097,
+        0.720226843100189
+      ],
+      [
+        0.09297052154195011,
+        0.9070294784580499
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6434782608695652,
+        "recall": 0.27977315689981097,
+        "f1": 0.38998682476943347
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6773920406435224,
+        "recall": 0.9070294784580499,
+        "f1": 0.7755695588948134
+      }
+    ]
+  },
+  "tanzania/decision_tree/1": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.5846474296871507,
+    "high_risk_recall": 0.8809523809523809,
+    "severe_under_triage": 0.11904761904761904,
+    "high_to_mid": null,
+    "log_loss": 0.6327852823162636,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        160,
+        369
+      ],
+      [
+        105,
+        777
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.30245746691871456,
+        0.6975425330812854
+      ],
+      [
+        0.11904761904761904,
+        0.8809523809523809
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6037735849056604,
+        "recall": 0.30245746691871456,
+        "f1": 0.40302267002518893
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6780104712041884,
+        "recall": 0.8809523809523809,
+        "f1": 0.7662721893491125
+      }
+    ]
+  },
+  "tanzania/decision_tree/2": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.5745182023753743,
+    "high_risk_recall": 0.8978433598183881,
+    "severe_under_triage": 0.1021566401816118,
+    "high_to_mid": null,
+    "log_loss": 0.6310647438144227,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        145,
+        384
+      ],
+      [
+        90,
+        791
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.2741020793950851,
+        0.725897920604915
+      ],
+      [
+        0.1021566401816118,
+        0.8978433598183881
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6170212765957447,
+        "recall": 0.2741020793950851,
+        "f1": 0.3795811518324607
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.6731914893617021,
+        "recall": 0.8978433598183881,
+        "f1": 0.769455252918288
+      }
+    ]
+  },
+  "tanzania/decision_tree/3": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.5846474296871507,
+    "high_risk_recall": 0.8809523809523809,
+    "severe_under_triage": 0.11904761904761904,
+    "high_to_mid": null,
+    "log_loss": 0.7205670142076235,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        160,
+        369
+      ],
+      [
+        105,
+        777
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.30245746691871456,
+        0.6975425330812854
+      ],
+      [
+        0.11904761904761904,
+        0.8809523809523809
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6037735849056604,
+        "recall": 0.30245746691871456,
+        "f1": 0.40302267002518893
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6780104712041884,
+        "recall": 0.8809523809523809,
+        "f1": 0.7662721893491125
+      }
+    ]
+  },
+  "tanzania/decision_tree/4": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.5759091739766082,
+    "high_risk_recall": 0.8955732122587968,
+    "severe_under_triage": 0.10442678774120318,
+    "high_to_mid": null,
+    "log_loss": 0.6270102836769673,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        147,
+        382
+      ],
+      [
+        92,
+        789
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.277882797731569,
+        0.722117202268431
+      ],
+      [
+        0.10442678774120318,
+        0.8955732122587968
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6150627615062761,
+        "recall": 0.277882797731569,
+        "f1": 0.3828125
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.6737830913748932,
+        "recall": 0.8955732122587968,
+        "f1": 0.7690058479532164
+      }
+    ]
+  },
+  "tanzania/decision_tree/pooled_oof": {
+    "n": 7053,
+    "n_high": 4408,
+    "macro_f1": 0.5805948208459917,
+    "high_risk_recall": 0.8924682395644283,
+    "severe_under_triage": 0.1075317604355717,
+    "high_to_mid": null,
+    "log_loss": 0.658600499908472,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        760,
+        1885
+      ],
+      [
+        474,
+        3934
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.28733459357277885,
+        0.7126654064272212
+      ],
+      [
+        0.1075317604355717,
+        0.8924682395644283
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 2645,
+        "precision": 0.6158833063209076,
+        "recall": 0.28733459357277885,
+        "f1": 0.39185357050786285
+      },
+      {
+        "class": 1,
+        "support": 4408,
+        "precision": 0.6760611788967177,
+        "recall": 0.8924682395644283,
+        "f1": 0.7693360711841205
+      }
+    ]
+  },
+  "tanzania/random_forest/0": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.6142854796397715,
+    "high_risk_recall": 0.8390022675736961,
+    "severe_under_triage": 0.16099773242630386,
+    "high_to_mid": null,
+    "log_loss": 0.6101942949002805,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        205,
+        324
+      ],
+      [
+        142,
+        740
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.387523629489603,
+        0.6124763705103969
+      ],
+      [
+        0.16099773242630386,
+        0.8390022675736961
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.590778097982709,
+        "recall": 0.387523629489603,
+        "f1": 0.4680365296803653
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6954887218045113,
+        "recall": 0.8390022675736961,
+        "f1": 0.7605344295991778
+      }
+    ]
+  },
+  "tanzania/random_forest/1": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.6150662549192562,
+    "high_risk_recall": 0.844671201814059,
+    "severe_under_triage": 0.15532879818594103,
+    "high_to_mid": null,
+    "log_loss": 0.6180250286920987,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        203,
+        326
+      ],
+      [
+        137,
+        745
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3837429111531191,
+        0.6162570888468809
+      ],
+      [
+        0.15532879818594103,
+        0.844671201814059
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.5970588235294118,
+        "recall": 0.3837429111531191,
+        "f1": 0.4672036823935558
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6956115779645191,
+        "recall": 0.844671201814059,
+        "f1": 0.7629288274449565
+      }
+    ]
+  },
+  "tanzania/random_forest/2": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.6043430168248238,
+    "high_risk_recall": 0.8217934165720772,
+    "severe_under_triage": 0.1782065834279228,
+    "high_to_mid": null,
+    "log_loss": 0.6297040118647197,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        204,
+        325
+      ],
+      [
+        157,
+        724
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3856332703213611,
+        0.6143667296786389
+      ],
+      [
+        0.1782065834279228,
+        0.8217934165720772
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.5650969529085873,
+        "recall": 0.3856332703213611,
+        "f1": 0.4584269662921348
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.6901811248808389,
+        "recall": 0.8217934165720772,
+        "f1": 0.7502590673575129
+      }
+    ]
+  },
+  "tanzania/random_forest/3": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.6099683932372953,
+    "high_risk_recall": 0.8163265306122449,
+    "severe_under_triage": 0.1836734693877551,
+    "high_to_mid": null,
+    "log_loss": 0.6311892217403143,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        212,
+        317
+      ],
+      [
+        162,
+        720
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.4007561436672968,
+        0.5992438563327032
+      ],
+      [
+        0.1836734693877551,
+        0.8163265306122449
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.5668449197860963,
+        "recall": 0.4007561436672968,
+        "f1": 0.4695459579180509
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6943105110896818,
+        "recall": 0.8163265306122449,
+        "f1": 0.7503908285565398
+      }
+    ]
+  },
+  "tanzania/random_forest/4": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.6267245305878028,
+    "high_risk_recall": 0.8286038592508513,
+    "severe_under_triage": 0.1713961407491487,
+    "high_to_mid": null,
+    "log_loss": 0.6133845395683246,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        222,
+        307
+      ],
+      [
+        151,
+        730
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.41965973534971646,
+        0.5803402646502835
+      ],
+      [
+        0.1713961407491487,
+        0.8286038592508513
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.5951742627345844,
+        "recall": 0.41965973534971646,
+        "f1": 0.49223946784922396
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.703953712632594,
+        "recall": 0.8286038592508513,
+        "f1": 0.7612095933263816
+      }
+    ]
+  },
+  "tanzania/random_forest/pooled_oof": {
+    "n": 7053,
+    "n_high": 4408,
+    "macro_f1": 0.6141289334026764,
+    "high_risk_recall": 0.83008166969147,
+    "severe_under_triage": 0.16991833030852996,
+    "high_to_mid": null,
+    "log_loss": 0.6204991230660744,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        1046,
+        1599
+      ],
+      [
+        749,
+        3659
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3954631379962193,
+        0.6045368620037808
+      ],
+      [
+        0.16991833030852996,
+        0.83008166969147
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 2645,
+        "precision": 0.5827298050139276,
+        "recall": 0.3954631379962193,
+        "f1": 0.4711711711711712
+      },
+      {
+        "class": 1,
+        "support": 4408,
+        "precision": 0.695891974134652,
+        "recall": 0.83008166969147,
+        "f1": 0.7570866956341816
+      }
+    ]
+  },
+  "tanzania/xgboost/0": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.6145281186017665,
+    "high_risk_recall": 0.8605442176870748,
+    "severe_under_triage": 0.13945578231292516,
+    "high_to_mid": null,
+    "log_loss": 0.6047351016145234,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        195,
+        334
+      ],
+      [
+        123,
+        759
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3686200378071834,
+        0.6313799621928167
+      ],
+      [
+        0.13945578231292516,
+        0.8605442176870748
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6132075471698113,
+        "recall": 0.3686200378071834,
+        "f1": 0.4604486422668241
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6944190301921317,
+        "recall": 0.8605442176870748,
+        "f1": 0.7686075949367088
+      }
+    ]
+  },
+  "tanzania/xgboost/1": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.6086425916680535,
+    "high_risk_recall": 0.8775510204081632,
+    "severe_under_triage": 0.12244897959183673,
+    "high_to_mid": null,
+    "log_loss": 0.608725759962629,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        182,
+        347
+      ],
+      [
+        108,
+        774
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3440453686200378,
+        0.6559546313799622
+      ],
+      [
+        0.12244897959183673,
+        0.8775510204081632
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6275862068965518,
+        "recall": 0.3440453686200378,
+        "f1": 0.4444444444444444
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6904549509366636,
+        "recall": 0.8775510204081632,
+        "f1": 0.7728407388916625
+      }
+    ]
+  },
+  "tanzania/xgboost/2": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.6000985261926317,
+    "high_risk_recall": 0.8388195232690124,
+    "severe_under_triage": 0.1611804767309875,
+    "high_to_mid": null,
+    "log_loss": 0.6193815510530696,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        192,
+        337
+      ],
+      [
+        142,
+        739
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3629489603024575,
+        0.6370510396975425
+      ],
+      [
+        0.1611804767309875,
+        0.8388195232690124
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.5748502994011976,
+        "recall": 0.3629489603024575,
+        "f1": 0.44495944380069524
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.6868029739776952,
+        "recall": 0.8388195232690124,
+        "f1": 0.7552376085845682
+      }
+    ]
+  },
+  "tanzania/xgboost/3": {
+    "n": 1411,
+    "n_high": 882,
+    "macro_f1": 0.6179028132992328,
+    "high_risk_recall": 0.8480725623582767,
+    "severe_under_triage": 0.15192743764172337,
+    "high_to_mid": null,
+    "log_loss": 0.609024425364209,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        204,
+        325
+      ],
+      [
+        134,
+        748
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3856332703213611,
+        0.6143667296786389
+      ],
+      [
+        0.15192743764172337,
+        0.8480725623582767
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6035502958579881,
+        "recall": 0.3856332703213611,
+        "f1": 0.47058823529411764
+      },
+      {
+        "class": 1,
+        "support": 882,
+        "precision": 0.6971109040074557,
+        "recall": 0.8480725623582767,
+        "f1": 0.7652173913043478
+      }
+    ]
+  },
+  "tanzania/xgboost/4": {
+    "n": 1410,
+    "n_high": 881,
+    "macro_f1": 0.6144108391263162,
+    "high_risk_recall": 0.8603859250851306,
+    "severe_under_triage": 0.13961407491486946,
+    "high_to_mid": null,
+    "log_loss": 0.607486251324087,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        195,
+        334
+      ],
+      [
+        123,
+        758
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3686200378071834,
+        0.6313799621928167
+      ],
+      [
+        0.13961407491486946,
+        0.8603859250851306
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 529,
+        "precision": 0.6132075471698113,
+        "recall": 0.3686200378071834,
+        "f1": 0.4604486422668241
+      },
+      {
+        "class": 1,
+        "support": 881,
+        "precision": 0.6941391941391941,
+        "recall": 0.8603859250851306,
+        "f1": 0.7683730359858084
+      }
+    ]
+  },
+  "tanzania/xgboost/pooled_oof": {
+    "n": 7053,
+    "n_high": 4408,
+    "macro_f1": 0.6111882208839465,
+    "high_risk_recall": 0.8570780399274047,
+    "severe_under_triage": 0.14292196007259528,
+    "high_to_mid": null,
+    "log_loss": 0.6098696074331564,
+    "class_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        968,
+        1677
+      ],
+      [
+        630,
+        3778
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.3659735349716446,
+        0.6340264650283554
+      ],
+      [
+        0.14292196007259528,
+        0.8570780399274047
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 2645,
+        "precision": 0.6057571964956195,
+        "recall": 0.3659735349716446,
+        "f1": 0.45628093330190905
+      },
+      {
+        "class": 1,
+        "support": 4408,
+        "precision": 0.6925756186984418,
+        "recall": 0.8570780399274047,
+        "f1": 0.766095508465984
+      }
+    ]
+  },
+  "bangladesh/dummy/0": {
+    "n": 970,
+    "n_high": 323,
+    "macro_f1": 0.16808018504240554,
+    "high_risk_recall": 0.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 1.0,
+    "log_loss": 23.892854772373532,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        320,
+        0
+      ],
+      [
+        0,
+        327,
+        0
+      ],
+      [
+        0,
+        323,
+        0
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.3371134020618557,
+        "recall": 1.0,
+        "f1": 0.5042405551272167
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "bangladesh/dummy/1": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.16820987654320987,
+    "high_risk_recall": 0.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 1.0,
+    "log_loss": 23.880315248517242,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        320,
+        0
+      ],
+      [
+        0,
+        327,
+        0
+      ],
+      [
+        0,
+        322,
+        0
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.33746130030959753,
+        "recall": 1.0,
+        "f1": 0.5046296296296297
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "bangladesh/dummy/2": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.16820987654320987,
+    "high_risk_recall": 0.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 1.0,
+    "log_loss": 23.880315248517242,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        320,
+        0
+      ],
+      [
+        0,
+        327,
+        0
+      ],
+      [
+        0,
+        322,
+        0
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.33746130030959753,
+        "recall": 1.0,
+        "f1": 0.5046296296296297
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "bangladesh/dummy/3": {
+    "n": 969,
+    "n_high": 323,
+    "macro_f1": 0.1678249678249678,
+    "high_risk_recall": 0.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 1.0,
+    "log_loss": 23.91751200124079,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        320,
+        0
+      ],
+      [
+        0,
+        326,
+        0
+      ],
+      [
+        0,
+        323,
+        0
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 326,
+        "precision": 0.3364293085655315,
+        "recall": 1.0,
+        "f1": 0.5034749034749034
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "bangladesh/dummy/4": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.16820987654320987,
+    "high_risk_recall": 0.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 1.0,
+    "log_loss": 23.880315248517242,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        320,
+        0
+      ],
+      [
+        0,
+        327,
+        0
+      ],
+      [
+        0,
+        322,
+        0
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.33746130030959753,
+        "recall": 1.0,
+        "f1": 0.5046296296296297
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "bangladesh/dummy/pooled_oof": {
+    "n": 4846,
+    "n_high": 1612,
+    "macro_f1": 0.16810699588477365,
+    "high_risk_recall": 0.0,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 1.0,
+    "log_loss": 23.89026303876275,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        1600,
+        0
+      ],
+      [
+        0,
+        1634,
+        0
+      ],
+      [
+        0,
+        1612,
+        0
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 1600,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "class": 1,
+        "support": 1634,
+        "precision": 0.3371853074700784,
+        "recall": 1.0,
+        "f1": 0.504320987654321
+      },
+      {
+        "class": 2,
+        "support": 1612,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "bangladesh/logistic_regression/0": {
+    "n": 970,
+    "n_high": 323,
+    "macro_f1": 0.5894412986980252,
+    "high_risk_recall": 0.5108359133126935,
+    "severe_under_triage": 0.24148606811145512,
+    "high_to_mid": 0.2476780185758514,
+    "log_loss": 0.930509322593296,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        245,
+        68,
+        7
+      ],
+      [
+        72,
+        166,
+        89
+      ],
+      [
+        78,
+        80,
+        165
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.765625,
+        0.2125,
+        0.021875
+      ],
+      [
+        0.22018348623853212,
+        0.5076452599388379,
+        0.27217125382262997
+      ],
+      [
+        0.24148606811145512,
+        0.2476780185758514,
+        0.5108359133126935
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.620253164556962,
+        "recall": 0.765625,
+        "f1": 0.6853146853146853
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.5286624203821656,
+        "recall": 0.5076452599388379,
+        "f1": 0.5179407176287052
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 0.632183908045977,
+        "recall": 0.5108359133126935,
+        "f1": 0.565068493150685
+      }
+    ]
+  },
+  "bangladesh/logistic_regression/1": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.5460292438084823,
+    "high_risk_recall": 0.4472049689440994,
+    "severe_under_triage": 0.22981366459627328,
+    "high_to_mid": 0.32298136645962733,
+    "log_loss": 0.9481148256235437,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        240,
+        67,
+        13
+      ],
+      [
+        88,
+        151,
+        88
+      ],
+      [
+        74,
+        104,
+        144
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.75,
+        0.209375,
+        0.040625
+      ],
+      [
+        0.2691131498470948,
+        0.4617737003058104,
+        0.2691131498470948
+      ],
+      [
+        0.22981366459627328,
+        0.32298136645962733,
+        0.4472049689440994
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.5970149253731343,
+        "recall": 0.75,
+        "f1": 0.6648199445983379
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.468944099378882,
+        "recall": 0.4617737003058104,
+        "f1": 0.46533127889060094
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.5877551020408164,
+        "recall": 0.4472049689440994,
+        "f1": 0.5079365079365079
+      }
+    ]
+  },
+  "bangladesh/logistic_regression/2": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.5597906546114805,
+    "high_risk_recall": 0.42857142857142855,
+    "severe_under_triage": 0.3136645962732919,
+    "high_to_mid": 0.2577639751552795,
+    "log_loss": 0.9408206623808053,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        244,
+        65,
+        11
+      ],
+      [
+        79,
+        168,
+        80
+      ],
+      [
+        101,
+        83,
+        138
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.7625,
+        0.203125,
+        0.034375
+      ],
+      [
+        0.2415902140672783,
+        0.5137614678899083,
+        0.24464831804281345
+      ],
+      [
+        0.3136645962732919,
+        0.2577639751552795,
+        0.42857142857142855
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.5754716981132075,
+        "recall": 0.7625,
+        "f1": 0.6559139784946236
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.5316455696202531,
+        "recall": 0.5137614678899083,
+        "f1": 0.5225505443234837
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.6026200873362445,
+        "recall": 0.42857142857142855,
+        "f1": 0.5009074410163339
+      }
+    ]
+  },
+  "bangladesh/logistic_regression/3": {
+    "n": 969,
+    "n_high": 323,
+    "macro_f1": 0.576098691341373,
+    "high_risk_recall": 0.4674922600619195,
+    "severe_under_triage": 0.25386996904024767,
+    "high_to_mid": 0.2786377708978328,
+    "log_loss": 0.9281366392859937,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        242,
+        72,
+        6
+      ],
+      [
+        78,
+        170,
+        78
+      ],
+      [
+        82,
+        90,
+        151
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.75625,
+        0.225,
+        0.01875
+      ],
+      [
+        0.2392638036809816,
+        0.5214723926380368,
+        0.2392638036809816
+      ],
+      [
+        0.25386996904024767,
+        0.2786377708978328,
+        0.4674922600619195
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.6019900497512438,
+        "recall": 0.75625,
+        "f1": 0.6703601108033241
+      },
+      {
+        "class": 1,
+        "support": 326,
+        "precision": 0.5120481927710844,
+        "recall": 0.5214723926380368,
+        "f1": 0.5167173252279635
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 0.6425531914893617,
+        "recall": 0.4674922600619195,
+        "f1": 0.5412186379928315
+      }
+    ]
+  },
+  "bangladesh/logistic_regression/4": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.5996868466948118,
+    "high_risk_recall": 0.4968944099378882,
+    "severe_under_triage": 0.20186335403726707,
+    "high_to_mid": 0.30124223602484473,
+    "log_loss": 0.9009542173664193,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        247,
+        61,
+        12
+      ],
+      [
+        75,
+        178,
+        74
+      ],
+      [
+        65,
+        97,
+        160
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.771875,
+        0.190625,
+        0.0375
+      ],
+      [
+        0.22935779816513763,
+        0.5443425076452599,
+        0.22629969418960244
+      ],
+      [
+        0.20186335403726707,
+        0.30124223602484473,
+        0.4968944099378882
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.6382428940568475,
+        "recall": 0.771875,
+        "f1": 0.6987270155586988
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.5297619047619048,
+        "recall": 0.5443425076452599,
+        "f1": 0.5369532428355958
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.6504065040650406,
+        "recall": 0.4968944099378882,
+        "f1": 0.5633802816901409
+      }
+    ]
+  },
+  "bangladesh/logistic_regression/pooled_oof": {
+    "n": 4846,
+    "n_high": 1612,
+    "macro_f1": 0.5742817950650833,
+    "high_risk_recall": 0.47022332506203474,
+    "severe_under_triage": 0.24813895781637718,
+    "high_to_mid": 0.2816377171215881,
+    "log_loss": 0.9297072989863596,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        1218,
+        333,
+        49
+      ],
+      [
+        392,
+        833,
+        409
+      ],
+      [
+        400,
+        454,
+        758
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.76125,
+        0.208125,
+        0.030625
+      ],
+      [
+        0.23990208078335373,
+        0.5097919216646267,
+        0.2503059975520196
+      ],
+      [
+        0.24813895781637718,
+        0.2816377171215881,
+        0.47022332506203474
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 1600,
+        "precision": 0.6059701492537314,
+        "recall": 0.76125,
+        "f1": 0.6747922437673131
+      },
+      {
+        "class": 1,
+        "support": 1634,
+        "precision": 0.5141975308641975,
+        "recall": 0.5097919216646267,
+        "f1": 0.5119852489244008
+      },
+      {
+        "class": 2,
+        "support": 1612,
+        "precision": 0.6233552631578947,
+        "recall": 0.47022332506203474,
+        "f1": 0.536067892503536
+      }
+    ]
+  },
+  "bangladesh/decision_tree/0": {
+    "n": 970,
+    "n_high": 323,
+    "macro_f1": 0.8616954424567713,
+    "high_risk_recall": 0.6934984520123839,
+    "severe_under_triage": 0.06191950464396285,
+    "high_to_mid": 0.24458204334365324,
+    "log_loss": 0.3905105537804313,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        319,
+        1,
+        0
+      ],
+      [
+        26,
+        296,
+        5
+      ],
+      [
+        20,
+        79,
+        224
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.996875,
+        0.003125,
+        0.0
+      ],
+      [
+        0.07951070336391437,
+        0.9051987767584098,
+        0.01529051987767584
+      ],
+      [
+        0.06191950464396285,
+        0.24458204334365324,
+        0.6934984520123839
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.873972602739726,
+        "recall": 0.996875,
+        "f1": 0.9313868613138686
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.7872340425531915,
+        "recall": 0.9051987767584098,
+        "f1": 0.8421052631578947
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 0.9781659388646288,
+        "recall": 0.6934984520123839,
+        "f1": 0.8115942028985508
+      }
+    ]
+  },
+  "bangladesh/decision_tree/1": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.849054800738549,
+    "high_risk_recall": 0.7018633540372671,
+    "severe_under_triage": 0.062111801242236024,
+    "high_to_mid": 0.2360248447204969,
+    "log_loss": 0.40469114033210485,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        320,
+        0,
+        0
+      ],
+      [
+        23,
+        280,
+        24
+      ],
+      [
+        20,
+        76,
+        226
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.07033639143730887,
+        0.8562691131498471,
+        0.07339449541284404
+      ],
+      [
+        0.062111801242236024,
+        0.2360248447204969,
+        0.7018633540372671
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.8815426997245179,
+        "recall": 1.0,
+        "f1": 0.9370424597364568
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.7865168539325843,
+        "recall": 0.8562691131498471,
+        "f1": 0.8199121522693997
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.904,
+        "recall": 0.7018633540372671,
+        "f1": 0.7902097902097902
+      }
+    ]
+  },
+  "bangladesh/decision_tree/2": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.9057305186384985,
+    "high_risk_recall": 0.8012422360248447,
+    "severe_under_triage": 0.034161490683229816,
+    "high_to_mid": 0.16459627329192547,
+    "log_loss": 0.330578720486837,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        311,
+        9,
+        0
+      ],
+      [
+        15,
+        309,
+        3
+      ],
+      [
+        11,
+        53,
+        258
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.971875,
+        0.028125,
+        0.0
+      ],
+      [
+        0.045871559633027525,
+        0.944954128440367,
+        0.009174311926605505
+      ],
+      [
+        0.034161490683229816,
+        0.16459627329192547,
+        0.8012422360248447
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9228486646884273,
+        "recall": 0.971875,
+        "f1": 0.9467275494672754
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.8328840970350404,
+        "recall": 0.944954128440367,
+        "f1": 0.8853868194842407
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.9885057471264368,
+        "recall": 0.8012422360248447,
+        "f1": 0.8850771869639794
+      }
+    ]
+  },
+  "bangladesh/decision_tree/3": {
+    "n": 969,
+    "n_high": 323,
+    "macro_f1": 0.9184624725702806,
+    "high_risk_recall": 0.7925696594427245,
+    "severe_under_triage": 0.04024767801857585,
+    "high_to_mid": 0.16718266253869968,
+    "log_loss": 0.24622777960240266,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        315,
+        5,
+        0
+      ],
+      [
+        6,
+        320,
+        0
+      ],
+      [
+        13,
+        54,
+        256
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.984375,
+        0.015625,
+        0.0
+      ],
+      [
+        0.018404907975460124,
+        0.9815950920245399,
+        0.0
+      ],
+      [
+        0.04024767801857585,
+        0.16718266253869968,
+        0.7925696594427245
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9431137724550899,
+        "recall": 0.984375,
+        "f1": 0.963302752293578
+      },
+      {
+        "class": 1,
+        "support": 326,
+        "precision": 0.8443271767810027,
+        "recall": 0.9815950920245399,
+        "f1": 0.9078014184397163
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 1.0,
+        "recall": 0.7925696594427245,
+        "f1": 0.8842832469775475
+      }
+    ]
+  },
+  "bangladesh/decision_tree/4": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.8324020295254857,
+    "high_risk_recall": 0.8012422360248447,
+    "severe_under_triage": 0.059006211180124224,
+    "high_to_mid": 0.13975155279503104,
+    "log_loss": 0.3928101134146905,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        320,
+        0,
+        0
+      ],
+      [
+        29,
+        232,
+        66
+      ],
+      [
+        19,
+        45,
+        258
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.08868501529051988,
+        0.709480122324159,
+        0.2018348623853211
+      ],
+      [
+        0.059006211180124224,
+        0.13975155279503104,
+        0.8012422360248447
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.8695652173913043,
+        "recall": 1.0,
+        "f1": 0.9302325581395349
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.8375451263537906,
+        "recall": 0.709480122324159,
+        "f1": 0.7682119205298014
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.7962962962962963,
+        "recall": 0.8012422360248447,
+        "f1": 0.7987616099071208
+      }
+    ]
+  },
+  "bangladesh/decision_tree/pooled_oof": {
+    "n": 4846,
+    "n_high": 1612,
+    "macro_f1": 0.8740298901187079,
+    "high_risk_recall": 0.7580645161290323,
+    "severe_under_triage": 0.05148883374689826,
+    "high_to_mid": 0.19044665012406947,
+    "log_loss": 0.35297140954068024,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        1585,
+        15,
+        0
+      ],
+      [
+        99,
+        1437,
+        98
+      ],
+      [
+        83,
+        307,
+        1222
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.990625,
+        0.009375,
+        0.0
+      ],
+      [
+        0.0605875152998776,
+        0.879436964504284,
+        0.05997552019583843
+      ],
+      [
+        0.05148883374689826,
+        0.19044665012406947,
+        0.7580645161290323
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 1600,
+        "precision": 0.8970005659309565,
+        "recall": 0.990625,
+        "f1": 0.9414909414909415
+      },
+      {
+        "class": 1,
+        "support": 1634,
+        "precision": 0.816941444002274,
+        "recall": 0.879436964504284,
+        "f1": 0.8470380194518126
+      },
+      {
+        "class": 2,
+        "support": 1612,
+        "precision": 0.9257575757575758,
+        "recall": 0.7580645161290323,
+        "f1": 0.8335607094133697
+      }
+    ]
+  },
+  "bangladesh/random_forest/0": {
+    "n": 970,
+    "n_high": 323,
+    "macro_f1": 0.9886881695919763,
+    "high_risk_recall": 0.9814241486068112,
+    "severe_under_triage": 0.0030959752321981426,
+    "high_to_mid": 0.015479876160990712,
+    "log_loss": 0.08701682391676611,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        319,
+        1,
+        0
+      ],
+      [
+        2,
+        323,
+        2
+      ],
+      [
+        1,
+        5,
+        317
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.996875,
+        0.003125,
+        0.0
+      ],
+      [
+        0.0061162079510703364,
+        0.9877675840978594,
+        0.0061162079510703364
+      ],
+      [
+        0.0030959752321981426,
+        0.015479876160990712,
+        0.9814241486068112
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9906832298136646,
+        "recall": 0.996875,
+        "f1": 0.9937694704049844
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.9817629179331308,
+        "recall": 0.9877675840978594,
+        "f1": 0.9847560975609756
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 0.9937304075235109,
+        "recall": 0.9814241486068112,
+        "f1": 0.9875389408099688
+      }
+    ]
+  },
+  "bangladesh/random_forest/1": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.9907259872720854,
+    "high_risk_recall": 0.9875776397515528,
+    "severe_under_triage": 0.003105590062111801,
+    "high_to_mid": 0.009316770186335404,
+    "log_loss": 0.08330539158348503,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        320,
+        0,
+        0
+      ],
+      [
+        2,
+        322,
+        3
+      ],
+      [
+        1,
+        3,
+        318
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0061162079510703364,
+        0.9847094801223242,
+        0.009174311926605505
+      ],
+      [
+        0.003105590062111801,
+        0.009316770186335404,
+        0.9875776397515528
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9907120743034056,
+        "recall": 1.0,
+        "f1": 0.995334370139969
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.9907692307692307,
+        "recall": 0.9847094801223242,
+        "f1": 0.9877300613496932
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.9906542056074766,
+        "recall": 0.9875776397515528,
+        "f1": 0.9891135303265941
+      }
+    ]
+  },
+  "bangladesh/random_forest/2": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.9928051075619889,
+    "high_risk_recall": 0.9875776397515528,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 0.012422360248447204,
+    "log_loss": 0.08146215799858418,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        319,
+        1,
+        0
+      ],
+      [
+        2,
+        325,
+        0
+      ],
+      [
+        0,
+        4,
+        318
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.996875,
+        0.003125,
+        0.0
+      ],
+      [
+        0.0061162079510703364,
+        0.9938837920489296,
+        0.0
+      ],
+      [
+        0.0,
+        0.012422360248447204,
+        0.9875776397515528
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9937694704049844,
+        "recall": 0.996875,
+        "f1": 0.9953198127925117
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.9848484848484849,
+        "recall": 0.9938837920489296,
+        "f1": 0.989345509893455
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 1.0,
+        "recall": 0.9875776397515528,
+        "f1": 0.99375
+      }
+    ]
+  },
+  "bangladesh/random_forest/3": {
+    "n": 969,
+    "n_high": 323,
+    "macro_f1": 0.994847929931224,
+    "high_risk_recall": 0.9969040247678018,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 0.0030959752321981426,
+    "log_loss": 0.07164200146622499,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        320,
+        0,
+        0
+      ],
+      [
+        2,
+        322,
+        2
+      ],
+      [
+        0,
+        1,
+        322
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.006134969325153374,
+        0.9877300613496932,
+        0.006134969325153374
+      ],
+      [
+        0.0,
+        0.0030959752321981426,
+        0.9969040247678018
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9937888198757764,
+        "recall": 1.0,
+        "f1": 0.9968847352024922
+      },
+      {
+        "class": 1,
+        "support": 326,
+        "precision": 0.9969040247678018,
+        "recall": 0.9877300613496932,
+        "f1": 0.9922958397534669
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 0.9938271604938271,
+        "recall": 0.9969040247678018,
+        "f1": 0.9953632148377125
+      }
+    ]
+  },
+  "bangladesh/random_forest/4": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.9855633062056252,
+    "high_risk_recall": 0.968944099378882,
+    "severe_under_triage": 0.006211180124223602,
+    "high_to_mid": 0.024844720496894408,
+    "log_loss": 0.08683739985343394,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        318,
+        1,
+        1
+      ],
+      [
+        2,
+        325,
+        0
+      ],
+      [
+        2,
+        8,
+        312
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.99375,
+        0.003125,
+        0.003125
+      ],
+      [
+        0.0061162079510703364,
+        0.9938837920489296,
+        0.0
+      ],
+      [
+        0.006211180124223602,
+        0.024844720496894408,
+        0.968944099378882
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9875776397515528,
+        "recall": 0.99375,
+        "f1": 0.9906542056074766
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.9730538922155688,
+        "recall": 0.9938837920489296,
+        "f1": 0.983358547655068
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.9968051118210862,
+        "recall": 0.968944099378882,
+        "f1": 0.9826771653543307
+      }
+    ]
+  },
+  "bangladesh/random_forest/pooled_oof": {
+    "n": 4846,
+    "n_high": 1612,
+    "macro_f1": 0.9905278162498524,
+    "high_risk_recall": 0.9844913151364765,
+    "severe_under_triage": 0.0024813895781637717,
+    "high_to_mid": 0.013027295285359801,
+    "log_loss": 0.08205377932790708,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        1596,
+        3,
+        1
+      ],
+      [
+        10,
+        1617,
+        7
+      ],
+      [
+        4,
+        21,
+        1587
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.9975,
+        0.001875,
+        0.000625
+      ],
+      [
+        0.006119951040391677,
+        0.9895960832313342,
+        0.004283965728274173
+      ],
+      [
+        0.0024813895781637717,
+        0.013027295285359801,
+        0.9844913151364765
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 1600,
+        "precision": 0.991304347826087,
+        "recall": 0.9975,
+        "f1": 0.994392523364486
+      },
+      {
+        "class": 1,
+        "support": 1634,
+        "precision": 0.9853747714808044,
+        "recall": 0.9895960832313342,
+        "f1": 0.9874809160305343
+      },
+      {
+        "class": 2,
+        "support": 1612,
+        "precision": 0.9949843260188088,
+        "recall": 0.9844913151364765,
+        "f1": 0.9897100093545369
+      }
+    ]
+  },
+  "bangladesh/xgboost/0": {
+    "n": 970,
+    "n_high": 323,
+    "macro_f1": 0.9804171795712665,
+    "high_risk_recall": 0.9628482972136223,
+    "severe_under_triage": 0.021671826625386997,
+    "high_to_mid": 0.015479876160990712,
+    "log_loss": 0.06881814662241026,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        319,
+        1,
+        0
+      ],
+      [
+        6,
+        321,
+        0
+      ],
+      [
+        7,
+        5,
+        311
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.996875,
+        0.003125,
+        0.0
+      ],
+      [
+        0.01834862385321101,
+        0.981651376146789,
+        0.0
+      ],
+      [
+        0.021671826625386997,
+        0.015479876160990712,
+        0.9628482972136223
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9608433734939759,
+        "recall": 0.996875,
+        "f1": 0.9785276073619632
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.981651376146789,
+        "recall": 0.981651376146789,
+        "f1": 0.981651376146789
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 1.0,
+        "recall": 0.9628482972136223,
+        "f1": 0.9810725552050473
+      }
+    ]
+  },
+  "bangladesh/xgboost/1": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.9896952803149937,
+    "high_risk_recall": 0.984472049689441,
+    "severe_under_triage": 0.003105590062111801,
+    "high_to_mid": 0.012422360248447204,
+    "log_loss": 0.06576170056017386,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        320,
+        0,
+        0
+      ],
+      [
+        3,
+        322,
+        2
+      ],
+      [
+        1,
+        4,
+        317
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.009174311926605505,
+        0.9847094801223242,
+        0.0061162079510703364
+      ],
+      [
+        0.003105590062111801,
+        0.012422360248447204,
+        0.984472049689441
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9876543209876543,
+        "recall": 1.0,
+        "f1": 0.9937888198757764
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.9877300613496932,
+        "recall": 0.9847094801223242,
+        "f1": 0.9862174578866769
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.9937304075235109,
+        "recall": 0.984472049689441,
+        "f1": 0.9890795631825273
+      }
+    ]
+  },
+  "bangladesh/xgboost/2": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.9907369595083143,
+    "high_risk_recall": 0.9906832298136646,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 0.009316770186335404,
+    "log_loss": 0.057820290694925794,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        319,
+        1,
+        0
+      ],
+      [
+        3,
+        322,
+        2
+      ],
+      [
+        0,
+        3,
+        319
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.996875,
+        0.003125,
+        0.0
+      ],
+      [
+        0.009174311926605505,
+        0.9847094801223242,
+        0.0061162079510703364
+      ],
+      [
+        0.0,
+        0.009316770186335404,
+        0.9906832298136646
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9906832298136646,
+        "recall": 0.996875,
+        "f1": 0.9937694704049844
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.9877300613496932,
+        "recall": 0.9847094801223242,
+        "f1": 0.9862174578866769
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 0.9937694704049844,
+        "recall": 0.9906832298136646,
+        "f1": 0.9922239502332815
+      }
+    ]
+  },
+  "bangladesh/xgboost/3": {
+    "n": 969,
+    "n_high": 323,
+    "macro_f1": 0.9917503967996781,
+    "high_risk_recall": 0.9938080495356038,
+    "severe_under_triage": 0.0,
+    "high_to_mid": 0.006191950464396285,
+    "log_loss": 0.05091609069603521,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        320,
+        0,
+        0
+      ],
+      [
+        4,
+        320,
+        2
+      ],
+      [
+        0,
+        2,
+        321
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.012269938650306749,
+        0.9815950920245399,
+        0.006134969325153374
+      ],
+      [
+        0.0,
+        0.006191950464396285,
+        0.9938080495356038
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9876543209876543,
+        "recall": 1.0,
+        "f1": 0.9937888198757764
+      },
+      {
+        "class": 1,
+        "support": 326,
+        "precision": 0.9937888198757764,
+        "recall": 0.9815950920245399,
+        "f1": 0.9876543209876543
+      },
+      {
+        "class": 2,
+        "support": 323,
+        "precision": 0.9938080495356038,
+        "recall": 0.9938080495356038,
+        "f1": 0.9938080495356038
+      }
+    ]
+  },
+  "bangladesh/xgboost/4": {
+    "n": 969,
+    "n_high": 322,
+    "macro_f1": 0.9824671351347138,
+    "high_risk_recall": 0.9565217391304348,
+    "severe_under_triage": 0.006211180124223602,
+    "high_to_mid": 0.037267080745341616,
+    "log_loss": 0.07811290344378698,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        320,
+        0,
+        0
+      ],
+      [
+        3,
+        324,
+        0
+      ],
+      [
+        2,
+        12,
+        308
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.009174311926605505,
+        0.9908256880733946,
+        0.0
+      ],
+      [
+        0.006211180124223602,
+        0.037267080745341616,
+        0.9565217391304348
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 320,
+        "precision": 0.9846153846153847,
+        "recall": 1.0,
+        "f1": 0.9922480620155039
+      },
+      {
+        "class": 1,
+        "support": 327,
+        "precision": 0.9642857142857143,
+        "recall": 0.9908256880733946,
+        "f1": 0.9773755656108597
+      },
+      {
+        "class": 2,
+        "support": 322,
+        "precision": 1.0,
+        "recall": 0.9565217391304348,
+        "f1": 0.9777777777777777
+      }
+    ]
+  },
+  "bangladesh/xgboost/pooled_oof": {
+    "n": 4846,
+    "n_high": 1612,
+    "macro_f1": 0.9870136342516465,
+    "high_risk_recall": 0.9776674937965261,
+    "severe_under_triage": 0.00620347394540943,
+    "high_to_mid": 0.016129032258064516,
+    "log_loss": 0.06428676167383764,
+    "class_order": [
+      0,
+      1,
+      2
+    ],
+    "confusion_matrix": [
+      [
+        1598,
+        2,
+        0
+      ],
+      [
+        19,
+        1609,
+        6
+      ],
+      [
+        10,
+        26,
+        1576
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.99875,
+        0.00125,
+        0.0
+      ],
+      [
+        0.011627906976744186,
+        0.9847001223990208,
+        0.0036719706242350062
+      ],
+      [
+        0.00620347394540943,
+        0.016129032258064516,
+        0.9776674937965261
+      ]
+    ],
+    "per_class": [
+      {
+        "class": 0,
+        "support": 1600,
+        "precision": 0.9821757836508912,
+        "recall": 0.99875,
+        "f1": 0.9903935543848776
+      },
+      {
+        "class": 1,
+        "support": 1634,
+        "precision": 0.982895540623091,
+        "recall": 0.9847001223990208,
+        "f1": 0.9837970039743198
+      },
+      {
+        "class": 2,
+        "support": 1612,
+        "precision": 0.9962073324905183,
+        "recall": 0.9776674937965261,
+        "f1": 0.986850344395742
+      }
+    ]
+  }
+}

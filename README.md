@@ -15,7 +15,7 @@ The intended prototype is an educational demonstration of the research, not a cl
 
 ## Project status
 
-Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Phase 2 now defines separate tasks, explicit feature tiers, fixed parsing rules, and frozen grouped splits. Unit and label-provenance limits remain explicit; model fitting has not started.
+Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 datasets are downloaded locally and checksum-verified. Tanzania contains 8,817 records with binary labels; Bangladesh contains 6,103 raw records, with the paper's filters reproducing 6,058 records. Phase 2 now defines separate tasks, explicit feature tiers, fixed parsing rules, and frozen grouped splits. Unit and label-provenance limits remain explicit; Phase 3 full-feature development baselines are now complete; the test set remains reserved.
 
 - [Executed EDA notebook](notebooks/01_data_audit_eda.ipynb)
 - [Audit findings](docs/DATA_AUDIT.md)
@@ -26,7 +26,7 @@ Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 
 - [Full project roadmap](docs/PROJECT_PLAN.md)
 - [Final submission checklist](docs/SUBMISSION_CHECKLIST.md)
 
-The roadmap follows the proposal's course Weeks 10â€“15. Calendar dates and final submission requirements must be filled in from the course rubric.
+The roadmap follows the proposal's course Weeks 10Ã¢â‚¬â€œ15. Calendar dates and final submission requirements must be filled in from the course rubric.
 
 ## Intended outputs
 
@@ -55,7 +55,7 @@ Open `notebooks/01_data_audit_eda.ipynb` in VS Code for interactive EDA. The not
 
 You own all technical implementation, experiments, evaluation, the prototype, reproducibility, and Git. Other group members own report and slide authoring; you provide evidence and review technical accuracy.
 
-The next milestone is Phase 3: fold-fitted preprocessing and reproducible baseline models. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
+The next milestone is Phase 4: reduced measurement tiers and missingness experiments. See the [technical handoff](docs/TECHNICAL_HANDOFF.md) for the evidence package supplied to report and slide authors.
 
 ## Code quality
 
@@ -75,4 +75,19 @@ python scripts/prepare_data.py
 python scripts/run_eda.py --notebook notebooks/02_preparation_and_splits.ipynb
 ```
 
-Run in the project environment. Prepared records and partition manifests remain local and Git-ignored. No models or learned preprocessing have been fitted yet.
+Run in the project environment. Prepared records and partition manifests remain local and Git-ignored. Phase 2 itself fits no models; Phase 3 now fits fold-specific preprocessing and baselines.
+
+## Phase 3: development baselines
+
+- [Baseline results](docs/BASELINE_RESULTS.md)
+- [Methods and reproduction](docs/BASELINE_METHODS.md)
+- [Executed comparison notebook](notebooks/03_baseline_models.ipynb)
+
+```powershell
+python -m pip install -r requirements-modeling.txt
+python -m pip install -e .
+python scripts/train_baselines.py
+python scripts/run_eda.py --notebook notebooks/03_baseline_models.ipynb
+```
+
+The comparison covers five model families on five development folds per dataset. No held-out test predictions are produced. Aggregates are tracked; fitted pipelines and record-level predictions remain local.

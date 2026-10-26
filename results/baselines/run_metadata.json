@@ -1,0 +1,59 @@
+{
+  "scope": "full_feature_development_cv_only",
+  "test_predictions_generated": false,
+  "config": {
+    "version": "baseline_v1",
+    "seed": 20261026,
+    "scope": "full_feature_development_cv_only",
+    "models": {
+      "dummy": {
+        "strategy": "most_frequent"
+      },
+      "logistic_regression": {
+        "C": 1.0,
+        "max_iter": 2000,
+        "solver": "lbfgs"
+      },
+      "decision_tree": {
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "random_forest": {
+        "n_estimators": 200,
+        "min_samples_leaf": 2,
+        "n_jobs": 1
+      },
+      "xgboost": {
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "tree_method": "hist",
+        "n_jobs": 1
+      }
+    },
+    "latency_warmup": 5,
+    "latency_repeats": 50
+  },
+  "input_and_code_sha256": {
+    "configs\\baselines_v1.json": "61565b8e7e49ce3703136412bccc5454d4a37d250447944d5eedb874c2a55dcc",
+    "configs\\protocol_v1.json": "98281b17cd2d7fa71bfd8877fd25c961984ca6e245dbdc2f9621a2f090974698",
+    "results\\protocol\\v1_summary.json": "726e7ef2ace754dc9404975615bea1d85cab486ae1251f4b23b663c4202cea4b",
+    "src\\maternal_risk\\modeling.py": "12f18354e8434fc39b8df3c4d3a0bb7d33f35f8bedac9a63508ba9630abeffbc",
+    "src\\maternal_risk\\evaluation.py": "5bf90240d8a5c6561849b0c81d60f39a375e2769003e213d9aaf4c812736f97a",
+    "src\\maternal_risk\\training.py": "862a7c05631a5b51ce77912672b875e47e444885bb0cb9a8137dd81eb418754b"
+  },
+  "versions": {
+    "numpy": "2.4.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.5.3"
+  },
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "latency_method": "Single-row pipeline.predict_proba, including preprocessing",
+  "latency_limits": "Wall-clock laptop benchmark; timings vary between runs"
+}

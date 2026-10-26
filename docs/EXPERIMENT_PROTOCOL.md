@@ -1,6 +1,6 @@
 # Experiment protocol v1.0
 
-Status: frozen cohort, input schema, and partition design for Phase 3. No models have been fitted. Configuration: `configs/protocol_v1.json`. Aggregate provenance and split checksums: `results/protocol/v1_summary.json`. This is an internally prespecified course-project protocol, not a clinical protocol or external preregistration.
+Status: frozen cohort, input schema, and partition design. Phase 3 development baselines are now complete; see `BASELINE_METHODS.md` and `BASELINE_RESULTS.md`. No test evaluation has occurred. Configuration: `configs/protocol_v1.json`. Aggregate provenance and split checksums: `results/protocol/v1_summary.json`. This is an internally prespecified course-project protocol, not a clinical protocol or external preregistration.
 
 ## 1. Research tasks and scope amendments
 
@@ -107,4 +107,4 @@ Use the project virtual environment. Raw records stay unchanged. Prepared featur
 
 ## 10. Remaining limits
 
-Units and label provenance are constrained and documented, not independently resolved. No clinical deployment claim is supported. Site/time/patient linkage validation is unavailable. Scope and thresholds may require instructor review, but no external approval is presumed. Phase 3 is baseline modeling; models, calibration, explanations, and final test predictions remain future work.
+Units and label provenance are constrained and documented, not independently resolved. No clinical deployment claim is supported. Site/time/patient linkage validation is unavailable. Scope and thresholds may require instructor review, but no external approval is presumed. Phase 3 development baseline models are complete. Calibration, explanations, resource experiments, and final test predictions remain future work.

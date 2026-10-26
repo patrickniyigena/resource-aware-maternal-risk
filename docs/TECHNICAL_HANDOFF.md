@@ -31,3 +31,7 @@ Label all development-stage evidence PRELIMINARY. In Week 14, supply a frozen ev
 ## Phase 2 evidence
 
 Use `EXPERIMENT_PROTOCOL.md`, `configs/protocol_v1.json`, `results/protocol/v1_summary.json`, and notebook 02 for Methods. Tanzania: 7,053 development / 1,764 test records. Bangladesh: 4,846 / 1,212. Five development folds are frozen per dataset. These are cohort and design results, not prediction performance. Preserve the distinction between raw completeness and missing values introduced by parsing/consistency rules.
+
+## Phase 3 evidence
+
+Use `BASELINE_METHODS.md`, `BASELINE_RESULTS.md`, notebook 03, and `results/baselines/` for development results. The experiment includes 50 fold fits and 10 model/dataset configurations. Report mean and fold standard deviation explicitly, and distinguish pooled out-of-fold confusion matrices from fold means. Do not label these as test-set or clinical-validation results. No final model has been selected.

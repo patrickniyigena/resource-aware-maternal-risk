@@ -19,3 +19,9 @@ All numerical EDA lives in an executed Jupyter notebook backed by reusable Pytho
 Use separate binary Tanzania and three-class Bangladesh tasks. Tanzania v1 uses six age/first-visit measurements; anthropometry and hemoglobin are deferred. Unresolved units remain source-scale dataset-only variables. Apply Bangladesh paper eligibility, numeric parsing, basic consistency checks, and paired BP-order validation without fitting statistics. Preserve duplicates but group complete nonidentifier/nontarget raw copies during splitting. Reserve outer fold 0 with seed 20261026; use five development folds with seed 20261027. Full rationale and future training/evaluation rules are in `EXPERIMENT_PROTOCOL.md`.
 
 The pressure-order check changes the paper-only Bangladesh preparation: 19 records retain membership but have both BP values marked missing. This departure and a development-only sensitivity comparison are explicit. Test results cannot select preprocessing rules.
+
+## 2026-10-26: prespecified full-feature development baselines
+
+Fix five model configurations in `configs/baselines_v1.json` before training. Fit preprocessing independently inside each of the frozen development folds, using explicit feature selectors. Reject source/config checksum drift, probability-class mismatches, and invalid validation coverage. Keep test records out of the training runner. Save only aggregate metrics to Git; local fold pipelines and out-of-fold records remain ignored.
+
+Normalize validated probability rounding drift in float64 before log loss (maximum sum tolerance 1e-6); reject larger errors. This corrects numerical representation, not calibration. Full-feature comparisons are preliminary and do not finalize the safety-prioritized model selection.
