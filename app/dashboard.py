@@ -37,10 +37,6 @@ def main() -> None:
     st.set_page_config(page_title="Maternal Risk Research", layout="wide")
     st.title("Maternal Risk Research")
     st.caption("Measurement availability | frozen models | research evidence")
-    st.info(
-        "Educational demonstration, not a clinical screening tool. "
-        "Use synthetic inputs only; predictions reproduce dataset labels."
-    )
     dataset = st.sidebar.selectbox("Dataset", ["tanzania", "bangladesh"])
     view = st.sidebar.radio("Explore", ["Inference", "Results", "How to use"])
     if view == "How to use":
