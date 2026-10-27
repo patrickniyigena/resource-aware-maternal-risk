@@ -26,7 +26,7 @@ Phase 1 acquisition and initial EDA are complete. Both proposal-cited version 1 
 - [Full project roadmap](docs/PROJECT_PLAN.md)
 - [Final submission checklist](docs/SUBMISSION_CHECKLIST.md)
 
-The roadmap follows the proposal's course Weeks 10ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ15. Calendar dates and final submission requirements must be filled in from the course rubric.
+The roadmap follows the proposal's course Weeks 10-15. Calendar dates and final submission requirements must be filled in from the course rubric.
 
 ## Intended outputs
 
@@ -139,9 +139,22 @@ python scripts/summarize_final.py
 python scripts/run_eda.py --notebook notebooks/06_final_evaluation.ipynb
 ```
 
-Run after reproducing Phases 1â€“5. The evaluator refits four frozen recipes on
+Run after reproducing Phases 1-5. The evaluator refits four frozen recipes on
 development data, then evaluates the fixed test partitions. Completed reruns
 verify saved artifacts; an interrupted run requires inspection before recovery.
 Aggregate evidence and figures are tracked; models and individual predictions
 remain local. The notebook verifies local artifacts before reading aggregates.
 No model is claimed clinically safe. Prototype and final packaging remain next.
+
+
+## Phase 7 checkpoint: local dashboard
+
+```powershell
+.venv\Scripts\python -m pip install -r requirements-dashboard.txt
+.venv\Scripts\python -m streamlit run app/dashboard.py
+```
+
+Open http://127.0.0.1:8501 from this machine. The first checkpoint supports
+synthetic inference, final results exploration, and usage guidance. See
+[dashboard instructions and remaining work](app/README.md). Phase 7 remains
+in progress; visual review and the richer research views are still pending.

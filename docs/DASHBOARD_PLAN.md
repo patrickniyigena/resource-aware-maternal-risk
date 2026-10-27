@@ -1,6 +1,7 @@
 # Phase 7: inference and research dashboard
 
-Status: planned; implementation is the next phase. Requested 27 October 2026.
+Status: in progress; first runnable checkpoint implemented 27 October 2026.
+See `app/README.md` for launch instructions, verified scope, and remaining work.
 
 ## Purpose and scope
 
@@ -16,7 +17,7 @@ Choose and pin the interface dependencies during implementation.
 | --- | --- | --- |
 | Overview and usage | Understand the question, dataset-specific labels, supported scenarios, and a step-by-step synthetic walkthrough | Study protocol, model card, usage examples |
 | Inference | Select dataset and full/reduced recipe, load a synthetic example or enter supported values, inspect class probabilities and predicted label | Frozen pipelines in models/final_v1 and their schemas |
-| Results explorer | Select dataset, tier/comparison, and metric; inspect uncertainty, confusion matrices, calibration, missingness experiments, and computational resources | Saved aggregate results from Phases 3–6 |
+| Results explorer | Select dataset, tier/comparison, and metric; inspect uncertainty, confusion matrices, calibration, missingness experiments, and computational resources | Saved aggregate results from Phases 3-6 |
 | Model interpretation and limitations | Inspect existing grouped importance/explanation findings and understand their limits | Phase 5 aggregates, audit, and final findings |
 
 Keep developmental fold summaries separate from final held-out results.

@@ -80,3 +80,12 @@ The earlier report/slide delegation decision is superseded: the project owner
 and coding assistant will also draft the report and slides. Remaining phases
 are 7 dashboard, 8 report, 9 slides/demo, and 10 reproduction/submission.
 This change does not reopen model selection or held-out evaluation.
+
+
+## Phase 7 first checkpoint
+
+Given the user's limited remaining usage, implement and verify a bounded
+checkpoint: reusable inference with trusted artifact checks, local Streamlit
+UI, synthetic input validation, final results, and usage guidance. No frozen
+model or evaluation changes. app/README.md records unfinished dashboard scope
+and the next verification steps; Phase 7 is explicitly still in progress.
