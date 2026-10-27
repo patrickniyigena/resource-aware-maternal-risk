@@ -56,5 +56,10 @@ and prediction-time availability remain unresolved. Group bootstrap intervals
 exclude selection/training uncertainty. Background-sensitive explanations are
 exploratory and noncausal. Dataset-specific models and labels are not
 interchangeable. The project owner maintains the technical pipeline; the team
-prepares the course report and presentation. Prototype validation and final
-submission review are still pending.
+prepares the course report and presentation. Local dashboard validation is complete; final submission review remains pending.
+
+The dashboard supports all four frozen recipes, verifies model and aggregate
+fingerprints, labels unresolved source units, and handles missing measurements
+through saved preprocessing. It stores no entered values on disk. Grouped
+interpretation describes development evidence rather than an individual input.
+See DASHBOARD_DEMO.md for the verified demonstration and browser scope.

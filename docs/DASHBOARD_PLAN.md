@@ -1,7 +1,8 @@
 # Phase 7: inference and research dashboard
 
-Status: in progress; first runnable checkpoint implemented 27 October 2026.
-See `app/README.md` for launch instructions, verified scope, and remaining work.
+Status: complete, 27 October 2026. All four stages below are implemented and
+verified. See `app/README.md` for launch instructions and verification scope,
+and `docs/DASHBOARD_DEMO.md` for the demonstration and browser checks.
 
 ## Purpose and scope
 
@@ -64,5 +65,6 @@ attributions are optional and require separate fidelity and runtime checks.
 Done means the local dashboard starts from documented commands, reproduces
 saved-pipeline predictions, presents traceable aggregate evidence, and supports
 a complete synthetic demonstration. Report (Phase 8) and slides (Phase 9) use
-these verified screenshots and the same frozen numbers. Release and clean
-reproduction remain Phase 10.
+these verified screenshots and the same frozen numbers. The technical portion
+of Phase 10 has passed within the scope in REPRODUCE.md; final documents and
+submission-package preparation/checks remain deferred.

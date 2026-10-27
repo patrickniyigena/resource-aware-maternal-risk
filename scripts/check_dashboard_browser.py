@@ -20,6 +20,17 @@ def _choose(page: Page, label: str, value: str) -> None:
 
 def _capture(page: Page, output: Path, name: str) -> None:
     expect(page.locator('[data-testid="stException"]')).to_have_count(0)
+    expect(
+        page.get_by_role("button", name="Stop", exact=True)
+    ).not_to_be_visible()
+    expect(page.locator('[data-stale="true"]')).to_have_count(0)
+    expect(page.locator('[data-testid="stSkeleton"]')).to_have_count(0)
+    page.wait_for_function(
+        "Array.from(document.images).every("
+        "i => i.complete && i.naturalWidth > 0)"
+    )
+    # Allow chart canvases to paint after hydration.
+    page.wait_for_timeout(500)
     page.screenshot(path=str(output / f"{name}.png"), full_page=True)
 
 
@@ -31,6 +42,7 @@ def main() -> None:
     args = parser.parse_args()
     output = ROOT / "results/figures/dashboard"
     output.mkdir(parents=True, exist_ok=True)
+    expect.set_options(timeout=30000)
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(
             channel=args.channel, headless=True
@@ -72,10 +84,8 @@ def main() -> None:
         ).to_be_visible()
         _capture(page, output, "guide")
         page.get_by_text("Inference", exact=True).click()
-        page.set_viewport_size({"width": 390, "height": 1100})
-        collapse = page.get_by_role("button", name="Collapse sidebar")
-        if collapse.is_visible():
-            collapse.click()
+        page = browser.new_page(viewport={"width": 390, "height": 1100})
+        page.goto(args.url)
         expect(
             page.get_by_role("button", name="Predict synthetic example")
         ).to_be_visible()

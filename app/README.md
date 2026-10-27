@@ -1,4 +1,4 @@
-# Local dashboard — Phase 7 checkpoint
+# Local dashboard — Phase 7 complete
 
 From the repository root:
 
@@ -7,35 +7,34 @@ From the repository root:
 .venv\Scripts\python -m streamlit run app/dashboard.py
 ```
 
-Open http://127.0.0.1:8501. The checked-in Streamlit configuration binds to
-loopback and disables usage telemetry. Keep launch commands at the repository
-root so that configuration is loaded. No deployment is required.
+Open http://127.0.0.1:8501. Launch from the repository root to load the
+loopback-only configuration with usage telemetry disabled.
 
-Implemented: synthetic inference for all four frozen recipes, explicit missing
-fields, validation, model checksum verification before deserialization,
-probabilities, reset, final aggregate tables/charts, confusion matrices, and
-usage guidance. No inputs are written to disk. Source-scale examples are
-invented, not clinical reference values. Unresolved units remain unresolved.
-Invalid values are rejected; explicit missing fields use saved imputation.
+| View | What it provides |
+| --- | --- |
+| Inference | Four frozen dataset/full/reduced recipes, explicit missing fields, validation, probabilities, and reset |
+| Results | Held-out performance and paired intervals, confusion matrices, reliability, resource measurements, development tiers, ablations, and missingness |
+| Interpretation | Grouped SHAP and permutation importance with fold summaries and stability evidence |
+| How to use | Synthetic walkthrough, source-unit handling, and study findings |
 
-Inference requires trusted local `models/final_v1/` artifacts reproduced by
-Phases 1–6. Missing models do not block the Results view. Never replace the
-frozen recipe to accommodate unsupported inputs. No training occurs in the UI.
+Inference requires trusted local `models/final_v1/` artifacts from Phases 1–6.
+Aggregate exploration works without models. Model and aggregate fingerprints
+are verified before use; missing or changed evidence produces an error.
+No training occurs in the interface and no entered values are saved to disk.
+Explicit missing values use saved preprocessing; invalid values are rejected.
+Source-scale examples are invented and unknown units remain identified.
+Interpretation describes development evidence, not the current input.
 
-Verification: synthetic unit tests and Streamlit AppTest cover inference,
-view navigation, all four scenario schemas, reset, and missing-model behavior. A local-only test also checks
-prediction parity with all four frozen pipelines using invented measurements;
-it skips when model files are unavailable in CI. Local startup and the HTTP
-health/page responses were also verified. The smoke-test server was stopped.
-AppTest reference: https://docs.streamlit.io/develop/api-reference/app-testing
+Verification completed on 27 October 2026: 58 tests passed, alongside Ruff
+lint/format and mypy. Tests cover all four schemas, reset, invalid inputs,
+missing models, dataset isolation, provenance rejection, research views, and
+local prediction parity. The parity test skips when model files are absent.
+Headless Edge exercised real inference and navigation at 1440×1800; the
+390×1100 viewport had no horizontal page overflow. Screenshots were visually
+reviewed. This does not claim coverage of every browser or device.
 
-Remaining before Phase 7 completion: browser visual/responsive review;
-calibration, development missingness/resource exploration and interpretation
-views; aggregate provenance checks in the UI; broader invalid-input/error
-interaction coverage; screenshots and final demo script. This is a working
-checkpoint, not a claim that the full dashboard plan is complete.
-
-Environment note: the existing local environment exposes user-installed
-packages. Pip reported an unrelated Great Expectations/Altair version conflict;
-Great Expectations is not used by this project. Clean-environment installation
-remains part of the reproduction phase.
+See the [five-minute demo and optional browser checks](../docs/DASHBOARD_DEMO.md)
+and [screenshots and verification record](../results/figures/dashboard/).
+Install `requirements-browser.txt` only when running the browser check.
+Technical reproduction scope is documented in [REPRODUCE.md](../docs/REPRODUCE.md).
+Reports, slides, and submission-package checks remain deferred.

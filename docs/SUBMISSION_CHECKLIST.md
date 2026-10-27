@@ -48,16 +48,18 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 - [x] Saved model includes required preprocessing and label/input schema.
 - [x] Supported measurement scenarios route to the correct pipelines.
 - [x] Dashboard supports inference, aggregate result exploration, and usage guidance.
-- [ ] Development and held-out results are clearly distinguished in visualizations.
-- [ ] Missing models, unresolved source units, and unsupported inputs have clear behavior.
+- [x] Development and held-out results are clearly distinguished in visualizations.
+- [x] Missing models, unresolved source units, and unsupported inputs have clear behavior.
 - [x] Dashboard opens locally from documented commands without storing patient inputs.
 - [x] Valid, invalid, missing, and unsupported inputs checked.
 - [x] Demo predictions agree with the saved pipeline.
-- [ ] Synthetic examples and research-only context included.
+- [x] Synthetic examples and research-only context included.
 - [x] Environment versions and exact verified commands documented.
 - [x] Same-owner isolated-environment check reproduced audit, preparation, and representative development fits; see `REPRODUCE.md`.
 - [ ] A teammate independently reproduced a representative result in a clean environment.
 - [ ] Full reproduction steps, expected outputs, runtime, and data-access limits documented.
+
+- [x] Desktop and narrow-screen browser review, synthetic screenshots, and demo guide completed; see `DASHBOARD_DEMO.md`.
 
 ## Final documents and package
 

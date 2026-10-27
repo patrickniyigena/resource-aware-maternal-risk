@@ -306,7 +306,7 @@ Writing, literature review, and prototype interface sketching can progress along
 
 ## 12. Remaining phases and immediate next actions
 
-Phases 1–6 are complete. The sequence below governs the remaining work;
+Phases 1–7 are complete. The sequence below governs the remaining work;
 course-week labels above retain the original proposal schedule.
 
 | Phase | Work | Completion evidence |
@@ -316,12 +316,12 @@ course-week labels above retain the original proposal schedule.
 | 9 — Slides and demonstration | Build narrative and editable slides from the report; speaker notes; timed demo and rehearsal questions | Editable deck, reviewed PDF, and synthetic demo script |
 | 10 — Reproduction and submission | Clean-environment run; reconcile all numbers; inspect final exports; confirm rubric; create archive, manifest, and checksums | Verified reproduction guide, submission-ready package, and receipt after submission |
 
-Current priority (27 October 2026): perform the Phase 10 technical
-reproducibility checks now. Phases 8 and 9 are deferred until report and slide
-templates are available. Submission packaging, archive/manifest checks, final
-export checks, and upload are explicitly deferred. Phase 7 remains a working
-checkpoint with richer views and browser visual review outstanding; skipping
-ahead does not mark it complete.
+Current status (27 October 2026): Phase 7 is complete, including research
+views, aggregate provenance checks, interaction tests, desktop/mobile browser
+review, screenshots, and the demo guide. The Phase 10 technical reproduction
+checks passed within their documented scope. Phases 8 and 9 await report and
+slide templates. Submission packaging, archive/manifest checks, final export
+checks, and upload remain explicitly deferred.
 
 The current technical check uses an isolated dependency environment, rebuilds
 audit/preparation in scratch space, compares representative development fits,

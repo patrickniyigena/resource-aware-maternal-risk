@@ -1,0 +1,16 @@
+{
+  "browser": "156.0.4314.42",
+  "desktop": "1440x1800",
+  "mobile": "390x1100",
+  "inference": "actual frozen model",
+  "screenshots": [
+    "calibration.png",
+    "guide.png",
+    "inference.png",
+    "interpretation.png",
+    "missingness.png",
+    "mobile.png",
+    "results.png"
+  ],
+  "horizontal_page_overflow": false
+}

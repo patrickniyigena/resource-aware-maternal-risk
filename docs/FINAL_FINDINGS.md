@@ -55,10 +55,12 @@ source-unit, label-construction, and feature-availability limitations from the
 audit. These models predict the datasets' labels; they do not establish a
 clinically safe minimum measurement set.
 
-## Next technical phase
+## Technical handoff status
 
-Build the educational local prototype around these saved pipelines, validate
-input schemas and supported measurement scenarios, and test inference parity
-with synthetic examples. Report and slide authors can now use frozen final
-numbers and the three `final_*.png` figures. Clean-environment reproduction,
-final report/slides, and the submission package remain outstanding.
+The local dashboard is complete: supported input schemas, saved-pipeline
+prediction parity, research views, and desktop/narrow-screen rendering have
+been verified. See DASHBOARD_DEMO.md for the walkthrough and screenshots.
+The technical reproduction check passed within the scope in REPRODUCE.md.
+Report and slide authors can use the frozen numbers and three `final_*.png`
+figures. Reports and slides await templates; submission-package preparation
+and checks remain deferred.

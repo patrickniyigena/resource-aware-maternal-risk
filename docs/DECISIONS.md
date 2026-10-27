@@ -109,3 +109,15 @@ joblib, and threadpoolctl are pinned to the original experiment versions;
 `requirements-reproduction-win-py314.txt` records the complete tested Windows
 dependency snapshot. No original scientific artifact was overwritten and no
 new test prediction was generated. Evidence is in `results/reproduction/`.
+
+
+## 27 October 2026: complete Phase 7
+
+Completed calibration, resource, tier, missingness, ablation, and interpretation
+views with verified aggregate provenance. Added invalid-input and evidence
+failure tests and a repeatable Edge browser check. All 58 tests, Ruff checks,
+and mypy pass. Real frozen-model inference and desktop/narrow-screen rendering
+were exercised; screenshots were visually reviewed. See DASHBOARD_DEMO.md and
+results/figures/dashboard/. This supersedes the working-checkpoint status.
+Frozen scientific results are unchanged. Reports/slides await templates and
+submission-package checks remain deferred.

@@ -32,7 +32,7 @@ Updated 27 October 2026.
 | 3–4: baseline and resource experiments | Complete | Development comparisons, ablations, and missingness simulations |
 | 5: calibration and explanations | Complete | Nested calibration, grouped explanations, frozen model selection |
 | 6: held-out evaluation | Complete | Four frozen recipes, final metrics, paired intervals, model card |
-| 7: dashboard | Working checkpoint | Inference, final results, and usage guide work; richer research views, browser visual review, screenshots, and demo script remain |
+| 7: dashboard | Complete | Inference, research views, provenance checks, 58 passing tests, desktop/mobile review, screenshots, and [demo guide](docs/DASHBOARD_DEMO.md) |
 | 8–9: report and slides | Deferred | Waiting for course templates; writing and design remain in our shared project scope |
 | 10: technical reproduction | Verified within stated scope | Isolated environment, exact preparation checks, representative development fits, inference parity, tests, and dashboard startup |
 | Submission packaging and checks | Deferred | No submission archive, manifest review, final document inspection, or upload yet |
@@ -130,11 +130,13 @@ resource-aware-maternal-risk/
 
 ### Application and reusable Python modules
 
-All files below except the dashboard live in [src/maternal_risk/](src/maternal_risk/). Put reusable calculations here; keep scripts and UI code focused on orchestration and presentation.
+Reusable modules below live in [src/maternal_risk/](src/maternal_risk/). The dashboard and browser script have explicit paths. Put reusable calculations here; keep scripts and UI code focused on orchestration and presentation.
 
 | File(s) | Responsibility |
 | --- | --- |
 | [app/dashboard.py](app/dashboard.py) | Streamlit views, input widgets, results display, and session reset |
+| [dashboard_data.py](src/maternal_risk/dashboard_data.py) | Verified aggregate loading, dataset filtering, and explanation fold summaries |
+| [scripts/check_dashboard_browser.py](scripts/check_dashboard_browser.py) | Optional real-browser workflow check and screenshot capture |
 | [inference.py](src/maternal_risk/inference.py) | Recipe lookup, measurement validation, model checksum verification, class probabilities |
 | [acquisition.py](src/maternal_risk/acquisition.py) | Download pinned source files and verify checksums |
 | [data.py](src/maternal_risk/data.py) | Repository root, dataset specifications, source loading |
@@ -208,6 +210,7 @@ The `test_evaluated: false` field in the frozen final plan records its **pre-eva
 | --- | --- |
 | [requirements-eda.txt](requirements-eda.txt) | Data analysis, plotting, notebooks, and acquisition |
 | [requirements-modeling.txt](requirements-modeling.txt) | EDA dependencies plus pinned model/numerical libraries |
+| [requirements-browser.txt](requirements-browser.txt) | Optional Playwright browser verification dependencies; requires a supported installed browser |
 | [requirements-dashboard.txt](requirements-dashboard.txt) | Modeling dependencies plus Streamlit |
 | [requirements-dev.txt](requirements-dev.txt) | Dashboard dependencies plus linting, typing, and development tools; use for collaboration |
 | [requirements-reproduction-win-py314.txt](requirements-reproduction-win-py314.txt) | Full tested Windows/Python 3.14.7 dependency snapshot |
@@ -259,4 +262,4 @@ Follow [CODING_STANDARDS.md](docs/CODING_STANDARDS.md): PEP 8, Google-style docs
 
 ## Remaining work to coordinate
 
-The next dashboard tasks are richer calibration/resource/missingness and interpretation views, aggregate provenance checks in the UI, browser visual review, and a documented demo. Report and slide work will resume when templates are available. Submission-package preparation and checks remain deferred. See [DASHBOARD_PLAN.md](docs/DASHBOARD_PLAN.md) and [PROJECT_PLAN.md](docs/PROJECT_PLAN.md) before choosing a task.
+Phase 7 is complete, including research views, aggregate provenance checks, browser visual review, and a documented demo. Report and slide work will resume when templates are available. Submission-package preparation and checks remain deferred. See [DASHBOARD_PLAN.md](docs/DASHBOARD_PLAN.md) and [PROJECT_PLAN.md](docs/PROJECT_PLAN.md) before choosing a task.

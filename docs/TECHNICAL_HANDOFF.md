@@ -66,3 +66,13 @@ zero observed high-to-low errors and [0, 0] bootstrap interval do not establish
 zero population risk. Neither dataset establishes clinical safety. Preserve
 class denominators, unresolved units, participant-independence limitations,
 and the fact that Bangladesh full/reduced also changes the model family.
+
+
+## Phase 7 completed dashboard
+
+See app/README.md for startup and artifact requirements, DASHBOARD_DEMO.md for
+the five-minute demonstration, and results/figures/dashboard/ for reviewed
+screenshots and browser verification. The interface separates development
+summaries from held-out evidence and verifies aggregate provenance. All 58
+tests and code-quality checks pass; browser coverage is documented in the demo.
+Reports, slides, and submission-package checks remain deferred.
