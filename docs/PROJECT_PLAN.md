@@ -316,12 +316,18 @@ course-week labels above retain the original proposal schedule.
 | 9 — Slides and demonstration | Build narrative and editable slides from the report; speaker notes; timed demo and rehearsal questions | Editable deck, reviewed PDF, and synthetic demo script |
 | 10 — Reproduction and submission | Clean-environment run; reconcile all numbers; inspect final exports; confirm rubric; create archive, manifest, and checksums | Verified reproduction guide, submission-ready package, and receipt after submission |
 
-Next: implement Phase 7 according to `DASHBOARD_PLAN.md`. Report drafting can
-start alongside dashboard work using the frozen evidence; final screenshots and
-demo instructions follow dashboard validation. Confirm rubric, deadline, report
-length/template, and presentation duration before final layout and packaging.
-These missing course details do not block dashboard implementation or drafting.
-No new model selection or test-set tuning is part of these phases.
+Current priority (27 October 2026): perform the Phase 10 technical
+reproducibility checks now. Phases 8 and 9 are deferred until report and slide
+templates are available. Submission packaging, archive/manifest checks, final
+export checks, and upload are explicitly deferred. Phase 7 remains a working
+checkpoint with richer views and browser visual review outstanding; skipping
+ahead does not mark it complete.
+
+The current technical check uses an isolated dependency environment, rebuilds
+audit/preparation in scratch space, compares representative development fits,
+checks frozen artifact integrity and inference parity, and verifies local
+startup. It does not select models again or recompute held-out predictions.
+See `REPRODUCE.md` for commands and the scope of the recorded evidence.
 
 Phase 1 acquisition and initial EDA are complete; see `DATA_AUDIT.md` and `DATA_COMPATIBILITY.md`. The downloaded Tanzania target is binary, while Bangladesh has three classes. Phase 2 has frozen separate task definitions, feature tiers, parsing rules, and grouped partitions in `EXPERIMENT_PROTOCOL.md`. Unresolved unit and label assumptions are constrained explicitly; Phases 3 and 4 have completed development-only baselines, resource tiers, ablations, and missingness experiments. Phase 5 has completed nested calibration, grouped explanations, error analysis, and frozen research comparison recipes. Phase 6 has completed frozen held-out evaluation with paired duplicate-group intervals, final pipeline artifacts, and a model card. See FINAL_FINDINGS.md. Phases 7–10 cover the dashboard, our report and slides, clean reproduction, and submission artifacts.
 

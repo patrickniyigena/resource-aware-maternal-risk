@@ -89,3 +89,23 @@ checkpoint: reusable inference with trusted artifact checks, local Streamlit
 UI, synthetic input validation, final results, and usage guidance. No frozen
 model or evaluation changes. app/README.md records unfinished dashboard scope
 and the next verification steps; Phase 7 is explicitly still in progress.
+
+
+## 27 October 2026: advance technical reproduction; defer documents/package
+
+At the user's request, Phases 8 and 9 wait for report/slide templates. Perform
+the technical portion of Phase 10 now. No submission archive, manifest,
+package inspection, final document export inspection, or upload is included.
+Dashboard checkpoint status remains unchanged. A fresh isolated environment
+must not inherit user/system packages. Rebuild raw-data audit and preparation
+in scratch space, compare representative development fits, and verify existing
+final artifacts without generating new test predictions. This is a same-owner
+reproduction check, not an independent teammate or complete experiment rerun.
+
+
+The clean-environment check reproduced audit/preparation exactly and two
+representative development folds within absolute tolerance 1e-8. SciPy,
+joblib, and threadpoolctl are pinned to the original experiment versions;
+`requirements-reproduction-win-py314.txt` records the complete tested Windows
+dependency snapshot. No original scientific artifact was overwritten and no
+new test prediction was generated. Evidence is in `results/reproduction/`.

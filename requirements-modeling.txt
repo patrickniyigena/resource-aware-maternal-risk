@@ -1,3 +1,8 @@
 -r requirements-eda.txt
 scikit-learn==1.8.0
 xgboost==3.4.1
+
+# Numerical and serialization dependencies used for the frozen experiments.
+scipy==1.17.1
+joblib==1.5.3
+threadpoolctl==3.6.0

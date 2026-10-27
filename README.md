@@ -55,7 +55,7 @@ Open `notebooks/01_data_audit_eda.ipynb` in VS Code for interactive EDA. The not
 
 We will handle the complete project together: implementation, experiments, evaluation, dashboard, reproducibility, Git, report writing, and slide preparation. This supersedes the earlier plan to delegate report and slides to other members.
 
-Next is **Phase 7: the local dashboard**, covering inference, results visualization, and usage guidance with synthetic examples. Then Phase 8 completes the report, Phase 9 the slides and demo, and Phase 10 reproduction and submission packaging. See the [dashboard plan](docs/DASHBOARD_PLAN.md), [remaining phases](docs/PROJECT_PLAN.md#12-remaining-phases-and-immediate-next-actions), and [shared evidence index](docs/TECHNICAL_HANDOFF.md).
+Current priority: **Phase 10 technical reproducibility checks**. Report and slides (Phases 8–9) await templates; submission packaging and package checks are deferred. Phase 7 has a working dashboard checkpoint but remains incomplete. See the [reproduction guide](docs/REPRODUCE.md), [dashboard plan](docs/DASHBOARD_PLAN.md), and [remaining phases](docs/PROJECT_PLAN.md#12-remaining-phases-and-immediate-next-actions).
 
 ## Code quality
 

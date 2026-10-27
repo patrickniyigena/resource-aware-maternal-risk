@@ -46,19 +46,23 @@ Use this throughout the project. Suggested files are listed in [the roadmap](PRO
 ## Dashboard and reproducibility
 
 - [x] Saved model includes required preprocessing and label/input schema.
-- [ ] Supported measurement scenarios route to the correct pipelines.
-- [ ] Dashboard supports inference, aggregate result exploration, and usage guidance.
+- [x] Supported measurement scenarios route to the correct pipelines.
+- [x] Dashboard supports inference, aggregate result exploration, and usage guidance.
 - [ ] Development and held-out results are clearly distinguished in visualizations.
 - [ ] Missing models, unresolved source units, and unsupported inputs have clear behavior.
-- [ ] Dashboard opens locally from documented commands without storing patient inputs.
-- [ ] Valid, invalid, missing, and unsupported inputs checked.
-- [ ] Demo predictions agree with the saved pipeline.
+- [x] Dashboard opens locally from documented commands without storing patient inputs.
+- [x] Valid, invalid, missing, and unsupported inputs checked.
+- [x] Demo predictions agree with the saved pipeline.
 - [ ] Synthetic examples and research-only context included.
-- [ ] Environment versions and exact verified commands documented.
-- [ ] A teammate reproduced a representative result in a clean environment.
+- [x] Environment versions and exact verified commands documented.
+- [x] Same-owner isolated-environment check reproduced audit, preparation, and representative development fits; see `REPRODUCE.md`.
+- [ ] A teammate independently reproduced a representative result in a clean environment.
 - [ ] Full reproduction steps, expected outputs, runtime, and data-access limits documented.
 
 ## Final documents and package
+
+Deferred by the project owner on 27 October 2026. Report/slide templates are
+pending; submission package preparation and checks are not in the current task.
 
 - [ ] Final report PDF and editable source agree.
 - [ ] Slides and report use the same frozen numbers and figures.

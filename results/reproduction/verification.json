@@ -1,0 +1,26 @@
+{
+  "scope": "isolated dependencies; reused verified local raw sources",
+  "independent_reproduction": false,
+  "full_experiment_refit": false,
+  "submission_package_checked": false,
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "isolated_environment": true,
+  "seconds": 21.486,
+  "packages": {
+    "numpy": "2.4.3",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.5.3",
+    "streamlit": "1.66.1"
+  },
+  "checks": {
+    "source_and_audit": "matched pinned source and aggregate checksums",
+    "preparation_and_splits": "all six prepared CSV hashes and split summary match",
+    "bangladesh_development_fold_0": "LR metrics match at absolute tolerance 1e-8; confusion exact",
+    "tanzania_development_fold_0": "LR metrics match at absolute tolerance 1e-8; confusion exact",
+    "frozen_final_artifacts": "all saved input/output hashes verified; no test predictions generated"
+  }
+}
