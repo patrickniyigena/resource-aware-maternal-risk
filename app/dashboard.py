@@ -1,10 +1,11 @@
 """Local dashboard for frozen maternal-risk research models."""
 
-import json
-
+import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
 import streamlit as st
 
+from maternal_risk.dashboard_data import explanation_summary, load_evidence
 from maternal_risk.data import ROOT
 from maternal_risk.inference import get_recipe, predict_measurements
 
@@ -32,13 +33,223 @@ EXAMPLE = {
 }
 
 
+METRICS = {
+    "macro_f1": "Macro F1 (higher is better)",
+    "high_risk_recall": "High-risk recall (higher is better)",
+    "severe_under_triage": "High-to-low / true high (lower is better)",
+    "log_loss": "Log loss (lower is better)",
+}
+
+
+def _results(dataset: str) -> None:
+    st.header("Research results")
+    section = st.selectbox(
+        "Evidence view",
+        [
+            "Held-out performance",
+            "Calibration",
+            "Resources",
+            "Development tiers",
+            "Development missingness",
+            "Development ablations",
+        ],
+        key="evidence_view",
+    )
+    if section == "Calibration":
+        table = load_evidence("reliability", dataset)
+        tier = st.selectbox("Model measurements", ["full", "reduced"])
+        table = table.loc[table["stratum"].eq(tier)]
+        st.subheader("Held-out reliability: high risk versus rest")
+        st.caption(
+            "Ten fixed probability bins; empty bins have undefined rates. "
+            "Bin supports are shown below; this is descriptive, not a refit."
+        )
+        figure, axis = plt.subplots(figsize=(7, 4))
+        observed = table.loc[table["n"].gt(0)]
+        axis.plot([0, 1], [0, 1], linestyle="--", color="gray", label="Ideal")
+        axis.plot(
+            observed["mean_probability"],
+            observed["observed_high_fraction"],
+            marker="o",
+            label=tier,
+        )
+        axis.set(
+            xlim=(0, 1),
+            ylim=(0, 1),
+            xlabel="Mean predicted probability",
+            ylabel="Observed high-risk fraction",
+        )
+        axis.legend()
+        st.pyplot(figure)
+        plt.close(figure)
+        st.dataframe(table, hide_index=True)
+        return
+    if section == "Resources":
+        st.subheader("Frozen pipeline resources")
+        table = load_evidence("resources", dataset)
+        st.dataframe(table, hide_index=True)
+        st.bar_chart(table.set_index("stratum")[["median_ms", "p95_ms"]])
+        st.caption(
+            "Bytes: serialized size. Milliseconds: single development-row "
+            "inference, five warmups and 50 repeats on the original "
+            "Windows machine. Not a target-device benchmark."
+        )
+        return
+    metric = st.selectbox(
+        "Metric", list(METRICS), format_func=lambda key: METRICS[key]
+    )
+    if section.startswith("Development"):
+        st.subheader(section + " (five development folds)")
+        name = "missingness" if section.endswith("missingness") else "tiers"
+        table = load_evidence(name, dataset)
+        if name == "tiers":
+            if section.endswith("tiers"):
+                table = table.loc[table["family"].eq("tier")]
+            else:
+                table = table.loc[
+                    ~table["family"].eq("tier") & table["mode"].eq("none")
+                ]
+        model = st.selectbox("Model family", sorted(table["model"].unique()))
+        table = table.loc[table["model"].eq(model)]
+        if name == "missingness":
+            modes = st.multiselect(
+                "Mask application",
+                sorted(table["mode"].unique()),
+                default=sorted(table["mode"].unique()),
+            )
+            table = table.loc[table["mode"].isin(modes)]
+            if table.empty:
+                st.info(
+                    "Select at least one mask application to display results."
+                )
+                return
+            chart = table.pivot(
+                index="rate", columns="mode", values=metric + "_mean"
+            )
+            st.line_chart(chart)
+            st.caption(
+                "Rate is the simulated missingness probability (0–1). "
+                "none is the unmasked reference; validation_only masks "
+                "validation records, train_and_validation masks both. "
+                "Seeds are averaged within folds before computing SD."
+            )
+        else:
+            st.bar_chart(table.set_index("scenario")[[metric + "_mean"]])
+        st.caption(
+            "Mean and sample fold SD are development summaries, not "
+            "held-out results or confidence intervals."
+        )
+        columns = [
+            c
+            for c in [
+                "scenario",
+                "feature_count",
+                "model",
+                "mode",
+                "rate",
+                metric + "_mean",
+                metric + "_std",
+            ]
+            if c in table
+        ]
+        st.dataframe(table[columns], hide_index=True)
+        return
+    st.subheader("Final held-out performance")
+    records = load_evidence("metrics", dataset)
+    comparison = st.selectbox(
+        "Comparison", ["Both", "full", "reduced", "delta"]
+    )
+    bounds = load_evidence("intervals", dataset)
+    bounds = bounds.loc[bounds["metric"].eq(metric)]
+    bounds = bounds.loc[
+        bounds["comparison"].isin(
+            ["full", "reduced"] if comparison == "Both" else [comparison]
+        )
+    ]
+    figure, axis = plt.subplots(figsize=(7, 3))
+    positions = np.arange(len(bounds))
+    axis.hlines(positions, bounds["lower"], bounds["upper"], color="teal")
+    axis.scatter(bounds["estimate"], positions, color="teal")
+    axis.set_yticks(positions, bounds["comparison"])
+    axis.set_xlabel(METRICS[metric])
+    axis.margins(y=0.4)
+    if comparison == "delta":
+        axis.axvline(0, color="gray", linestyle="--")
+    st.pyplot(figure)
+    plt.close(figure)
+    st.dataframe(bounds, hide_index=True)
+    st.caption(
+        "95% paired duplicate-group percentile intervals, 1,000 draws. "
+        "Delta = reduced minus full. Intervals exclude selection/training "
+        "uncertainty; no observed events can yield [0, 0]."
+    )
+    st.dataframe(
+        records[["stratum", "n", "n_high", *METRICS]], hide_index=True
+    )
+    st.subheader("Confusion matrices (counts)")
+    labels = (
+        ["low", "high"] if dataset == "tanzania" else ["low", "mid", "high"]
+    )
+    for record in records.to_dict("records"):
+        st.write(
+            f"{record['stratum']}: rows = true class; columns = predicted"
+        )
+        st.dataframe(
+            pd.DataFrame(
+                record["confusion_matrix"], index=labels, columns=labels
+            )
+        )
+
+
+def _interpretation(dataset: str) -> None:
+    st.header("Model interpretation")
+    st.caption(
+        "Development-fold explanations of high-risk probability. "
+        "These describe the selected models, not the current input."
+    )
+    tier = st.selectbox("Model measurements", ["full", "reduced"])
+    method = st.selectbox(
+        "Explanation",
+        ["Grouped SHAP", "Permutation importance"],
+        key="explanation_method",
+    )
+    name, metric = (
+        ("shap", "mean_abs_shap")
+        if method == "Grouped SHAP"
+        else ("permutation", "macro_f1_drop")
+    )
+    table = load_evidence(name, dataset)
+    table = table.loc[table["stratum"].eq(tier)]
+    summary = explanation_summary(table, metric)
+    st.bar_chart(summary[["mean"]])
+    st.dataframe(summary)
+    st.caption(
+        "Mean and sample SD across folds after averaging background "
+        "seeds/repeats within each fold. SHAP magnitude is in high-risk "
+        "probability units; permutation is macro-F1 drop (can be negative). "
+        "Paired blood-pressure measurements form one group."
+    )
+    with st.expander("Background stability and interpretation limits"):
+        stability = load_evidence("stability", dataset)
+        st.dataframe(
+            stability.loc[stability["stratum"].eq(tier)], hide_index=True
+        )
+        st.write(
+            "Small background/sample sizes and correlated predictors can "
+            "change rankings. Importance is not causal measurement value; "
+            "use the controlled development ablations alongside it."
+        )
+
+
 def main() -> None:
     """Render synthetic inference, saved results, and a usage guide."""
     st.set_page_config(page_title="Maternal Risk Research", layout="wide")
     st.title("Maternal Risk Research")
     st.caption("Measurement availability | frozen models | research evidence")
     dataset = st.sidebar.selectbox("Dataset", ["tanzania", "bangladesh"])
-    view = st.sidebar.radio("Explore", ["Inference", "Results", "How to use"])
+    view = st.sidebar.radio(
+        "Explore", ["Inference", "Results", "Interpretation", "How to use"]
+    )
     if view == "How to use":
         st.header("A synthetic walkthrough")
         st.markdown(
@@ -61,37 +272,29 @@ def main() -> None:
             (ROOT / "docs/FINAL_FINDINGS.md").read_text(encoding="utf-8")
         )
         return
-    if view == "Results":
-        st.header("Final held-out results")
-        records = json.loads(
-            (ROOT / "results/final/metrics.json").read_text(encoding="utf-8")
-        )
-        frame = pd.DataFrame(records)
-        frame = frame.loc[frame["dataset"].eq(dataset)]
-        metrics = ["macro_f1", "high_risk_recall", "severe_under_triage"]
-        st.dataframe(
-            frame[["stratum", "n", "n_high", *metrics]], hide_index=True
-        )
-        st.bar_chart(frame.set_index("stratum")[metrics])
-        st.caption("Higher recall alone does not establish clinical safety.")
-        bounds = pd.read_csv(ROOT / "results/final/intervals.csv")
-        st.dataframe(
-            bounds.loc[bounds["dataset"].eq(dataset)], hide_index=True
-        )
-        st.caption(
-            "95% paired duplicate-group percentile intervals; "
-            "delta means reduced minus full. These exclude training "
-            "and selection uncertainty. Zero events can give [0, 0]."
-        )
-        st.image(str(ROOT / "results/figures/final_confusions.png"))
+    if view in {"Results", "Interpretation"}:
+        try:
+            if view == "Results":
+                _results(dataset)
+            else:
+                _interpretation(dataset)
+        except (ValueError, FileNotFoundError, KeyError) as error:
+            st.error(f"Shared evidence is unavailable or changed: {error}")
+            st.caption(
+                "Restore the matching tracked artifacts before continuing."
+            )
         return
     stratum = st.sidebar.selectbox("Measurements", ["reduced", "full"])
-    recipe = get_recipe(dataset, stratum)
+    try:
+        recipe = get_recipe(dataset, stratum)
+    except (ValueError, FileNotFoundError, KeyError) as error:
+        st.error(f"Model recipe is unavailable or changed: {error}")
+        return
     st.header("Synthetic inference")
     st.caption(f"Frozen recipe: {recipe['candidate']}")
-    st.warning(
-        "Values below are synthetic. Unresolved source units must "
-        "not be interpreted as established clinical units."
+    st.caption(
+        "Start with the invented example below or enter values in the "
+        "displayed units. Mark unavailable measurements as missing."
     )
     if st.button("Reset synthetic example"):
         for key in list(st.session_state):
@@ -118,7 +321,7 @@ def main() -> None:
                 "Local model unavailable. Reproduce Phases 1-6 using "
                 "the README. Results exploration remains available."
             )
-        except ValueError as error:
+        except (ValueError, KeyError) as error:
             st.error(str(error))
         else:
             st.subheader(f"Predicted dataset label: {result.label}")

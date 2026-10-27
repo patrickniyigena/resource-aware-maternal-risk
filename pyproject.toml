@@ -45,3 +45,7 @@ ignore_missing_imports = true
 [[tool.mypy.overrides]]
 module = ["joblib", "joblib.*"]
 ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["playwright", "playwright.*"]
+ignore_missing_imports = true
