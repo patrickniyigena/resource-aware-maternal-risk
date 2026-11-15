@@ -1,0 +1,203 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% 04-655 A: AI for Engineers, Fall 2026
+% Course Project Midterm Report Template (v1.0)
+%
+% HOW TO USE THIS TEMPLATE
+%   1. Upload this folder (main.tex and references.bib) to Overleaf, or
+%      compile locally with: pdflatex, bibtex, pdflatex, pdflatex.
+%   2. Fill in the title block below.
+%   3. Replace every block of grey guidance text with your own writing.
+%      The grey text tells you what each section should contain. Delete it
+%      once you have written the section.
+%   4. You may reuse and update text from your proposal, but the report
+%      must reflect where the project stands now, not where you planned it
+%      to be.
+%   5. Add your sources to references.bib and cite them with \cite{key}.
+%      References are formatted automatically in IEEE style.
+%   6. Put your figures in a folder called figures/ next to main.tex and
+%      include them with \includegraphics.
+%
+% RULES
+%   - Keep the seven sections and their order. Do not rename them.
+%   - The content (title block through the end of Section 7) must fit on
+%     AT MOST 4 PAGES, including figures and tables. The reference list
+%     starts on a new page and does not count toward the limit.
+%   - Do not change the font size, margins, or line spacing.
+%   - Submit the compiled PDF on Canvas by the posted deadline.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% DOCUMENT SETUP: Do not change this section.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm, headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\urlstyle{same}
+
+% Compact section headings so more space goes to content.
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\setlist{nosep, leftmargin=*}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+% Running header and page numbers.
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 04-655 A: AI for Engineers, Fall 2026}
+\fancyhead[R]{\small Midterm Project Report}
+\fancyfoot[C]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Guidance text macro. Every \guide{...} block is an instruction to you.
+% Replace it with your own text. Nothing written with \guide should remain
+% in your submitted PDF.
+\newcommand{\guide}[1]{{\color{gray!85!black}\itshape #1}}
+
+% Placeholder box for example figures. Replace each \placeholder with
+% \includegraphics[width=\linewidth]{figures/your_file.png}
+\newcommand{\placeholder}[1]{\fbox{\parbox[c][3.2cm][c]{0.92\linewidth}{\centering\color{gray}\itshape #1}}}
+
+\begin{document}
+
+% TITLE BLOCK: Replace the placeholders below.
+\begin{center}
+  {\LARGE\bfseries Project Title: Short, Specific, and Descriptive\par}
+  \vspace{8pt}
+  {\normalsize
+  Member One (andrewid1), Member Two (andrewid2), Member Three (andrewid3)\\[3pt]
+  Group X: Application Domain (e.g., Healthcare \& Medical Technology)\\[3pt]
+  Month DD, 2026\par}
+\end{center}
+\vspace{4pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}\label{sec:intro}
+% Suggested length: 1 to 2 paragraphs (about a third of a page).
+\guide{Introduce the engineering or real-world context of your project and explain why it matters. Who is affected, and what is the cost of the problem today? Where possible, ground the motivation in an African or local setting and support claims with sources, for example statistics from a report \cite{lecun2015deep}.}
+
+\guide{Keep prior work for Section~\ref{sec:related}. End this section with one sentence that summarises what your team is building or studying, and one sentence on what this report covers.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Problem Statement}\label{sec:problem}
+% Suggested length: 1 short paragraph.
+\guide{In a few sentences, state the problem, the gap that current solutions leave, and the solution your team proposes to close that gap. Define the task precisely: the input, the output, and how success will be measured (for example, ``given a chest X-ray, predict pneumonia or normal, with recall on the pneumonia class as the main metric''). If the problem has changed since your proposal, state the updated version here and explain the change in Section~\ref{sec:plan}.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Related Work}\label{sec:related}
+% Suggested length: 1 to 2 paragraphs (about half a page).
+\guide{Summarise 3 to 5 relevant papers, systems, or datasets \cite{he2016deep, vaswani2017attention}. Group them by approach rather than listing them one by one. For each group, say what was done, how well it worked, and what it leaves open.}
+
+\guide{Close the section by stating clearly how your project differs from or builds on this work, for example a different setting, a different data source, a lower-cost method, or an evaluation that prior work did not do.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Data}\label{sec:data}
+% Suggested length: 1 to 2 paragraphs plus Table 1 (about half a page).
+\guide{Describe the data you are now using. Give the name and source of each dataset with a citation \cite{kermany2018identifying, uci_repository}, its licence or terms of use, its size, its format, and how you accessed it. If you are collecting your own data or building a simulated environment, explain how and on what scale.}
+
+\guide{Describe the preprocessing you have done (cleaning, handling missing values, resizing, normalisation, encoding) and how you split the data into training, validation, and test sets. State how you prevent leakage between splits, for example by splitting by patient, location, or time rather than by row. Summarise the data in Table~\ref{tab:data}.}
+
+\begin{table}[h]
+  \centering
+  \small
+  \caption{Dataset summary. Example rows only; replace with your own.}
+  \label{tab:data}
+  \begin{tabularx}{\linewidth}{@{}X r r r@{}}
+    \toprule
+    \textbf{Split} & \textbf{Samples} & \textbf{Class A} & \textbf{Class B} \\
+    \midrule
+    Training   & 4{,}100 & 1{,}050 & 3{,}050 \\
+    Validation &    600  &    160  &    440  \\
+    Test       &    620  &    234  &    386  \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Methodology}\label{sec:method}
+% Suggested length: 2 paragraphs (about half a page).
+\guide{Describe the approach your team is taking and why it suits the problem. Name the AI technique or techniques (for example, search, constraint satisfaction, Bayesian networks, supervised learning, or deep learning) and connect them to the relevant course material \cite{russell2021aima}. A simple diagram of your pipeline, from raw data to output, is encouraged.}
+
+\guide{Name the baseline you will compare against (for example, a majority-class predictor, logistic regression, or a published result) and explain why it is a fair comparison. List the evaluation metrics you will report and justify them for your problem; accuracy alone is rarely enough, especially when classes are imbalanced. Mention the main tools and computing resources you are using (for example, Python and scikit-learn \cite{pedregosa2011scikit}).}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Preliminary Results}\label{sec:results}
+% Suggested length: about 1 page, including figures and tables.
+
+\subsection{Initial Analysis and Exploratory Data Analysis}
+\guide{This subsection is required. Present what you have learned from the data so far. Useful items include class or label distributions, summary statistics, missing-value counts, correlations between features, sample images or records, and anything surprising or problematic you found (for example, imbalance, duplicates, label noise, or bias toward one population). Include 1 or 2 figures, and for each one, write at least one sentence on what it shows and what it means for your method, as in Figure~\ref{fig:eda}.}
+
+\begin{figure}[h]
+  \centering
+  \placeholder{Example figure: class distribution, feature histogram, or sample images.\\Replace with \textbackslash includegraphics[width=\textbackslash linewidth]\{figures/your\_file.png\}}
+  \caption{Example EDA figure. Write a caption that states what the reader should notice.}
+  \label{fig:eda}
+\end{figure}
+
+\subsection{Baseline Results (Optional)}
+\guide{This subsection is optional at the midterm stage. If you have trained a baseline or an early version of your model, report its results on the validation set in Table~\ref{tab:results} and briefly interpret them. Report honest numbers, even if they are weak. If you have no model results yet, delete this subsection and the table.}
+
+\begin{table}[h]
+  \centering
+  \small
+  \caption{Early results on the validation set. Example rows only; replace with your own.}
+  \label{tab:results}
+  \begin{tabularx}{\linewidth}{@{}X r r r@{}}
+    \toprule
+    \textbf{Model} & \textbf{Precision} & \textbf{Recall} & \textbf{F1} \\
+    \midrule
+    Majority-class baseline & 0.00 & 0.00 & 0.00 \\
+    Logistic regression     & 0.71 & 0.64 & 0.67 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Challenges and Plan to Completion}\label{sec:plan}
+% Suggested length: 1 to 2 paragraphs plus Table 3 (about half a page).
+\guide{Describe the main challenges you have faced so far (for example, data access, data quality, compute limits, or a method that did not work) and what you did about each one. State any changes from your proposal, such as a new dataset, a narrower scope, or a different method, and explain why.}
+
+\guide{Identify the biggest remaining risk to finishing the project and your fallback plan if it happens. Then fill in Table~\ref{tab:timeline} with the remaining milestones by course week and the team member responsible for each. The rows below are an example only. Project presentations take place in Week 15.}
+
+\begin{table}[h]
+  \centering
+  \small
+  \caption{Remaining milestones and responsibilities.}
+  \label{tab:timeline}
+  \begin{tabularx}{\linewidth}{@{}l X l@{}}
+    \toprule
+    \textbf{Week} & \textbf{Milestone and Deliverable} & \textbf{Lead} \\
+    \midrule
+    12 & Main method implemented and compared with baseline & Member One \\
+    13 & Experiments, tuning, and error analysis & Member Two \\
+    14 & Results finalised; slides and final write-up drafted & Member Three \\
+    15 & Project presentation & All \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END OF CONTENT. Everything above this line must fit on at most 4 pages.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% REFERENCES: Do not change this section. References start on a new page,
+% are formatted in IEEE style, and do not count toward the page limit.
+% Only sources you \cite in the text appear in the list.
+\clearpage
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
