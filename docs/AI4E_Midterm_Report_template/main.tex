@@ -92,16 +92,17 @@ local dashboard to quantify maternal-risk classification trade-offs under
 restricted measurements.
 
 \section{Problem Statement}\label{sec:problem}
-\textbf{How does removing clinical measurements affect maternal-risk
-classification?} Full-input accuracy does not establish performance when
-laboratory or routine measurements are unavailable. We train separate models
-for Tanzania (low/high) and Bangladesh (low/mid/high), taking age and available
-measurements as inputs and returning a recorded risk label and probabilities.
-On identical development folds, we compare reduced-input models with their
-full-input counterparts and a majority-class baseline using macro-F1,
-high-risk recall, and high-to-low error rate. We aim to identify which
-measurement reductions preserve or degrade classification; these data cannot
-establish a clinically safe minimum set.
+Maternal health risk classification often relies on clinical measurements that
+may be unavailable in resource-constrained settings. The problem is to determine
+how accurately maternal risk can be classified using a limited set of available
+measurements, while minimizing missed high-risk cases.
+
+We propose a resource-aware machine learning approach that predicts recorded
+maternal risk categories from progressively smaller measurement sets. We will
+compare these models with models using the full measurement set through
+macro-F1, high-risk recall, and the proportion of high-risk records incorrectly
+classified as low risk. This will identify which measurements support accurate
+classification and how performance changes when fewer measurements are available.
 
 \section{Related Work}\label{sec:related}
 \textbf{Clinical-label classification.} Hossain et al.~\cite{hossain2026}

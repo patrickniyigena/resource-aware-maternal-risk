@@ -92,3 +92,11 @@ and pre-imputation missingness for the six shared measurement types. Tanzania
 has no middle class; zero-width middle-class bars are not invented records.
 Its one missing age is displayed as <0.1%, rather than rounded to zero.
 The original aggregate evidence and notebooks are unchanged.
+
+## Approved wording update (19 November)
+
+The problem statement now uses the approved two-paragraph wording focused on
+accurate maternal-risk classification from limited measurements while minimizing
+missed high-risk cases. Both PDFs and the Overleaf ZIP were rebuilt; the report
+remains four content pages plus references, with no LaTeX layout or citation
+warnings. The title-block date is unchanged.
