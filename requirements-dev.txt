@@ -3,3 +3,7 @@ ruff==0.17.2
 mypy==1.19.1
 pandas-stubs==2.3.3.260113
 types-requests==2.33.0.20261006
+httpx==0.28.1
+
+# Retain tests for the archived Streamlit interface.
+streamlit==1.66.1

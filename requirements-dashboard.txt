@@ -1,2 +1,1 @@
--r requirements-modeling.txt
-streamlit==1.66.1
+-r requirements-web.txt

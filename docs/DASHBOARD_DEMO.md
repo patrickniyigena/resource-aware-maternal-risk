@@ -1,3 +1,7 @@
+> Updated 4 December 2026: use the custom dashboard and presentation workflow
+> in [app/README.md](../app/README.md). The Streamlit commands below document
+> the previous interface and its historical verification.
+
 # Dashboard demonstration and verification
 
 ## Launch

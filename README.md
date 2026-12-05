@@ -59,17 +59,17 @@ Create the environment without `--system-site-packages`. If `.venv` already exis
 
 On Linux/macOS, the corresponding interpreter is `.venv/bin/python`. CI runs on Linux with Python 3.14; the recorded local reproduction used Windows. For the exact tested Windows dependency snapshot, see [requirements-reproduction-win-py314.txt](requirements-reproduction-win-py314.txt) and the [reproduction guide](docs/REPRODUCE.md).
 
-### 2. Run the dashboard
+### 2. Run the custom dashboard
 
 ```powershell
-.venv\Scripts\python -m streamlit run app/dashboard.py
+.venv\Scripts\python scripts/run_dashboard.py
 ```
 
-Open **http://127.0.0.1:8501**. Stop the server with `Ctrl+C`.
+Open **http://127.0.0.1:8000**. Stop the server with `Ctrl+C`.
 
-- **Inference:** choose a dataset and full/reduced measurement scenario, enter values or mark fields missing, then inspect predicted labels and probabilities.
-- **Results:** explore saved final metrics, uncertainty intervals, and confusion matrices.
-- **How to use:** read the walkthrough and interpretation of the results.
+- **Prediction lab:** choose a dataset and full/reduced measurement scenario, enter values or mark fields missing, then inspect predicted labels and probabilities.
+- **Research evidence:** explore saved final metrics, uncertainty intervals, and confusion matrices.
+- **Project walkthrough:** read the walkthrough and interpretation of the results.
 
 The server binds to the local machine. It does not train models or save entered measurements to disk. Example inputs are invented; measurement units and unresolved source units are displayed with the fields.
 
@@ -134,7 +134,10 @@ Reusable modules below live in [src/maternal_risk/](src/maternal_risk/). The das
 
 | File(s) | Responsibility |
 | --- | --- |
-| [app/dashboard.py](app/dashboard.py) | Streamlit views, input widgets, results display, and session reset |
+| [app/web/](app/web/) | Custom responsive frontend: overview, inference, evidence, insights, and presentation layout |
+| [web_api.py](src/maternal_risk/web_api.py) | Local API: strict inputs, frozen inference, and verified evidence |
+| [scripts/run_dashboard.py](scripts/run_dashboard.py) | Launch the custom dashboard on localhost:8000 |
+| [app/dashboard.py](app/dashboard.py) | Archived Streamlit interface, retained for comparison |
 | [dashboard_data.py](src/maternal_risk/dashboard_data.py) | Verified aggregate loading, dataset filtering, and explanation fold summaries |
 | [scripts/check_dashboard_browser.py](scripts/check_dashboard_browser.py) | Optional real-browser workflow check and screenshot capture |
 | [inference.py](src/maternal_risk/inference.py) | Recipe lookup, measurement validation, model checksum verification, class probabilities |
@@ -211,7 +214,7 @@ The `test_evaluated: false` field in the frozen final plan records its **pre-eva
 | [requirements-eda.txt](requirements-eda.txt) | Data analysis, plotting, notebooks, and acquisition |
 | [requirements-modeling.txt](requirements-modeling.txt) | EDA dependencies plus pinned model/numerical libraries |
 | [requirements-browser.txt](requirements-browser.txt) | Optional Playwright browser verification dependencies; requires a supported installed browser |
-| [requirements-dashboard.txt](requirements-dashboard.txt) | Modeling dependencies plus Streamlit |
+| [requirements-dashboard.txt](requirements-dashboard.txt) | Custom dashboard dependencies (FastAPI and Uvicorn) |
 | [requirements-dev.txt](requirements-dev.txt) | Dashboard dependencies plus linting, typing, and development tools; use for collaboration |
 | [requirements-reproduction-win-py314.txt](requirements-reproduction-win-py314.txt) | Full tested Windows/Python 3.14.7 dependency snapshot |
 | [pyproject.toml](pyproject.toml) | Editable package installation and coding-tool settings |

@@ -1,40 +1,62 @@
-# Local dashboard — Phase 7 complete
+# Custom maternal-risk dashboard
+
+The presentation dashboard uses a custom HTML/CSS/JavaScript frontend and a
+FastAPI backend. Streamlit is not required to install or run this interface.
+All fonts, charts, and assets work locally without CDNs or a Node build step.
 
 From the repository root:
 
 ```powershell
 .venv\Scripts\python -m pip install -r requirements-dashboard.txt
-.venv\Scripts\python -m streamlit run app/dashboard.py
+.venv\Scripts\python -m pip install --no-deps -e .
+.venv\Scripts\python scripts/run_dashboard.py
 ```
 
-Open http://127.0.0.1:8501. Launch from the repository root to load the
-loopback-only configuration with usage telemetry disabled.
+Open http://127.0.0.1:8000. Use `--port 8001` if needed. Stop with Ctrl+C.
 
-| View | What it provides |
-| --- | --- |
-| Inference | Four frozen dataset/full/reduced recipes, explicit missing fields, validation, probabilities, and reset |
-| Results | Held-out performance and paired intervals, confusion matrices, reliability, resource measurements, development tiers, ablations, and missingness |
-| Interpretation | Grouped SHAP and permutation importance with fold summaries and stability evidence |
-| How to use | Synthetic walkthrough, source-unit handling, and study findings |
+## Presentation workflow
 
-Inference requires trusted local `models/final_v1/` artifacts from Phases 1–6.
-Aggregate exploration works without models. Model and aggregate fingerprints
-are verified before use; missing or changed evidence produces an error.
-No training occurs in the interface and no entered values are saved to disk.
-Explicit missing values use saved preprocessing; invalid values are rejected.
-Source-scale examples are invented and unknown units remain identified.
-Interpretation describes development evidence, not the current input.
+1. **Overview:** choose a dataset and introduce the full/reduced trade-off.
+2. **Prediction lab:** run an invented example, switch measurement scenarios,
+   and mark unavailable fields. Editing an input clears the previous result.
+3. **Research evidence:** inspect performance intervals, confusion matrices,
+   calibration, size/latency, development tiers, missingness, and ablations.
+   Download the current aggregate table as CSV.
+4. **Model insights:** switch between grouped SHAP and permutation importance;
+   inspect fold variability and background stability.
+5. **Project walkthrough:** use the study-design and interpretation notes.
 
-Verification completed on 27 October 2026: 58 tests passed, alongside Ruff
-lint/format and mypy. Tests cover all four schemas, reset, invalid inputs,
-missing models, dataset isolation, provenance rejection, research views, and
-local prediction parity. The parity test skips when model files are absent.
-Headless Edge exercised real inference and navigation at 1440×1800; the
-390×1100 viewport had no horizontal page overflow. Screenshots were visually
-reviewed. This does not claim coverage of every browser or device.
+The **Present** button hides workspace navigation for a wider projection view.
+Press Escape or Exit presentation to restore it. It changes layout, not the
+browser's full-screen setting. Desktop sidebar navigation becomes horizontally
+scrollable navigation on narrow screens; tables scroll within their cards.
 
-See the [five-minute demo and optional browser checks](../docs/DASHBOARD_DEMO.md)
-and [screenshots and verification record](../results/figures/dashboard/).
-Install `requirements-browser.txt` only when running the browser check.
-Technical reproduction scope is documented in [REPRODUCE.md](../docs/REPRODUCE.md).
-Reports, slides, and submission-package checks remain deferred.
+## Code and data
+
+- `app/web/index.html`: accessible shell and navigation.
+- `app/web/styles.css`: responsive design and presentation layout.
+- `app/web/app.js`: view rendering, API calls, SVG charts, and input state.
+- `src/maternal_risk/web_api.py`: typed API using the existing inference and
+  provenance-verified aggregate modules.
+- `scripts/run_dashboard.py`: loopback-only launch command.
+- `tests/test_web_api.py`: API schema, evidence, missing-model, and validation
+  checks. Existing inference tests protect scientific parity.
+
+Inference needs the matching trusted `models/final_v1/` files. Aggregate views
+work without model files. No training or input persistence occurs. Undefined
+aggregate values become JSON null; dataset labels and source units stay
+separate. Synthetic HbA1c defaults use the dataset's source scale (40), not a
+clinical-unit conversion. Frozen scientific files and results are unchanged.
+
+## Verification
+
+Local Edge testing covered actual inference for all four recipes, input-change
+result invalidation, reset, every evidence view, explanation methods, CSV
+export, navigation, and presentation layout. All five views were checked at
+390px and 768px widths with no horizontal page overflow or JavaScript errors.
+Selected screenshots are in `results/figures/dashboard-custom/`.
+
+The previous Streamlit interface remains in `app/dashboard.py` for reference.
+It is not the default entry point; development requirements retain Streamlit
+only so its existing regression tests can still run. The original reproduction
+snapshot describes the earlier experiment environment and is not rewritten.
