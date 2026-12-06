@@ -1,0 +1,39 @@
+{
+  "recipe": {
+    "dataset": "bangladesh",
+    "stratum": "glucose",
+    "columns": [
+      "age",
+      "temperature_f",
+      "pulse_bpm",
+      "systolic_mmhg",
+      "diastolic_mmhg",
+      "bmi",
+      "glucose_source"
+    ],
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "model": "random_forest",
+    "method": "raw",
+    "scope": "development_only"
+  },
+  "development_rows": 4846,
+  "test_evaluated": false,
+  "seed": 20261026,
+  "parameters": {
+    "n_estimators": 200,
+    "min_samples_leaf": 2,
+    "n_jobs": 1
+  },
+  "model_sha256": "11af50b0fae806fe30f8743a8b46ba6f8b287c14e3cc4ad201882f69e21a1531",
+  "inputs": {
+    "configs/baselines_v1.json": "9de86d2fc190f0f6ebb172fc42ed3c3cea5294685ec19c73659bf483e637319f",
+    "configs/protocol_v1.json": "0e18c2366ad41135cab67989307d4f0feee19eb6d5646c114f17a3aabff06a30",
+    "results/protocol/v1_summary.json": "c362e4ee216930424b741e089b9aec8479b16b72ea7a5bdb030e1e3fe1ea9271",
+    "src/maternal_risk/glucose_extension.py": "c76981f289c89b13ac44f454c859988b3bf208b469c92cbbbc4d03e84d44bfc4",
+    "src/maternal_risk/modeling.py": "4339526ce821339b05a93e98a620482f96df90a376b7fc87fe19542cf0ac4fb5"
+  }
+}

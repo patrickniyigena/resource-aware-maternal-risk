@@ -14,8 +14,14 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, StrictFloat, StrictInt
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
+from maternal_risk import tanzania_glucose
 from maternal_risk.dashboard_data import explanation_summary, load_evidence
 from maternal_risk.data import ROOT
+from maternal_risk.glucose_extension import (
+    MODEL_PATH,
+    glucose_recipe,
+    predict_glucose,
+)
 from maternal_risk.inference import get_recipe, predict_measurements
 
 Dataset = Literal["tanzania", "bangladesh"]
@@ -49,7 +55,7 @@ class PredictionRequest(BaseModel):
 
     model_config = ConfigDict(extra="forbid")
     dataset: Dataset
-    stratum: Stratum
+    stratum: Literal["full", "reduced", "glucose"]
     values: dict[str, StrictFloat | StrictInt | None]
 
 
@@ -74,12 +80,29 @@ def context() -> dict[str, Any]:
     try:
         for dataset in ("tanzania", "bangladesh"):
             result[dataset] = {}
-            for stratum in ("full", "reduced"):
-                recipe = get_recipe(dataset, stratum)
+            for stratum in ("full", "reduced", "glucose"):
+                recipe = (
+                    (
+                        tanzania_glucose.glucose_recipe()
+                        if dataset == "tanzania"
+                        else glucose_recipe()
+                    )
+                    if stratum == "glucose"
+                    else get_recipe(dataset, stratum)
+                )
                 result[dataset][stratum] = {
                     "recipe": recipe,
                     "available": (
-                        ROOT / f"models/final_v1/{dataset}_{stratum}.joblib"
+                        ROOT
+                        / (
+                            (
+                                tanzania_glucose.MODEL_PATH
+                                if dataset == "tanzania"
+                                else MODEL_PATH
+                            )
+                            if stratum == "glucose"
+                            else f"models/final_v1/{dataset}_{stratum}.joblib"
+                        )
                     ).is_file(),
                     "fields": [
                         {
@@ -171,6 +194,13 @@ def predict(request: PredictionRequest) -> dict[str, Any]:
         HTTPException: For invalid inputs or missing/changed model artifacts.
     """
     try:
+        if request.stratum == "glucose":
+            predictor = (
+                tanzania_glucose.predict_glucose
+                if request.dataset == "tanzania"
+                else predict_glucose
+            )
+            return asdict(predictor(request.dataset, request.values))
         return asdict(
             predict_measurements(
                 request.dataset, request.stratum, request.values

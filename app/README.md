@@ -60,3 +60,30 @@ The previous Streamlit interface remains in `app/dashboard.py` for reference.
 It is not the default entry point; development requirements retain Streamlit
 only so its existing regression tests can still run. The original reproduction
 snapshot describes the earlier experiment environment and is not rewritten.
+
+## Optional Bangladesh glucose extension
+
+Prediction lab includes **Basic + glucose**: age, temperature, pulse, both
+blood pressures, BMI, and glucose; no HbA1c. Build its local model once with
+`python scripts/train_dashboard_glucose.py`. It uses the existing fixed
+Random Forest settings and verified development records only. It does not
+modify or evaluate the frozen final recipes/test results. The existing
+glucose-addition cross-validation experiment motivates this extension;
+those scores are not held-out scores for this saved pipeline.
+
+The glucose input remains on the unresolved source scale. No glucometer
+unit conversion is provided. Tanzania glucose remains in Full measurements.
+The extension checks model and implementation fingerprints before inference.
+Its model stays under ignored `models/`; aggregate metadata is tracked in
+`results/dashboard_glucose/`. Retraining refuses to overwrite existing files.
+
+### Tanzania Basic + glucose
+
+Tanzania also offers Basic + glucose: age, first-visit temperature, pulse,
+and glucose, excluding blood pressure. Run
+`python scripts/train_dashboard_glucose.py --dataset tanzania` once to build
+its separate Random Forest with the fixed baseline settings on development
+records only. This four-input combination has no held-out evaluation or
+claimed performance improvement. Tanzania glucose was 94.4% missing after
+preparation. The source units remain unresolved. The frozen full model
+still includes blood pressure and glucose. Bangladesh artifacts are unchanged.

@@ -1,0 +1,35 @@
+{
+  "recipe": {
+    "dataset": "tanzania",
+    "stratum": "glucose",
+    "columns": [
+      "age",
+      "temperature_source",
+      "pulse_bpm",
+      "glucose_source"
+    ],
+    "classes": [
+      0,
+      1
+    ],
+    "model": "random_forest",
+    "method": "raw",
+    "scope": "development_only"
+  },
+  "development_rows": 7053,
+  "test_evaluated": false,
+  "seed": 20261026,
+  "parameters": {
+    "n_estimators": 200,
+    "min_samples_leaf": 2,
+    "n_jobs": 1
+  },
+  "model_sha256": "07da29609d865158cd92603d4189cb3ceafcbe5ea67efb93420fa9bc0ef5b1c2",
+  "inputs": {
+    "configs/baselines_v1.json": "9de86d2fc190f0f6ebb172fc42ed3c3cea5294685ec19c73659bf483e637319f",
+    "configs/protocol_v1.json": "0e18c2366ad41135cab67989307d4f0feee19eb6d5646c114f17a3aabff06a30",
+    "results/protocol/v1_summary.json": "c362e4ee216930424b741e089b9aec8479b16b72ea7a5bdb030e1e3fe1ea9271",
+    "src/maternal_risk/tanzania_glucose.py": "c2183990ae74cd349232cb6fa031eb69c5993bb3080ac59d14e6744bb1a1b898",
+    "src/maternal_risk/modeling.py": "4339526ce821339b05a93e98a620482f96df90a376b7fc87fe19542cf0ac4fb5"
+  }
+}
