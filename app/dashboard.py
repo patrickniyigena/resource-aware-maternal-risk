@@ -6,7 +6,6 @@ import pandas as pd
 import streamlit as st
 
 from maternal_risk.dashboard_data import explanation_summary, load_evidence
-from maternal_risk.data import ROOT
 from maternal_risk.inference import get_recipe, predict_measurements
 
 LABELS = {
@@ -269,7 +268,11 @@ def main() -> None:
             "silently. Inputs are not saved to disk by this app."
         )
         st.markdown(
-            (ROOT / "docs/FINAL_FINDINGS.md").read_text(encoding="utf-8")
+            "Read high-risk recall alongside macro-F1 and the confusion "
+            "matrix: greater recall can come with more false alarms. "
+            "The Results view contains the public aggregate evidence. "
+            "Development experiments and held-out results are separate; "
+            "neither establishes clinical safety."
         )
         return
     if view in {"Results", "Interpretation"}:
