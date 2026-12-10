@@ -30,6 +30,13 @@ TABLES = {
 
 def _verify_inputs(metadata: dict[str, Any], root: Path, key: str) -> None:
     for relative, expected in metadata[key].items():
+        # Public clones omit private course documents. If present locally,
+        # still verify them; public code, configs, and results are mandatory.
+        if (
+            Path(relative).parts[0] == "docs"
+            and not (root / relative).exists()
+        ):
+            continue
         if text_sha256(root / relative) != expected:
             raise ValueError(f"Evidence provenance changed: {relative}")
 

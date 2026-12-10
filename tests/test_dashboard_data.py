@@ -5,6 +5,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import pandas as pd
 
@@ -55,6 +56,28 @@ class DashboardDataTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "checksum"):
                 load_evidence("metrics", "tanzania", root)
             (output / "metadata.json").unlink()
+            with self.assertRaises(FileNotFoundError):
+                load_evidence("metrics", "tanzania", root)
+
+    def test_public_clone_omits_only_private_documents(self) -> None:
+        """Missing docs are optional; missing public inputs still fail."""
+        from maternal_risk.data import ROOT
+
+        original_exists = Path.exists
+
+        def without_docs(path: Path) -> bool:
+            return False if "docs" in path.parts else original_exists(path)
+
+        with patch.object(Path, "exists", without_docs):
+            for table in TABLES:
+                self.assertFalse(load_evidence(table, "tanzania").empty)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            output = root / "results/final"
+            output.mkdir(parents=True)
+            (output / "metadata.json").write_bytes(
+                (ROOT / "results/final/metadata.json").read_bytes()
+            )
             with self.assertRaises(FileNotFoundError):
                 load_evidence("metrics", "tanzania", root)
 

@@ -35,3 +35,10 @@ dist/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Private course documents and local workspace metadata
+/docs/
+/AI4E_Proposal*.pdf
+/.agents/
+/.codex/
+/.aws/

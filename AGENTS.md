@@ -1,6 +1,6 @@
 # Repository coding conventions
 
-Follow `docs/CODING_STANDARDS.md` for all new or modified Python and notebook code.
+Apply the conventions below to all Python and notebook changes. Course documents under `docs/` are local only and must not be committed.
 
 - Use PEP 8 naming/layout, four spaces, and a 79-character code line limit.
 - Annotate function parameters and return values; use Google-style docstrings for public APIs, with meaningful Args/Returns/Raises sections where applicable.
